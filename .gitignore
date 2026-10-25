@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.log
+
+# personal progress, not part of the project
+pylearn_progress.json
+*.json.tmp
