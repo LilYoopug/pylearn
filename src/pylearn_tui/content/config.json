@@ -1,0 +1,118 @@
+[
+  {
+    "id": "u1",
+    "judul": "Pengenalan dan Variabel",
+    "warna": "#1b8fcd",
+    "nuansa": "#1570a0",
+    "daftar_pelajaran": [
+      {
+        "id": "0101_program-pertama",
+        "judul": "Program Pertama",
+        "is_ujian": false
+      },
+      {
+        "id": "0102_membuat-variabel",
+        "judul": "Membuat Variabel",
+        "is_ujian": false
+      },
+      {
+        "id": "0103_aturan-penamaan",
+        "judul": "Aturan Penamaan",
+        "is_ujian": false
+      },
+      {
+        "id": "0104_membaca-input",
+        "judul": "Membaca Input",
+        "is_ujian": false
+      },
+      {
+        "id": "0105_kartu-profil",
+        "judul": "Misi: Kartu Profil",
+        "is_ujian": false
+      },
+      {
+        "id": "0106_total-belanja",
+        "judul": "Misi: Total Belanja",
+        "is_ujian": false
+      },
+      {
+        "id": "0107_skor-game",
+        "judul": "Misi: Skor Game",
+        "is_ujian": false
+      },
+      {
+        "id": "0108_tukar-isi",
+        "judul": "Misi: Tukar Isi",
+        "is_ujian": false
+      },
+      {
+        "id": "0109_perbaiki-error",
+        "judul": "Misi: Perbaiki Error",
+        "is_ujian": false
+      },
+      {
+        "id": "0110_ujian",
+        "judul": "Ujian Unit 1",
+        "is_ujian": true
+      }
+    ]
+  },
+  {
+    "id": "u2",
+    "judul": "Tipe Data dan Konversi",
+    "warna": "#14a38b",
+    "nuansa": "#107f6c",
+    "daftar_pelajaran": [
+      {
+        "id": "0201_angka",
+        "judul": "Angka: int dan float",
+        "is_ujian": false
+      },
+      {
+        "id": "0202_teks-dan-boolean",
+        "judul": "Teks dan Boolean",
+        "is_ujian": false
+      },
+      {
+        "id": "0203_memeriksa-tipe",
+        "judul": "Memeriksa Tipe",
+        "is_ujian": false
+      },
+      {
+        "id": "0204_konversi-tipe",
+        "judul": "Konversi Tipe",
+        "is_ujian": false
+      },
+      {
+        "id": "0205_hitung-umur",
+        "judul": "Misi: Hitung Umur",
+        "is_ujian": false
+      },
+      {
+        "id": "0206_kalkulator-belanja",
+        "judul": "Misi: Kalkulator Belanja",
+        "is_ujian": false
+      },
+      {
+        "id": "0207_menyusun-struk",
+        "judul": "Misi: Menyusun Struk",
+        "is_ujian": false
+      },
+      {
+        "id": "0208_cek-data",
+        "judul": "Misi: Cek Data",
+        "is_ujian": false
+      },
+      {
+        "id": "0209_perbaiki-konversi",
+        "judul": "Misi: Perbaiki Konversi",
+        "is_ujian": false
+      },
+      {
+        "id": "0210_ujian",
+        "judul": "Ujian Unit 2",
+        "is_ujian": true
+      }
+    ]
+  }
+]

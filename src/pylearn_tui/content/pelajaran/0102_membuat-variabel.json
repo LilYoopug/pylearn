@@ -1,0 +1,126 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Kotak berlabel",
+            "isi": "Variabel menyimpan nilai dengan pola nama = nilai.",
+            "kode": [
+                "skor = 90",
+                "print(skor)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Pakai isinya",
+            "isi": "Tulis nama variabel tanpa kutip untuk mengambil isinya. print bisa menerima beberapa nilai, dipisah koma.",
+            "kode": [
+                "nama = \"Sari\"",
+                "print(\"Halo\", nama)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "x = 5",
+                "print(x)"
+            ],
+            "opsi": [
+                "5",
+                "x",
+                "x = 5",
+                "Error"
+            ],
+            "jawaban": "5",
+            "penjelasan": "x berisi 5."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut agar teks \"Bogor\" tersimpan di variabel kota, lalu ditampilkan.",
+            "kode": [
+                "kota ___ \"Bogor\"",
+                "print(kota)"
+            ],
+            "opsi": [
+                "=",
+                "==",
+                ":",
+                "+"
+            ],
+            "jawaban": "=",
+            "penjelasan": "= menyimpan nilai."
+        },
+        {
+            "jenis": "study",
+            "judul": "Menghitung dengan variabel",
+            "isi": "Variabel angka bisa dihitung.",
+            "kode": [
+                "a = 4",
+                "b = 6",
+                "print(a + b)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang menyimpan angka 17 ke dalam variabel umur.",
+            "potongan": [
+                "=",
+                "umur",
+                "17",
+                "\"umur\""
+            ],
+            "jawaban": [
+                "umur",
+                "=",
+                "17"
+            ],
+            "penjelasan": "Nama variabel di kiri tanpa kutip."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel nama sudah berisi teks \"Sari\". Tampilkan dengan print() kata Halo diikuti isi variabel nama (pisahkan dengan koma).",
+            "tujuan": "Output yang diharapkan: Halo Sari",
+            "data": [
+                "nama = \"Sari\""
+            ],
+            "awal": [
+                "# Pakai variabel nama",
+                ""
+            ],
+            "kode_solusi": [
+                "print(\"Halo\", nama)"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "Halo Sari"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nama": "Bimo"
+                    },
+                    "keluaran": [
+                        "Halo Bimo"
+                    ]
+                }
+            ],
+            "penjelasan": "Koma di dalam print() memberi satu spasi di antara dua nilai.",
+            "contoh": {
+                "data": [
+                    "nama = \"Budi\""
+                ],
+                "keluaran": [
+                    "Halo Budi"
+                ]
+            }
+        }
+    ],
+    "id": "0102_membuat-variabel"
+}

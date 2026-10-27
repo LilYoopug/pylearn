@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pylearn-tui"
+version = "0.0.1"
+description = "Aplikasi belajar Python di terminal (TUI) bergaya Duolingo, berbahasa Indonesia."
+readme = "README.md"
+authors = [
+    { name = "Kelompok 9" },
+]
+requires-python = ">=3.11"
+dependencies = ["textual[syntax]==8.2.8", "pydantic>=2", "platformdirs>=4"]
+
+[project.scripts]
+pylearn = "pylearn_tui.__main__:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "pytest-xdist", "textual-dev"]
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pylearn_tui"]
