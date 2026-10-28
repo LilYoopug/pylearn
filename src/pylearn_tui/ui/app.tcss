@@ -1,0 +1,55 @@
+
+    Screen { background: $background; layers: default overlay; }
+    #head { width: 100%; height: 2; padding: 0 1; text-style: bold; border-bottom: heavy $panel; }
+    VerticalScroll { scrollbar-size-vertical: 1; scrollbar-background: $background; scrollbar-color: $panel; }
+    #content { height: auto; padding: 1 0 0 0; }
+
+    /* banner unit: menempel di bawah header, di luar area gulir */
+    #banner-top { height: auto; width: 100%; align-horizontal: center; margin: 1 0 0 0; padding-right: 1; }
+    .banner { width: 29; height: 3; min-width: 0; padding: 0; text-align: left; content-align: left middle; }
+
+    /* jalur belajar: 5 kolom = tile, garis, tile, garis, tile */
+    .path-wrap { height: auto; align-horizontal: center; }
+    .path-col { width: 29; height: auto; }
+    .path { grid-size: 5; grid-columns: 7 4 7 4 7; grid-gutter: 0; width: 29; height: auto; }
+    #unit-one { grid-rows: 3 2 3 2 3 2 3; }
+    #unit-two { grid-rows: 3; }
+
+    .tile { width: 100%; height: 100%; min-width: 0; padding: 0; margin: 0; content-align: center middle; }
+    /* saat fokus, tampilan Button tetap normal; tampilan ditekan memakai "-active" bawaan Button */
+    .tile:focus { text-style: bold; background-tint: transparent; }
+
+    .hlink { width: 100%; height: 100%; content-align: center middle; color: $panel; }
+    .vlink { width: 100%; height: 100%; text-align: center; color: $panel; }
+
+    /* lencana dan pemisah unit */
+    .badge-line { width: 100%; height: 1; }
+    .badge { width: auto; height: 1; padding: 0 1; text-style: bold; background: $success 20%; color: $success; }
+    .divider { width: 29; height: 1; margin: 1 0; }
+    .divider Rule { width: 1fr; margin: 0; color: $panel; }
+    .divider Label { width: auto; height: 1; padding: 0 1; text-style: bold; }
+
+    /* kartu pelajaran: lapisan paling atas, diletakkan di bawah tile yang diketuk */
+    #card { layer: overlay; display: none; width: 21; height: auto; padding: 0 1; background: $success; }
+    #card.blue { background: $primary; }
+    #card.gray { background: #33506b; }
+    #card.gray #card-go { color: #33506b; }
+    #card-title { width: 100%; text-style: bold; color: white; }
+    #card.blue #card-title { color: #122333; }
+    #card-go { width: 100%; height: 1; min-width: 0; padding: 0; border: none; color: $success; background: white; text-style: bold; }
+    #card.blue #card-go { color: $primary; }
+    #card-go:hover { background: #f1f1f1; }
+    #card-go:focus { text-style: bold; background-tint: transparent; }
+    #card-go.-active { border: none; background: #c8c8c8; }
+
+    /* navigasi bawah */
+    #nav-wrap { height: 4; border-top: heavy $panel; padding: 0; }
+    #nav { width: 100%; height: 3; }
+    #nav Button { width: 1fr; height: 3; min-width: 0; padding: 0; margin: 0; content-align: center middle; }
+    
+Screen { align-horizontal: center; }
+Button:focus { text-style: bold; background-tint: transparent; }
+.col { width: 100%; max-width: 44; height: 1fr; padding: 0 1; }
+.topbar { height: 3; margin-top: 1; }
+.lbtn { width: 7; min-width: 0; height: 3; padding: 0; margin-right: 1; content-align: center middle; }
+#lheart { width: 7; height: 3; content-align: center middle; }
