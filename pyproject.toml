@@ -19,6 +19,8 @@ pylearn = "pylearn_tui.__main__:main"
 [project.optional-dependencies]
 dev = ["pytest", "pytest-asyncio", "pytest-xdist", "textual-dev"]
 
+[tool.pytest.ini_options]
+pythonpath = ["src"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pylearn_tui"]
