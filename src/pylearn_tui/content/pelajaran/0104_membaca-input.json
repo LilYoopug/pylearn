@@ -1,0 +1,136 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Bertanya ke pengguna",
+            "isi": "input() menunggu ketikan pengguna dan mengembalikannya. Ketik jawabanmu di terminal, lalu tekan Enter.",
+            "kode": [
+                "nama = input()",
+                "print(\"Halo\", nama)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Teks pertanyaan",
+            "isi": "Tulisan di dalam kurung input() tampil sebagai pertanyaan untuk pengguna.",
+            "kode": [
+                "hobi = input(\"Hobi? \")",
+                "print(hobi)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Fungsi input() menghasilkan data bertipe apa, apa pun yang diketik pengguna?",
+            "opsi": [
+                "Teks",
+                "Angka",
+                "Benar/salah",
+                "Tidak ada"
+            ],
+            "jawaban": "Teks",
+            "penjelasan": "Angka pun terbaca sebagai teks; konversinya dipelajari di Unit 02."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Program menanyakan warna favorit pengguna. Lengkapi kode berikut dengan fungsi yang meminta pengguna mengetik, lalu simpan ketikannya di variabel warna.",
+            "kode": [
+                "warna = ___()",
+                "print(warna)"
+            ],
+            "opsi": [
+                "input",
+                "print",
+                "read",
+                "ketik"
+            ],
+            "jawaban": "input",
+            "penjelasan": "input() meminta pengguna mengetik, dan hasilnya disimpan di variabel."
+        },
+        {
+            "jenis": "study",
+            "judul": "Dua pertanyaan",
+            "isi": "Setiap input() meminta satu ketikan, sesuai urutan pemanggilannya.",
+            "kode": [
+                "depan = input()",
+                "belakang = input()",
+                "print(depan, belakang)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang meminta pengguna mengetik dengan input() dan menyimpan ketikannya di variabel kota.",
+            "potongan": [
+                "kota",
+                "=",
+                "input",
+                "(",
+                ")",
+                "print"
+            ],
+            "jawaban": [
+                "kota",
+                "=",
+                "input",
+                "(",
+                ")"
+            ],
+            "penjelasan": "print() hanya menampilkan; yang meminta ketikan adalah input()."
+        },
+        {
+            "jenis": "code",
+            "soal": "Minta pengguna mengetik namanya dengan input() dan simpan di variabel nama. Lalu tampilkan dengan print() kata Halo diikuti nama itu.",
+            "tujuan": "Output yang diharapkan: Halo Rani",
+            "masukan": [
+                "Rani"
+            ],
+            "awal": [
+                "# Baca lalu cetak",
+                ""
+            ],
+            "kode_solusi": [
+                "nama = input()",
+                "print(\"Halo\", nama)"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "masukan": [
+                        "Rani"
+                    ],
+                    "keluaran": [
+                        "Halo Rani"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "masukan": [
+                        "Dodi"
+                    ],
+                    "keluaran": [
+                        "Halo Dodi"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "call:input"
+                    ]
+                }
+            ],
+            "penjelasan": "input() menghasilkan teks; simpan ke variabel supaya bisa dipakai lagi.",
+            "contoh": {
+                "masukan": [
+                    "Dewi"
+                ],
+                "keluaran": [
+                    "Halo Dewi"
+                ]
+            }
+        }
+    ],
+    "id": "0104_membaca-input"
+}

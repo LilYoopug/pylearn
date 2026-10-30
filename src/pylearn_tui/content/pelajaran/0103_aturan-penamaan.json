@@ -1,0 +1,108 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Nama yang sah",
+            "isi": "Nama boleh berisi huruf, angka, dan garis bawah, tetapi tidak boleh diawali angka atau berisi spasi.",
+            "kode": [
+                "nilai_1 = 80",
+                "print(nilai_1)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Huruf besar berbeda",
+            "isi": "Skor dan skor adalah dua variabel berbeda. Gaya umum Python: huruf kecil dengan garis bawah.",
+            "kode": [
+                "skor = 1",
+                "Skor = 2",
+                "print(skor, Skor)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Manakah nama variabel yang penulisannya sah di Python?",
+            "opsi": [
+                "total_harga",
+                "2total",
+                "total harga",
+                "total-harga"
+            ],
+            "jawaban": "total_harga",
+            "penjelasan": "Tanpa spasi, tanda minus, atau awalan angka."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi nama variabel berikut dengan satu karakter agar penulisannya sah.",
+            "kode": [
+                "nama___depan = \"Ani\"",
+                "print(nama_depan)"
+            ],
+            "opsi": [
+                "_",
+                "-",
+                " ",
+                "."
+            ],
+            "jawaban": "_",
+            "penjelasan": "Gunakan garis bawah."
+        },
+        {
+            "jenis": "study",
+            "judul": "Nama yang jelas",
+            "isi": "Pilih nama yang menjelaskan isi.",
+            "kode": [
+                "harga_tiket = 25000",
+                "print(harga_tiket)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang menyimpan angka 30 ke variabel jumlah_siswa.",
+            "potongan": [
+                "jumlah_siswa",
+                "=",
+                "30",
+                "jumlah siswa"
+            ],
+            "jawaban": [
+                "jumlah_siswa",
+                "=",
+                "30"
+            ],
+            "penjelasan": "Nama tidak boleh berspasi."
+        },
+        {
+            "jenis": "code",
+            "soal": "Nama variabel pada kode berikut tidak sah. Ubah namanya menjadi nilai_ujian, lalu tampilkan isinya dengan print().",
+            "tujuan": "Output yang diharapkan: 88",
+            "awal": [
+                "2nilai = 88",
+                "print(2nilai)"
+            ],
+            "kode_solusi": [
+                "nilai_ujian = 88",
+                "print(nilai_ujian)"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "nilai_ujian",
+                    "harapan": 88
+                },
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "88"
+                    ]
+                }
+            ],
+            "penjelasan": "Nama variabel tidak boleh diawali angka; ganti dengan huruf atau garis bawah."
+        }
+    ],
+    "id": "0103_aturan-penamaan"
+}

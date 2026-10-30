@@ -1,0 +1,34 @@
+{
+    "id": "0109_perbaiki-error",
+    "ringkasan": "SyntaxError, IndentationError, dan NameError adalah error yang sering muncul di awal.",
+    "tag": [
+        "error",
+        "debug"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. SyntaxError",
+            "isi": "SyntaxError berarti Python tidak memahami penulisannya, misalnya kurung atau kutip belum ditutup. Program tidak dijalankan sama sekali.",
+            "kode": [
+                "print(\"benar\")"
+            ]
+        },
+        {
+            "judul": "2. IndentationError",
+            "isi": "IndentationError muncul saat ada spasi di awal baris yang tidak seharusnya. Perhatikan nomor baris di pesan error.",
+            "jebakan": "Baris biasa mulai dari tepi kiri."
+        },
+        {
+            "judul": "3. NameError",
+            "isi": "NameError berarti nama itu belum dikenal. Cek ejaan, huruf besar kecil, dan apakah variabelnya sudah dibuat di baris sebelumnya.",
+            "kode": [
+                "nama = \"Budi\"",
+                "print(nama)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "pesan = \"Coba rusak lalu perbaiki\"",
+        "print(pesan)"
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "jenis": "studio",
+    "judul": "Kartu Profil",
+    "paragraf_belajar": [
+        "Gabungkan input, variabel, dan print untuk membuat kartu profil."
+    ],
+    "poin": [
+        "Satu input untuk satu data.",
+        "Koma di print memberi spasi."
+    ],
+    "teks_misi": "Buat program kartu profil. Pertama, minta pengguna mengetik namanya dengan input() dan simpan di variabel nama. Kedua, minta pengguna mengetik kotanya dengan input() dan simpan di variabel kota. Lalu tampilkan dengan print() dua baris: \"Nama: <nama>\" dan \"Kota: <kota>\".",
+    "kode_contoh": [
+        "hobi = input()",
+        "print(\"Hobi:\", hobi)"
+    ],
+    "catatan_misi": "Contoh: jika pengguna mengetik Ani lalu Bogor, baris pertama output adalah Nama: Ani dan baris kedua adalah Kota: Bogor.",
+    "masukan": [
+        "Ani",
+        "Bogor"
+    ],
+    "awal": [
+        "# Kartu profil",
+        ""
+    ],
+    "teks_petunjuk": "Panggil input() dua kali (nama dulu, lalu kota), kemudian print(\"Nama:\", nama) dan print(\"Kota:\", kota).",
+    "kode_solusi": [
+        "nama = input()",
+        "kota = input()",
+        "print(\"Nama:\", nama)",
+        "print(\"Kota:\", kota)"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "masukan": [
+                "Ani",
+                "Bogor"
+            ],
+            "keluaran": [
+                "Nama: Ani",
+                "Kota: Bogor"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "masukan": [
+                "Edo",
+                "Medan"
+            ],
+            "keluaran": [
+                "Nama: Edo",
+                "Kota: Medan"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "call:input"
+            ]
+        }
+    ],
+    "pesan_sukses": "Kartu profilmu jadi!",
+    "id": "0105_kartu-profil",
+    "contoh": {
+        "masukan": [
+            "Citra",
+            "Medan"
+        ],
+        "keluaran": [
+            "Nama: Citra",
+            "Kota: Medan"
+        ]
+    }
+}

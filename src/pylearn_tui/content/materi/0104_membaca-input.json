@@ -1,0 +1,35 @@
+{
+    "id": "0104_membaca-input",
+    "ringkasan": "input() membaca ketikan pengguna sebagai teks.",
+    "tag": [
+        "input",
+        "interaksi"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Membaca",
+            "isi": "input() menghentikan program sampai pengguna mengetik lalu menekan Enter. Simpan hasilnya ke variabel agar tidak hilang.",
+            "kode": [
+                "nama = input()",
+                "print(nama)"
+            ]
+        },
+        {
+            "judul": "2. Pertanyaan",
+            "isi": "Teks di dalam kurung input() ditampilkan sebagai pertanyaan, sehingga pengguna tahu apa yang harus diketik.",
+            "kode": [
+                "kota = input(\"Kota? \")",
+                "print(\"Kamu di\", kota)"
+            ]
+        },
+        {
+            "judul": "3. Urutan",
+            "isi": "Setiap input() membaca satu baris. Jika ada dua, yang pertama menerima ketikan pertama dan yang kedua menerima ketikan berikutnya.",
+            "jebakan": "Menulis input tanpa kurung tidak membaca apa pun."
+        }
+    ],
+    "area_coba": [
+        "makanan = \"Bakso\"",
+        "print(\"Suka\", makanan)"
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "jenis": "studio",
+    "judul": "Detektif Error",
+    "paragraf_belajar": [
+        "Pesan error menunjukkan baris bermasalah. Periksa kutip, kurung, ejaan nama, dan spasi di awal baris."
+    ],
+    "poin": [
+        "Baris biasa tidak boleh menjorok.",
+        "Nama harus sama persis."
+    ],
+    "teks_misi": "Kode berikut mengandung tiga kesalahan penulisan. Temukan dan perbaiki supaya print() menampilkan nama pemain dan poinnya dalam satu baris.",
+    "kode_contoh": [
+        "kue = \"Donat\"",
+        "print(kue)"
+    ],
+    "catatan_misi": "Output yang diharapkan: Tia 50",
+    "awal": [
+        "pemain = \"Tia\"",
+        "  poin = 50",
+        "print(Pemain, poin"
+    ],
+    "teks_petunjuk": "Periksa spasi di awal baris, huruf besar/kecil pada nama variabel, dan kurung tutup.",
+    "kode_solusi": [
+        "pemain = \"Tia\"",
+        "poin = 50",
+        "print(pemain, poin)"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "Tia 50"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "ekspresi": "pemain",
+            "harapan": "Tia"
+        },
+        {
+            "jenis": "testcase",
+            "ekspresi": "poin",
+            "harapan": 50
+        }
+    ],
+    "pesan_sukses": "Semua error sudah beres!",
+    "id": "0109_perbaiki-error"
+}
