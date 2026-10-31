@@ -1,0 +1,33 @@
+{
+    "id": "0210_ujian",
+    "ringkasan": "Rangkuman tipe data dan konversi.",
+    "tag": [
+        "rangkuman",
+        "ujian"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Jenis",
+            "isi": "Ulang: int, float, str, bool, dan None adalah jenis dasar. type() menunjukkan jenisnya.",
+            "kode": [
+                "print(type(1.0))"
+            ]
+        },
+        {
+            "judul": "2. Konversi",
+            "isi": "Ulang: int(), float(), dan str() mengubah jenis secara sengaja.",
+            "kode": [
+                "print(int(\"3\") + 1)"
+            ]
+        },
+        {
+            "judul": "3. Masukan",
+            "isi": "Ulang: hasil input() selalu str, jadi konversikan sebelum menghitung.",
+            "jebakan": "Lupa konversi adalah kesalahan paling umum."
+        }
+    ],
+    "area_coba": [
+        "total = \"100\"",
+        "print(int(total) / 4)"
+    ]
+}

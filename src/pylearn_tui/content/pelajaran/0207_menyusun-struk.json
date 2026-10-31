@@ -1,0 +1,63 @@
+{
+    "jenis": "studio",
+    "judul": "Menyusun Struk",
+    "paragraf_belajar": [
+        "+ hanya menyambung teks dengan teks. Gunakan str() untuk angka."
+    ],
+    "poin": [
+        "Tulis spasi di dalam kutip."
+    ],
+    "teks_misi": "Variabel barang dan harga sudah tersedia. Tampilkan satu baris struk dengan print(): isi barang, diikuti teks \" = Rp\", lalu harga. Sambungkan semuanya dengan tanda +. Harga berupa angka, jadi ubah dulu dengan str().",
+    "kode_contoh": [
+        "n = 3",
+        "print(\"Ada \" + str(n))"
+    ],
+    "catatan_misi": "Output yang diharapkan: Roti = Rp8000",
+    "data": [
+        "barang = \"Roti\"",
+        "harga = 8000"
+    ],
+    "awal": [
+        "# Sambung dengan +",
+        ""
+    ],
+    "teks_petunjuk": "barang + \" = Rp\" + str(harga)",
+    "kode_solusi": [
+        "print(barang + \" = Rp\" + str(harga))"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "Roti = Rp8000"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "barang": "Susu",
+                "harga": 12
+            },
+            "keluaran": [
+                "Susu = Rp12"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "call:str"
+            ]
+        }
+    ],
+    "pesan_sukses": "Struknya rapi!",
+    "id": "0207_menyusun-struk",
+    "contoh": {
+        "data": [
+            "barang = \"Susu\"",
+            "harga = 12500"
+        ],
+        "keluaran": [
+            "Susu = Rp12500"
+        ]
+    }
+}
