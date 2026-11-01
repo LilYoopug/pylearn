@@ -1,0 +1,36 @@
+{
+    "id": "0103_aturan-penamaan",
+    "ringkasan": "Nama variabel diawali huruf atau _, tanpa spasi, dan peka huruf besar kecil.",
+    "tag": [
+        "penamaan",
+        "snake_case"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Aturan wajib",
+            "isi": "Nama variabel hanya boleh berisi huruf, angka, dan garis bawah, serta tidak boleh diawali angka. Spasi dan tanda minus juga tidak boleh.",
+            "kode": [
+                "kelas_7a = \"A\"",
+                "print(kelas_7a)"
+            ],
+            "jebakan": "2kelas menyebabkan SyntaxError."
+        },
+        {
+            "judul": "2. Peka kapital",
+            "isi": "Huruf besar dan kecil dibedakan. umur dan Umur adalah dua variabel terpisah, sehingga salah kapital sering berujung NameError.",
+            "kode": [
+                "umur = 10",
+                "Umur = 20",
+                "print(umur)"
+            ]
+        },
+        {
+            "judul": "3. Kebiasaan baik",
+            "isi": "Nama yang jelas membuat kode terbaca tanpa komentar. Bandingkan total_belanja dengan tb. Biasakan huruf kecil dengan garis bawah antarkata."
+        }
+    ],
+    "area_coba": [
+        "nama_hewan = \"Kucing\"",
+        "print(nama_hewan)"
+    ]
+}

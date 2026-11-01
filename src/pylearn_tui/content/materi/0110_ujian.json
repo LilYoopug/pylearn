@@ -1,0 +1,38 @@
+{
+    "id": "0110_ujian",
+    "ringkasan": "Rangkuman: print, variabel, penamaan, input, pembaruan nilai.",
+    "tag": [
+        "rangkuman",
+        "ujian"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Variabel",
+            "isi": "Ulang: variabel menyimpan nilai dengan =, lalu nilainya dipakai dengan menyebut namanya tanpa kutip.",
+            "kode": [
+                "a = 1",
+                "print(a)"
+            ]
+        },
+        {
+            "judul": "2. Input",
+            "isi": "Ulang: input() selalu menghasilkan teks dan perlu disimpan ke variabel.",
+            "kode": [
+                "nama = \"contoh\"",
+                "print(nama)"
+            ]
+        },
+        {
+            "judul": "3. Hitung",
+            "isi": "Ulang: hitung dari variabel, simpan hasilnya, lalu tampilkan dengan print.",
+            "kode": [
+                "total = 3 * 4",
+                "print(total)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "total = 8000 * 3",
+        "print(total)"
+    ]
+}

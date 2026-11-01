@@ -65,3 +65,26 @@ dan semuanya berjalan offline.
 Tiap unit berisi pelajaran klasik (slide materi dan soal), misi studio, dan satu ujian akhir.
 Setiap pelajaran juga punya bahan bacaan tersendiri.
 
+## Instalasi
+
+**Prasyarat:** Python 3.11 atau lebih baru, dan terminal modern (Windows Terminal, iTerm2,
+GNOME Terminal, dan sejenisnya).
+
+```bash
+# 1. Ambil kode
+git clone <url-repositori>
+cd pylearn-tui
+
+# 2. (Disarankan) buat virtual environment
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+
+# 3. Pasang
+pip install -e .
+```
+
+Untuk pengembangan, pasang juga dependensi tambahan: `pip install -e ".[dev]"`.
+
+## Penggunaan
+
+```bash

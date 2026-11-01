@@ -1,0 +1,47 @@
+{
+    "id": "0108_tukar-isi",
+    "ringkasan": "Menukar nilai butuh tempat sementara atau penugasan ganda.",
+    "tag": [
+        "tukar",
+        "penugasan ganda"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Masalahnya",
+            "isi": "Setelah a = b, nilai lama a hilang dan keduanya berisi sama. Karena itu menukar tidak cukup dengan a = b lalu b = a.",
+            "kode": [
+                "a = 1",
+                "b = 2",
+                "a = b",
+                "print(a, b)"
+            ]
+        },
+        {
+            "judul": "2. Variabel sementara",
+            "isi": "Simpan dulu nilai a di variabel sementara, timpa a dengan b, baru isi b dari simpanan tadi.",
+            "kode": [
+                "a = 1",
+                "b = 2",
+                "simpan = a",
+                "a = b",
+                "b = simpan",
+                "print(a, b)"
+            ]
+        },
+        {
+            "judul": "3. Cara singkat",
+            "isi": "Python bisa menukar dalam satu baris. Seluruh sisi kanan dibaca dulu, baru dibagikan ke nama di sisi kiri.",
+            "kode": [
+                "a, b = 1, 2",
+                "a, b = b, a",
+                "print(a, b)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "x = \"A\"",
+        "y = \"B\"",
+        "x, y = y, x",
+        "print(x, y)"
+    ]
+}

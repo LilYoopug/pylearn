@@ -1,0 +1,36 @@
+{
+    "id": "0204_konversi-tipe",
+    "ringkasan": "int(), float(), str(), dan bool() mengubah jenis nilai.",
+    "tag": [
+        "konversi",
+        "casting"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Eksplisit",
+            "isi": "Konversi eksplisit dilakukan dengan int(), float(), str(), atau bool(). Fungsi ini membuat nilai baru tanpa mengubah aslinya.",
+            "kode": [
+                "print(int(\"8\") * 2)"
+            ]
+        },
+        {
+            "judul": "2. Implisit",
+            "isi": "Saat int dan float dihitung bersama, Python otomatis mengubah hasilnya menjadi float. Teks tidak pernah diubah otomatis.",
+            "kode": [
+                "print(5 + 0.5)"
+            ]
+        },
+        {
+            "judul": "3. int memotong",
+            "isi": "int() membuang bagian desimal, bukan membulatkan. Untuk membulatkan, gunakan round().",
+            "kode": [
+                "print(int(3.9))"
+            ],
+            "jebakan": "int(\"tiga\") menyebabkan ValueError."
+        }
+    ],
+    "area_coba": [
+        "s = \"12\"",
+        "print(int(s) / 4)"
+    ]
+}

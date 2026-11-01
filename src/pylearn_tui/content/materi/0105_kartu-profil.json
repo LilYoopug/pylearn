@@ -1,0 +1,35 @@
+{
+    "id": "0105_kartu-profil",
+    "ringkasan": "Program interaktif: baca data, simpan, tampilkan.",
+    "tag": [
+        "input",
+        "profil"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Alur",
+            "isi": "Banyak program mengikuti tiga langkah: baca data, simpan di variabel, lalu tampilkan. Kenali tiga langkah ini sebelum menulis kode.",
+            "kode": [
+                "hobi = input()",
+                "print(\"Hobi:\", hobi)"
+            ]
+        },
+        {
+            "judul": "2. Label",
+            "isi": "Label ditulis sebagai teks berkutip, sedangkan datanya diambil dari variabel. Koma menggabungkan keduanya dalam satu baris.",
+            "kode": [
+                "umur = 12",
+                "print(\"Umur:\", umur)"
+            ]
+        },
+        {
+            "judul": "3. Periksa urutan",
+            "isi": "Python tidak tahu arti ketikan pengguna. Urutan input() di kodemu yang menentukan ketikan mana masuk ke variabel mana.",
+            "jebakan": "Variabel yang tertukar membuat kartu salah."
+        }
+    ],
+    "area_coba": [
+        "nama = \"Ani\"",
+        "print(\"Nama:\", nama)"
+    ]
+}

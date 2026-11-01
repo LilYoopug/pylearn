@@ -1,0 +1,69 @@
+{
+    "jenis": "studio",
+    "judul": "Total Belanja",
+    "paragraf_belajar": [
+        "Variabel angka bisa dikali (*) dan ditambah (+). Hasilnya disimpan ke variabel baru."
+    ],
+    "poin": [
+        "* untuk kali.",
+        "+ untuk tambah."
+    ],
+    "teks_misi": "Variabel harga, jumlah, dan ongkir sudah tersedia. Hitung total belanja = harga dikali jumlah, ditambah ongkir. Simpan hasilnya di variabel total, lalu tampilkan total dengan print().",
+    "kode_contoh": [
+        "a = 3",
+        "b = a * 10",
+        "print(b)"
+    ],
+    "catatan_misi": "Output yang diharapkan: 35000 (15000 x 2 + 5000)",
+    "data": [
+        "harga = 15000",
+        "jumlah = 2",
+        "ongkir = 5000"
+    ],
+    "awal": [
+        "# Simpan hasil ke total",
+        "total = 0",
+        "print(total)"
+    ],
+    "teks_petunjuk": "Gunakan * untuk kali dan + untuk tambah: total = harga * jumlah + ongkir",
+    "kode_solusi": [
+        "total = harga * jumlah + ongkir",
+        "print(total)"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "35000"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "harga": 5,
+                "jumlah": 2,
+                "ongkir": 2
+            },
+            "keluaran": [
+                "12"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "ekspresi": "total",
+            "harapan": 35000
+        }
+    ],
+    "pesan_sukses": "Total belanjanya tepat!",
+    "id": "0106_total-belanja",
+    "contoh": {
+        "data": [
+            "harga = 20000",
+            "jumlah = 3",
+            "ongkir = 8000"
+        ],
+        "keluaran": [
+            "68000"
+        ]
+    }
+}

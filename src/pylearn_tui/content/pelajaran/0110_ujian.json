@@ -1,0 +1,155 @@
+{
+    "jenis": "exam",
+    "id_unit": "u1",
+    "judul": "Ujian Unit 1",
+    "judul_modul": "Unit 1 (Pengenalan, Variabel, Input)",
+    "detik": 210,
+    "daftar_kuis": [
+        {
+            "jenis": "choice",
+            "soal": "Manakah nama variabel yang penulisannya sah di Python?",
+            "opsi": [
+                "umur_1",
+                "1umur",
+                "umur ku"
+            ],
+            "jawaban": "umur_1"
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut agar program meminta pengguna mengetik namanya dan menyimpannya di variabel nama.",
+            "kode": [
+                "nama = ___()"
+            ],
+            "opsi": [
+                "input",
+                "print"
+            ],
+            "jawaban": "input"
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "x = 2",
+                "x = x + 3",
+                "print(x)"
+            ],
+            "opsi": [
+                "5",
+                "2",
+                "23"
+            ],
+            "jawaban": "5"
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang menukar isi variabel a dan b.",
+            "potongan": [
+                "a",
+                ",",
+                "b",
+                "=",
+                "b",
+                ",",
+                "a"
+            ],
+            "jawaban": [
+                "a",
+                ",",
+                "b",
+                "=",
+                "b",
+                ",",
+                "a"
+            ]
+        }
+    ],
+    "judul_kasus": "Kasir Mini",
+    "skenario_kasus": "Sebuah kasir mini mencatat pembelian. Variabel harga dan jumlah sudah tersedia. (1) Minta pengguna mengetik nama pembeli dengan input() dan simpan di variabel nama. (2) Hitung total = harga dikali jumlah. (3) Tampilkan nama dan total dalam satu baris dengan print().",
+    "data": [
+        "harga = 8000",
+        "jumlah = 3"
+    ],
+    "masukan": [
+        "Lina"
+    ],
+    "awal": [
+        "# Tulis programmu",
+        ""
+    ],
+    "kode_solusi": [
+        "nama = input()",
+        "total = harga * jumlah",
+        "print(nama, total)"
+    ],
+    "daftar_objektif": [
+        {
+            "label": "Variabel total = harga x jumlah",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "masukan": [
+                        "Lina"
+                    ],
+                    "ekspresi": "total",
+                    "harapan": 24000
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "harga": 5,
+                        "jumlah": 4
+                    },
+                    "masukan": [
+                        "A"
+                    ],
+                    "ekspresi": "total",
+                    "harapan": 20
+                }
+            ]
+        },
+        {
+            "label": "Output nama dan total (pakai input())",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "masukan": [
+                        "Lina"
+                    ],
+                    "keluaran": [
+                        "Lina 24000"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "masukan": [
+                        "Riko"
+                    ],
+                    "keluaran": [
+                        "Riko 24000"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "call:input"
+                    ]
+                }
+            ]
+        }
+    ],
+    "id": "0110_ujian",
+    "contoh": {
+        "data": [
+            "harga = 5000",
+            "jumlah = 4"
+        ],
+        "masukan": [
+            "Dito"
+        ],
+        "keluaran": [
+            "Dito 20000"
+        ]
+    }
+}

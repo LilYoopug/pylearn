@@ -1,0 +1,36 @@
+{
+    "id": "0206_kalkulator-belanja",
+    "ringkasan": "Pilih konversi sesuai data.",
+    "tag": [
+        "float",
+        "int"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. float",
+            "isi": "float() menerima teks bilangan bulat maupun desimal, cocok untuk harga atau berat.",
+            "kode": [
+                "print(float(\"10\"))"
+            ]
+        },
+        {
+            "judul": "2. int",
+            "isi": "int() hanya menerima teks bilangan bulat, cocok untuk jumlah barang.",
+            "kode": [
+                "print(int(\"10\"))"
+            ],
+            "jebakan": "int(\"2.5\") menyebabkan ValueError."
+        },
+        {
+            "judul": "3. Campuran",
+            "isi": "float dikali int menghasilkan float, sehingga total bisa tampil sebagai 6.0 walaupun bulat.",
+            "kode": [
+                "print(1.5 * 4)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "h = \"1500.5\"",
+        "print(float(h) * 2)"
+    ]
+}
