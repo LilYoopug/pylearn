@@ -1,0 +1,74 @@
+{
+    "jenis": "studio",
+    "judul": "Keanggotaan",
+    "paragraf_belajar": [
+        "Operator in memeriksa apakah sebuah nilai ada di dalam list atau teks. not in kebalikannya. Hasilnya bool."
+    ],
+    "poin": [
+        "\"a\" in [\"a\", \"b\"] adalah True.",
+        "\"x\" in \"xyz\" adalah True.",
+        "not in untuk mengecek tidak ada."
+    ],
+    "teks_misi": "Variabel daftar berisi nama-nama buah, dan variabel cari berisi buah yang dicari. Periksa apakah cari ada di dalam daftar dengan operator in, lalu tampilkan hasilnya (True atau False) dengan print().",
+    "kode_contoh": [
+        "print(2 in [1, 2, 3])"
+    ],
+    "catatan_misi": "Output yang diharapkan: True",
+    "data": [
+        "cari = \"apel\"",
+        "daftar = [\"apel\", \"jeruk\"]"
+    ],
+    "awal": [
+        "# Cetak cari in daftar",
+        ""
+    ],
+    "teks_petunjuk": "Tulis nilai yang dicari di kiri in dan wadahnya di kanan: print(cari in daftar)",
+    "kode_solusi": [
+        "print(cari in daftar)"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "True"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "cari": "mangga"
+            },
+            "keluaran": [
+                "False"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "daftar": [
+                    "pisang"
+                ]
+            },
+            "keluaran": [
+                "False"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "call:print"
+            ]
+        }
+    ],
+    "pesan_sukses": "Pencariannya benar!",
+    "id": "0307_keanggotaan",
+    "contoh": {
+        "data": [
+            "cari = \"pir\"",
+            "daftar = [\"apel\", \"mangga\"]"
+        ],
+        "keluaran": [
+            "False"
+        ]
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "id": "0305_logika-and-dan-or",
+    "ringkasan": "and dan or menggabungkan dua kondisi: and butuh keduanya benar, or cukup salah satu benar.",
+    "tag": [
+        "and",
+        "or",
+        "logika"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Menggabungkan kondisi",
+            "isi": "Keputusan nyata jarang bergantung pada satu syarat. Diskon member hanya berlaku jika pelanggan member dan belanja di atas 100 ribu. Operator logika menyatukan syarat-syarat itu.",
+            "butir": [
+                {
+                    "label": "and",
+                    "contoh": "A and B",
+                    "deskripsi": "True hanya jika A dan B sama-sama True."
+                },
+                {
+                    "label": "or",
+                    "contoh": "A or B",
+                    "deskripsi": "True jika salah satu atau keduanya True."
+                }
+            ]
+        },
+        {
+            "judul": "2. Tabel kebenaran and",
+            "isi": "and bersifat ketat: satu False sudah cukup membuat hasil False.",
+            "kode": [
+                "print(True and True)",
+                "print(True and False)",
+                "print(False and False)"
+            ]
+        },
+        {
+            "judul": "3. Tabel kebenaran or",
+            "isi": "or bersifat longgar: satu True sudah cukup membuat hasil True.",
+            "kode": [
+                "print(True or False)",
+                "print(False or True)",
+                "print(False or False)"
+            ]
+        },
+        {
+            "judul": "4. Contoh: syarat masuk",
+            "isi": "Wahana mewajibkan tinggi minimal 120 cm dan umur minimal 8 tahun. Gabungkan dengan and.",
+            "kode": [
+                "tinggi = 125",
+                "umur = 9",
+                "print(tinggi >= 120 and umur >= 8)",
+                "print(tinggi >= 150 or umur >= 8)"
+            ]
+        },
+        {
+            "judul": "5. Hubung singkat",
+            "isi": "Python berhenti mengevaluasi begitu hasilnya sudah pasti. Pada and, jika sisi kiri False, sisi kanan diabaikan. Pada or, jika sisi kiri True, sisi kanan diabaikan.",
+            "jebakan": "Pernyataan umur == 17 or 18 tidak berarti umur 17 atau 18. Tulis lengkap: umur == 17 or umur == 18."
+        }
+    ],
+    "area_coba": [
+        "jam = 10",
+        "buka = jam >= 8 and jam < 17",
+        "print(buka)",
+        "print(jam < 6 or jam > 20)"
+    ]
+}

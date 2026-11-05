@@ -1,0 +1,81 @@
+{
+    "id": "0308_identitas",
+    "ringkasan": "is memeriksa apakah dua nama menunjuk objek yang sama; == memeriksa kesamaan isi. Gunakan is terutama untuk None.",
+    "tag": [
+        "is",
+        "is not",
+        "identitas"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Sama isi atau sama objek?",
+            "isi": "Dua buku fotokopi dengan isi sama adalah dua benda berbeda. == bertanya apakah isinya sama, sedangkan is bertanya apakah keduanya benda yang sama.",
+            "butir": [
+                {
+                    "label": "==",
+                    "contoh": "a == b",
+                    "deskripsi": "Isinya sama?"
+                },
+                {
+                    "label": "is",
+                    "contoh": "a is b",
+                    "deskripsi": "Objeknya sama persis?"
+                }
+            ]
+        },
+        {
+            "judul": "2. Contoh pada list",
+            "isi": "Dua list dengan isi sama bernilai == tetapi tidak is, karena keduanya objek terpisah. Nama yang menunjuk list yang sama bernilai is.",
+            "kode": [
+                "a = [1, 2]",
+                "b = [1, 2]",
+                "c = a",
+                "print(a == b)",
+                "print(a is b)",
+                "print(a is c)"
+            ]
+        },
+        {
+            "judul": "3. Pemakaian utama: None",
+            "isi": "Memeriksa apakah sesuatu None dilakukan dengan is atau is not, karena None hanya ada satu di seluruh program.",
+            "kode": [
+                "hasil = None",
+                "print(hasil is None)",
+                "print(hasil is not None)"
+            ]
+        },
+        {
+            "judul": "4. Jangan pakai is untuk angka dan teks",
+            "isi": "Untuk angka atau teks, bandingkan isinya dengan ==. Hasil is pada nilai-nilai ini bergantung pada cara Python menghemat memori, sehingga tidak bisa diandalkan.",
+            "jebakan": "Hasil 1000 is 1000 tidak dijamin True. Gunakan == untuk membandingkan angka dan teks."
+        },
+        {
+            "judul": "5. Ringkasan pilihan",
+            "isi": "Pegang aturan sederhana ini.",
+            "butir": [
+                {
+                    "label": "Bandingkan nilai",
+                    "contoh": "==",
+                    "deskripsi": "Angka, teks, list isinya."
+                },
+                {
+                    "label": "Periksa None",
+                    "contoh": "is None",
+                    "deskripsi": "Selalu gunakan is."
+                },
+                {
+                    "label": "Objek sama persis",
+                    "contoh": "is",
+                    "deskripsi": "Jarang dibutuhkan pemula."
+                }
+            ]
+        }
+    ],
+    "area_coba": [
+        "data = None",
+        "print(data is None)",
+        "x = [1]",
+        "y = x",
+        "print(x is y)"
+    ]
+}

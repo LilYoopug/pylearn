@@ -1,0 +1,62 @@
+{
+    "id": "0306_logika-not",
+    "ringkasan": "not membalik nilai bool: True menjadi False dan sebaliknya; berguna untuk menyatakan kebalikan sebuah syarat.",
+    "tag": [
+        "not",
+        "negasi",
+        "logika"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Membalik kebenaran",
+            "isi": "not mengubah True menjadi False, dan False menjadi True. Hanya butuh satu operan, ditulis di depannya.",
+            "kode": [
+                "print(not True)",
+                "print(not False)"
+            ]
+        },
+        {
+            "judul": "2. Contoh nyata",
+            "isi": "Aplikasi menyimpan status sudah_bayar. Untuk memeriksa pesanan yang belum dibayar, cukup balik statusnya dengan not.",
+            "kode": [
+                "sudah_bayar = False",
+                "print(not sudah_bayar)"
+            ]
+        },
+        {
+            "judul": "3. not dengan perbandingan",
+            "isi": "not membalik hasil perbandingan. Biasanya lebih mudah dibaca memakai != daripada not ==, tetapi hasilnya sama.",
+            "kode": [
+                "x = 5",
+                "print(not x == 3)",
+                "print(x != 3)"
+            ]
+        },
+        {
+            "judul": "4. Gabungan dengan and dan or",
+            "isi": "not punya prioritas lebih tinggi dari and dan or. Gunakan kurung supaya maksudmu jelas.",
+            "kode": [
+                "hujan = False",
+                "libur = True",
+                "print(not hujan and libur)",
+                "print(not (hujan or libur))"
+            ]
+        },
+        {
+            "judul": "5. not dengan nilai bukan bool",
+            "isi": "not bekerja pada nilai apa pun dengan aturan truthy dan falsy. not 0, not \"\", dan not [] semuanya True.",
+            "kode": [
+                "print(not 0)",
+                "print(not \"\")",
+                "print(not \"halo\")"
+            ],
+            "jebakan": "not selalu mengembalikan bool, sedangkan and dan or bisa mengembalikan salah satu operannya."
+        }
+    ],
+    "area_coba": [
+        "stok = 0",
+        "print(not stok)",
+        "aktif = True",
+        "print(not aktif)"
+    ]
+}

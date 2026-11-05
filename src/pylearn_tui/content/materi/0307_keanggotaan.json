@@ -1,0 +1,66 @@
+{
+    "id": "0307_keanggotaan",
+    "ringkasan": "Operator in dan not in memeriksa apakah suatu nilai terdapat di dalam string atau kumpulan data.",
+    "tag": [
+        "in",
+        "not in",
+        "keanggotaan"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Ada atau tidak ada",
+            "isi": "in menjawab pertanyaan \"apakah ini ada di dalam sana?\". Hasilnya True atau False. not in memberi jawaban kebalikannya.",
+            "butir": [
+                {
+                    "label": "in",
+                    "contoh": "\"a\" in \"apel\"",
+                    "deskripsi": "True jika ditemukan."
+                },
+                {
+                    "label": "not in",
+                    "contoh": "\"z\" not in \"apel\"",
+                    "deskripsi": "True jika tidak ditemukan."
+                }
+            ]
+        },
+        {
+            "judul": "2. Pada string",
+            "isi": "Untuk string, in memeriksa apakah sebuah potongan teks ada di dalamnya. Huruf besar dan kecil dibedakan.",
+            "kode": [
+                "print(\"pel\" in \"apel\")",
+                "print(\"Pel\" in \"apel\")",
+                "print(\"@\" in \"dina@mail.com\")"
+            ]
+        },
+        {
+            "judul": "3. Pada list",
+            "isi": "Pada list, in memeriksa apakah sebuah elemen ada di antara isinya. Cocok untuk daftar hadir atau stok barang.",
+            "kode": [
+                "hadir = [\"Rina\", \"Budi\", \"Dina\"]",
+                "print(\"Budi\" in hadir)",
+                "print(\"Andi\" in hadir)",
+                "print(\"Andi\" not in hadir)"
+            ]
+        },
+        {
+            "judul": "4. Contoh: validasi pilihan",
+            "isi": "Aplikasi hanya menerima ukuran S, M, atau L. in membuat pemeriksaannya satu baris.",
+            "kode": [
+                "ukuran = \"M\"",
+                "print(ukuran in [\"S\", \"M\", \"L\"])",
+                "print(\"XL\" in [\"S\", \"M\", \"L\"])"
+            ]
+        },
+        {
+            "judul": "5. Perbedaan teks dan list",
+            "isi": "Pada string, in mencari potongan. Pada list, in mencari elemen utuh. \"ap\" in \"apel\" bernilai True, tetapi \"ap\" in [\"apel\"] bernilai False.",
+            "jebakan": "Jangan mencampur keduanya: pada list yang dicari harus cocok persis dengan satu elemen."
+        }
+    ],
+    "area_coba": [
+        "hari_libur = [\"Sabtu\", \"Minggu\"]",
+        "hari = \"Sabtu\"",
+        "print(hari in hari_libur)",
+        "print(\"o\" in \"kopi\")"
+    ]
+}

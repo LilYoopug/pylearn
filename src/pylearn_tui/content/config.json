@@ -114,5 +114,63 @@
         "is_ujian": true
       }
     ]
+  },
+  {
+    "id": "u3",
+    "judul": "Operator",
+    "warna": "#8f4fc4",
+    "nuansa": "#703e99",
+    "daftar_pelajaran": [
+      {
+        "id": "0301_pengantar-operator",
+        "judul": "Pengantar Operator",
+        "is_ujian": false
+      },
+      {
+        "id": "0302_aritmetika",
+        "judul": "Aritmetika",
+        "is_ujian": false
+      },
+      {
+        "id": "0303_penugasan",
+        "judul": "Penugasan",
+        "is_ujian": false
+      },
+      {
+        "id": "0304_perbandingan",
+        "judul": "Perbandingan",
+        "is_ujian": false
+      },
+      {
+        "id": "0305_logika-and-dan-or",
+        "judul": "Logika AND dan OR",
+        "is_ujian": false
+      },
+      {
+        "id": "0306_logika-not",
+        "judul": "Logika NOT",
+        "is_ujian": false
+      },
+      {
+        "id": "0307_keanggotaan",
+        "judul": "Keanggotaan",
+        "is_ujian": false
+      },
+      {
+        "id": "0308_identitas",
+        "judul": "Identitas",
+        "is_ujian": false
+      },
+      {
+        "id": "0309_urutan-operator",
+        "judul": "Urutan Operator",
+        "is_ujian": false
+      },
+      {
+        "id": "0310_ujian",
+        "judul": "Ujian Unit 3",
+        "is_ujian": true
+      }
+    ]
   }
 ]

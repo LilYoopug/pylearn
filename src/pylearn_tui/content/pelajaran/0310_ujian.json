@@ -1,0 +1,152 @@
+{
+    "jenis": "exam",
+    "id_unit": "u3",
+    "judul": "Ujian Unit 3",
+    "judul_modul": "Unit 3 (Operator)",
+    "detik": 210,
+    "daftar_kuis": [
+        {
+            "jenis": "choice",
+            "soal": "Berapa hasil dari 17 % 5 (sisa pembagian 17 oleh 5)?",
+            "opsi": [
+                "2",
+                "3",
+                "3.4",
+                "12"
+            ],
+            "jawaban": "2"
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan operator logika agar hasilnya False.",
+            "kode": [
+                "print(True ___ False)  # False"
+            ],
+            "opsi": [
+                "and",
+                "or",
+                "not",
+                "in"
+            ],
+            "jawaban": "and"
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang menambahkan 5 ke variabel skor.",
+            "potongan": [
+                "skor",
+                "+=",
+                "5",
+                "=="
+            ],
+            "jawaban": [
+                "skor",
+                "+=",
+                "5"
+            ]
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "print(2 + 3 * 4)"
+            ],
+            "opsi": [
+                "14",
+                "20",
+                "9",
+                "Error"
+            ],
+            "jawaban": "14"
+        }
+    ],
+    "judul_kasus": "Syarat Lulus",
+    "skenario_kasus": "Seseorang dinyatakan layak jika umurnya minimal 17 tahun DAN nilainya minimal 60. Variabel umur dan nilai sudah tersedia. (1) Periksa kedua syarat itu dengan operator and dan simpan hasilnya (True atau False) di variabel layak. (2) Tampilkan layak dengan print().",
+    "data": [
+        "umur = 18",
+        "nilai = 75"
+    ],
+    "awal": [
+        "# Tulis programmu di bawah ini",
+        ""
+    ],
+    "kode_solusi": [
+        "layak = umur >= 17 and nilai >= 60",
+        "print(layak)"
+    ],
+    "daftar_objektif": [
+        {
+            "label": "Variabel layak berisi True/False",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "layak",
+                    "harapan": true
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "umur": 16
+                    },
+                    "ekspresi": "layak",
+                    "harapan": false
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": 50
+                    },
+                    "ekspresi": "layak",
+                    "harapan": false
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "umur": 17,
+                        "nilai": 60
+                    },
+                    "ekspresi": "layak",
+                    "harapan": true
+                }
+            ]
+        },
+        {
+            "label": "Syarat digabung dengan and",
+            "daftar_cek": [
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "and"
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Output: nilai layak (print)",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "True"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "call:print"
+                    ]
+                }
+            ]
+        }
+    ],
+    "id": "0310_ujian",
+    "contoh": {
+        "data": [
+            "umur = 16",
+            "nilai = 80"
+        ],
+        "keluaran": [
+            "False"
+        ]
+    }
+}
