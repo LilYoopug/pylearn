@@ -1,0 +1,74 @@
+{
+    "jenis": "studio",
+    "judul": "Match-Case",
+    "paragraf_belajar": [
+        "match membandingkan sebuah nilai dengan beberapa pola case. case _ menangkap semua sisanya."
+    ],
+    "poin": [
+        "match nilai: lalu case pola:",
+        "case _ untuk sisanya.",
+        "Hanya cabang pertama yang cocok yang jalan."
+    ],
+    "teks_misi": "Variabel kode berisi huruf nilai. Gunakan match dan case, lalu tampilkan dengan print(): Sangat baik untuk kode \"A\", Baik untuk kode \"B\", dan Perlu belajar untuk kode lainnya (case _).",
+    "kode_contoh": [
+        "match x:",
+        "    case 1:",
+        "        print(\"Satu\")",
+        "    case _:",
+        "        print(\"Lain\")"
+    ],
+    "catatan_misi": "Output yang diharapkan: Baik",
+    "data": [
+        "kode = \"B\""
+    ],
+    "awal": [
+        "# Tulis match-case",
+        ""
+    ],
+    "teks_petunjuk": "Tulis match kode:, lalu tiga case: \"A\", \"B\", dan case _ di paling akhir.",
+    "kode_solusi": [
+        "match kode:",
+        "    case \"A\":",
+        "        print(\"Sangat baik\")",
+        "    case \"B\":",
+        "        print(\"Baik\")",
+        "    case _:",
+        "        print(\"Perlu belajar\")"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "Baik"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "kode": "A"
+            },
+            "keluaran": [
+                "Sangat baik"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "kode": "Z"
+            },
+            "keluaran": [
+                "Perlu belajar"
+            ]
+        }
+    ],
+    "pesan_sukses": "Komentar nilainya tepat!",
+    "id": "0409_match-case",
+    "contoh": {
+        "data": [
+            "kode = \"A\""
+        ],
+        "keluaran": [
+            "Sangat baik"
+        ]
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "jenis": "studio",
+    "judul": "Ekspresi Kondisional",
+    "paragraf_belajar": [
+        "Ekspresi kondisional memilih nilai dalam satu baris: nilai_benar if kondisi else nilai_salah."
+    ],
+    "poin": [
+        "Bentuk: A if kondisi else B.",
+        "Cocok untuk memilih satu nilai.",
+        "Hasilnya bisa disimpan di variabel."
+    ],
+    "teks_misi": "Variabel nilai sudah tersedia. Simpan status siswa di variabel status: Lulus jika nilai minimal 60, selain itu Remedial. Tulis dalam satu baris dengan ekspresi kondisional (A if kondisi else B), lalu tampilkan status dengan print().",
+    "kode_contoh": [
+        "x = \"A\" if 2 > 1 else \"B\""
+    ],
+    "catatan_misi": "Output yang diharapkan: Lulus",
+    "data": [
+        "nilai = 75"
+    ],
+    "awal": [
+        "# Isi status lalu cetak",
+        ""
+    ],
+    "teks_petunjuk": "Bentuknya: status = \"Lulus\" if nilai >= 60 else \"Remedial\"",
+    "kode_solusi": [
+        "status = \"Lulus\" if nilai >= 60 else \"Remedial\"",
+        "print(status)"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "ekspresi": "status",
+            "harapan": "Lulus"
+        },
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "Lulus"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "nilai": 40
+            },
+            "ekspresi": "status",
+            "harapan": "Remedial"
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "nilai": 60
+            },
+            "ekspresi": "status",
+            "harapan": "Lulus"
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "if"
+            ]
+        }
+    ],
+    "pesan_sukses": "Statusnya benar!",
+    "id": "0408_ekspresi-kondisional",
+    "contoh": {
+        "data": [
+            "nilai = 40"
+        ],
+        "keluaran": [
+            "Remedial"
+        ]
+    }
+}

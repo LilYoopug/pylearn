@@ -1,0 +1,87 @@
+{
+    "id": "0409_match-case",
+    "ringkasan": "match-case mencocokkan satu nilai ke beberapa pola; lebih rapi daripada rantai elif untuk banyak pilihan tetap.",
+    "tag": [
+        "match",
+        "case",
+        "pencocokan pola"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Alternatif rantai elif",
+            "isi": "Ketika satu variabel dibandingkan dengan banyak nilai tetap, seperti menu 1, 2, 3, match-case lebih rapi. Fitur ini tersedia di Python 3.10 ke atas.",
+            "kode": [
+                "menu = 2",
+                "match menu:",
+                "    case 1:",
+                "        print(\"Nasi goreng\")",
+                "    case 2:",
+                "        print(\"Mie ayam\")",
+                "    case _:",
+                "        print(\"Menu tidak ada\")"
+            ]
+        },
+        {
+            "judul": "2. Cara kerja",
+            "isi": "Python mencocokkan nilai setelah match ke tiap case dari atas. Case pertama yang cocok dijalankan, lalu selesai. Tanda _ adalah pola cadangan seperti else.",
+            "butir": [
+                {
+                    "label": "match x:",
+                    "contoh": "nilai yang diperiksa",
+                    "deskripsi": "Titik dua dan blok menjorok."
+                },
+                {
+                    "label": "case 1:",
+                    "contoh": "pola yang dicocokkan",
+                    "deskripsi": "Dijalankan jika x sama dengan 1."
+                },
+                {
+                    "label": "case _:",
+                    "contoh": "pola cadangan",
+                    "deskripsi": "Menangkap semua yang tidak cocok."
+                }
+            ]
+        },
+        {
+            "judul": "3. Beberapa nilai dalam satu case",
+            "isi": "Pisahkan beberapa nilai dengan tanda | untuk satu tindakan yang sama.",
+            "kode": [
+                "hari = \"Minggu\"",
+                "match hari:",
+                "    case \"Sabtu\" | \"Minggu\":",
+                "        print(\"Libur\")",
+                "    case _:",
+                "        print(\"Kerja\")"
+            ]
+        },
+        {
+            "judul": "4. Kapan memakainya",
+            "isi": "Cocok untuk menu, kode status, atau perintah teks. Kurang cocok untuk rentang seperti nilai 80 sampai 89, yang lebih tepat memakai if-elif.",
+            "kode": [
+                "perintah = \"stop\"",
+                "match perintah:",
+                "    case \"start\":",
+                "        print(\"Mulai\")",
+                "    case \"stop\":",
+                "        print(\"Berhenti\")",
+                "    case _:",
+                "        print(\"Tidak dikenal\")"
+            ]
+        },
+        {
+            "judul": "5. Perhatikan versi Python",
+            "isi": "match-case tidak dikenal di Python di bawah 3.10 dan menghasilkan SyntaxError. Kalau ragu, rantai if-elif selalu aman.",
+            "jebakan": "Nama biasa di dalam case dianggap menangkap nilai, bukan membandingkan dengan variabel. Gunakan nilai literal seperti angka atau teks."
+        }
+    ],
+    "area_coba": [
+        "kode = 404",
+        "match kode:",
+        "    case 200:",
+        "        print(\"OK\")",
+        "    case 404:",
+        "        print(\"Tidak ditemukan\")",
+        "    case _:",
+        "        print(\"Lainnya\")"
+    ]
+}

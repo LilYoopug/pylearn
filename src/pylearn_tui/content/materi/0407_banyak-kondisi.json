@@ -1,0 +1,74 @@
+{
+    "id": "0407_banyak-kondisi",
+    "ringkasan": "Beberapa kondisi digabung dengan and, or, dan in agar keputusan rumit tetap rapi dan mudah dibaca.",
+    "tag": [
+        "kondisi majemuk",
+        "and",
+        "or",
+        "in"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Syarat yang saling terkait",
+            "isi": "Aturan nyata jarang sederhana: diskon untuk member yang belanja di atas 100 ribu, atau siapa pun di hari Jumat. Gabungkan syarat dengan operator logika.",
+            "kode": [
+                "member = True",
+                "belanja = 150000",
+                "hari = \"Jumat\"",
+                "if (member and belanja > 100000) or hari == \"Jumat\":",
+                "    print(\"Dapat diskon\")"
+            ]
+        },
+        {
+            "judul": "2. Kurung membuat maksud jelas",
+            "isi": "and lebih kuat dari or, jadi tanpa kurung hasilnya bisa tak terduga. Biasakan memberi kurung pada setiap kelompok syarat.",
+            "kode": [
+                "a = True",
+                "b = False",
+                "c = True",
+                "print(a or b and c)",
+                "print((a or b) and c)"
+            ]
+        },
+        {
+            "judul": "3. in untuk daftar nilai",
+            "isi": "Memeriksa beberapa nilai sekaligus lebih ringkas dengan in daripada rangkaian or.",
+            "kode": [
+                "hari = \"Sabtu\"",
+                "if hari in [\"Sabtu\", \"Minggu\"]:",
+                "    print(\"Akhir pekan\")",
+                "else:",
+                "    print(\"Hari kerja\")"
+            ]
+        },
+        {
+            "judul": "4. Memecah syarat panjang",
+            "isi": "Syarat yang sangat panjang sulit dibaca. Simpan bagian-bagiannya dalam variabel bool bernama jelas.",
+            "kode": [
+                "umur = 22",
+                "punya_ktp = True",
+                "boleh_daftar = umur >= 17 and punya_ktp",
+                "if boleh_daftar:",
+                "    print(\"Pendaftaran dibuka\")"
+            ]
+        },
+        {
+            "judul": "5. Perbandingan berantai",
+            "isi": "Memeriksa rentang cukup ditulis seperti di matematika. Lebih ringkas dan lebih mudah dipahami.",
+            "kode": [
+                "suhu = 36.8",
+                "if 36.0 <= suhu <= 37.5:",
+                "    print(\"Normal\")"
+            ],
+            "jebakan": "Jangan menulis if x == 1 or 2:. Tulis x == 1 or x == 2, atau x in [1, 2]."
+        }
+    ],
+    "area_coba": [
+        "umur = 14",
+        "darurat = True",
+        "if umur >= 17 or darurat:",
+        "    print(\"Boleh masuk\")",
+        "else:",
+        "    print(\"Tidak boleh\")"
+    ]
+}

@@ -172,5 +172,63 @@
         "is_ujian": true
       }
     ]
+  },
+  {
+    "id": "u4",
+    "judul": "Percabangan",
+    "warna": "#d9641e",
+    "nuansa": "#a94e17",
+    "daftar_pelajaran": [
+      {
+        "id": "0401_pengantar-percabangan",
+        "judul": "Pengantar Percabangan",
+        "is_ujian": false
+      },
+      {
+        "id": "0402_memahami-kondisi-boolean",
+        "judul": "Memahami Kondisi Boolean",
+        "is_ujian": false
+      },
+      {
+        "id": "0403_if",
+        "judul": "if",
+        "is_ujian": false
+      },
+      {
+        "id": "0404_else",
+        "judul": "else",
+        "is_ujian": false
+      },
+      {
+        "id": "0405_elif",
+        "judul": "elif",
+        "is_ujian": false
+      },
+      {
+        "id": "0406_percabangan-bersarang",
+        "judul": "Percabangan Bersarang",
+        "is_ujian": false
+      },
+      {
+        "id": "0407_banyak-kondisi",
+        "judul": "Banyak Kondisi",
+        "is_ujian": false
+      },
+      {
+        "id": "0408_ekspresi-kondisional",
+        "judul": "Ekspresi Kondisional",
+        "is_ujian": false
+      },
+      {
+        "id": "0409_match-case",
+        "judul": "Match-Case",
+        "is_ujian": false
+      },
+      {
+        "id": "0410_ujian",
+        "judul": "Ujian Unit 4",
+        "is_ujian": true
+      }
+    ]
   }
 ]

@@ -1,0 +1,61 @@
+{
+    "id": "0408_ekspresi-kondisional",
+    "ringkasan": "Ekspresi kondisional if-else dalam satu baris memilih salah satu nilai; cocok untuk pilihan sederhana saja.",
+    "tag": [
+        "ternary",
+        "if-else satu baris",
+        "ekspresi"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Memilih nilai dalam satu baris",
+            "isi": "Bentuknya: nilai_jika_true if kondisi else nilai_jika_false. Hasilnya langsung berupa nilai yang bisa disimpan atau ditampilkan.",
+            "kode": [
+                "nilai = 80",
+                "status = \"Lulus\" if nilai >= 75 else \"Remedial\"",
+                "print(status)"
+            ]
+        },
+        {
+            "judul": "2. Dibandingkan bentuk biasa",
+            "isi": "Dua potongan di bawah menghasilkan hal yang sama. Bentuk satu baris lebih ringkas, bentuk biasa lebih leluasa untuk banyak langkah.",
+            "kode": [
+                "umur = 20",
+                "if umur >= 17:",
+                "    kategori = \"dewasa\"",
+                "else:",
+                "    kategori = \"remaja\"",
+                "print(kategori)",
+                "kategori2 = \"dewasa\" if umur >= 17 else \"remaja\"",
+                "print(kategori2)"
+            ]
+        },
+        {
+            "judul": "3. Langsung di dalam print",
+            "isi": "Ekspresi ini bisa langsung dipakai sebagai argumen, sehingga satu pilihan kecil tidak perlu satu blok penuh.",
+            "kode": [
+                "stok = 0",
+                "print(\"Tersedia\" if stok > 0 else \"Habis\")"
+            ]
+        },
+        {
+            "judul": "4. Contoh: ongkir",
+            "isi": "Ongkir gratis di atas 100 ribu, selain itu 15 ribu. Cukup satu baris untuk menetapkannya.",
+            "kode": [
+                "belanja = 85000",
+                "ongkir = 0 if belanja >= 100000 else 15000",
+                "print(\"Total:\", belanja + ongkir)"
+            ]
+        },
+        {
+            "judul": "5. Jangan dibuat berantai",
+            "isi": "Bisa saja menumpuk beberapa ekspresi seperti ini, tetapi hasilnya sulit dibaca. Untuk tiga pilihan atau lebih, kembali ke if-elif-else.",
+            "jebakan": "Ekspresi satu baris harus selalu punya else. Tanpa else, Python tidak tahu nilai apa yang dipakai saat kondisi False."
+        }
+    ],
+    "area_coba": [
+        "jumlah = 3",
+        "kata = \"item\" if jumlah == 1 else \"items\"",
+        "print(jumlah, kata)"
+    ]
+}

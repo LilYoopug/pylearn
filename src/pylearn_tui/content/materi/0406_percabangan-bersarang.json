@@ -1,0 +1,88 @@
+{
+    "id": "0406_percabangan-bersarang",
+    "ringkasan": "Percabangan bersarang menaruh if di dalam if; setiap tingkat harus menjorok lebih dalam dan hanya diperiksa bila tingkat luarnya True.",
+    "tag": [
+        "nested if",
+        "bersarang",
+        "indentasi"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. if di dalam if",
+            "isi": "Kadang satu keputusan bergantung pada keputusan sebelumnya. Misalnya, kamu hanya perlu mengecek saldo jika PIN-nya benar. Letakkan if kedua di dalam blok if pertama.",
+            "kode": [
+                "pin_benar = True",
+                "saldo = 80000",
+                "if pin_benar:",
+                "    if saldo >= 50000:",
+                "        print(\"Tarik tunai\")",
+                "    else:",
+                "        print(\"Saldo kurang\")",
+                "else:",
+                "    print(\"PIN salah\")"
+            ]
+        },
+        {
+            "judul": "2. Setiap tingkat menjorok lebih dalam",
+            "isi": "Empat spasi tambahan untuk tiap tingkat. Menghitung jorok membantu melihat else milik siapa: else mengikuti if yang sejajar dengannya.",
+            "butir": [
+                {
+                    "label": "Tingkat 0",
+                    "contoh": "if pin_benar:",
+                    "deskripsi": "Tanpa jorok."
+                },
+                {
+                    "label": "Tingkat 1",
+                    "contoh": "    if saldo >= 50000:",
+                    "deskripsi": "Empat spasi."
+                },
+                {
+                    "label": "Tingkat 2",
+                    "contoh": "        print(...)",
+                    "deskripsi": "Delapan spasi."
+                }
+            ]
+        },
+        {
+            "judul": "3. Alternatif dengan and",
+            "isi": "Dua syarat yang harus terpenuhi bersamaan sering lebih rapi ditulis dengan and, tanpa bersarang. Pilih yang paling mudah dibaca.",
+            "kode": [
+                "pin_benar = True",
+                "saldo = 80000",
+                "if pin_benar and saldo >= 50000:",
+                "    print(\"Tarik tunai\")"
+            ]
+        },
+        {
+            "judul": "4. Kapan bersarang tepat",
+            "isi": "Bersarang cocok kalau tiap tingkat punya pesan atau tindakan sendiri. Kalau hanya hasil akhir yang peduli, and lebih ringkas.",
+            "kode": [
+                "umur = 20",
+                "punya_sim = False",
+                "if umur >= 17:",
+                "    if punya_sim:",
+                "        print(\"Boleh mengemudi\")",
+                "    else:",
+                "        print(\"Buat SIM dulu\")",
+                "else:",
+                "    print(\"Belum cukup umur\")"
+            ]
+        },
+        {
+            "judul": "5. Hindari terlalu dalam",
+            "isi": "Lebih dari tiga tingkat membuat kode sulit dibaca. Jika terlalu dalam, pecah dengan and, elif, atau fungsi yang akan kamu pelajari nanti.",
+            "jebakan": "else yang salah jorok akan menempel ke if yang salah tanpa error. Periksa sejajar-tidaknya setiap else."
+        }
+    ],
+    "area_coba": [
+        "member = True",
+        "belanja = 120000",
+        "if member:",
+        "    if belanja >= 100000:",
+        "        print(\"Diskon 10%\")",
+        "    else:",
+        "        print(\"Diskon 5%\")",
+        "else:",
+        "    print(\"Tanpa diskon\")"
+    ]
+}

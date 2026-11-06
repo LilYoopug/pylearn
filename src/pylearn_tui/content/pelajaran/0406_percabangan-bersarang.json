@@ -1,0 +1,89 @@
+{
+    "jenis": "studio",
+    "judul": "Percabangan Bersarang",
+    "paragraf_belajar": [
+        "if boleh berada di dalam if lain. Cabang dalam hanya dicek bila kondisi luar benar. Indentasinya bertambah 4 spasi untuk tiap tingkat."
+    ],
+    "poin": [
+        "Tiap tingkat menjorok 4 spasi.",
+        "Kondisi dalam dicek setelah luar.",
+        "else sejajar dengan if pasangannya."
+    ],
+    "teks_misi": "Variabel umur dan punya_sim sudah tersedia. Periksa izin mengemudi dengan if bersarang. Jika umur minimal 17: tampilkan Boleh mengemudi bila punya_sim True, selain itu tampilkan Perlu SIM. Jika umur kurang dari 17: tampilkan Belum cukup umur.",
+    "kode_contoh": [
+        "if True:",
+        "    if False:",
+        "        print(\"A\")"
+    ],
+    "catatan_misi": "Output yang diharapkan: Boleh mengemudi",
+    "data": [
+        "umur = 20",
+        "punya_sim = True"
+    ],
+    "awal": [
+        "# Tulis if bersarang",
+        ""
+    ],
+    "teks_petunjuk": "Taruh satu if (punya_sim) di dalam if umur >= 17, dengan indentasi bertambah 4 spasi.",
+    "kode_solusi": [
+        "if umur >= 17:",
+        "    if punya_sim:",
+        "        print(\"Boleh mengemudi\")",
+        "    else:",
+        "        print(\"Perlu SIM\")",
+        "else:",
+        "    print(\"Belum cukup umur\")"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "Boleh mengemudi"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "punya_sim": false
+            },
+            "keluaran": [
+                "Perlu SIM"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "umur": 15
+            },
+            "keluaran": [
+                "Belum cukup umur"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "umur": 17
+            },
+            "keluaran": [
+                "Boleh mengemudi"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "if"
+            ]
+        }
+    ],
+    "pesan_sukses": "Izin mengemudinya terperiksa!",
+    "id": "0406_percabangan-bersarang",
+    "contoh": {
+        "data": [
+            "umur = 25",
+            "punya_sim = False"
+        ],
+        "keluaran": [
+            "Perlu SIM"
+        ]
+    }
+}

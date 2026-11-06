@@ -1,0 +1,92 @@
+{
+    "jenis": "studio",
+    "judul": "Banyak Kondisi",
+    "paragraf_belajar": [
+        "Beberapa kondisi bisa digabung dengan and, or, dan not dalam satu if."
+    ],
+    "poin": [
+        "and: semua harus benar.",
+        "or: salah satu cukup.",
+        "Pakai kurung bila ragu."
+    ],
+    "teks_misi": "Variabel umur sudah tersedia. Sebuah loket memberi tiket gratis untuk anak di bawah 5 tahun atau lansia di atas 60 tahun. Gunakan if dengan operator or: tampilkan Gratis jika salah satu syarat terpenuhi, selain itu tampilkan Bayar (dengan print()).",
+    "kode_contoh": [
+        "if 1 < 2 or 3 > 5:",
+        "    print(\"A\")"
+    ],
+    "catatan_misi": "Output yang diharapkan: Bayar",
+    "data": [
+        "umur = 30"
+    ],
+    "awal": [
+        "# Tulis if dengan or",
+        ""
+    ],
+    "teks_petunjuk": "Gabungkan dua syarat dengan or: if umur < 5 or umur > 60:",
+    "kode_solusi": [
+        "if umur < 5 or umur > 60:",
+        "    print(\"Gratis\")",
+        "else:",
+        "    print(\"Bayar\")"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "Bayar"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "umur": 3
+            },
+            "keluaran": [
+                "Gratis"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "umur": 61
+            },
+            "keluaran": [
+                "Gratis"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "umur": 5
+            },
+            "keluaran": [
+                "Bayar"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "umur": 60
+            },
+            "keluaran": [
+                "Bayar"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "or"
+            ]
+        }
+    ],
+    "pesan_sukses": "Tiketnya terhitung benar!",
+    "id": "0407_banyak-kondisi",
+    "contoh": {
+        "data": [
+            "umur = 65"
+        ],
+        "keluaran": [
+            "Gratis"
+        ]
+    }
+}
