@@ -7,7 +7,7 @@ from platformdirs import user_data_dir
 
 # Versi 1 (tanpa field `versi`) memakai nama aksen yang tertukar: "blue" sebenarnya kuning
 # dan "green" sebenarnya biru. Nama lama diterjemahkan sekali saat file dimuat.
-VERSI = 2
+VERSI = 1
 AKSEN_LAMA = {"blue": "yellow", "green": "blue"}
 
 
