@@ -1,0 +1,88 @@
+{
+    "id": "0410_ujian",
+    "ringkasan": "Rangkuman Unit 4: kondisi bool, if, else, elif, bersarang, kondisi majemuk, ekspresi satu baris, dan match-case.",
+    "tag": [
+        "rangkuman",
+        "ujian",
+        "unit 4"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Kondisi",
+            "isi": "Kondisi bernilai True atau False. 0, string kosong, None, dan list kosong dianggap False."
+        },
+        {
+            "judul": "2. if, else, elif",
+            "isi": "if menjalankan blok jika True, else sebagai cadangan, elif untuk syarat berurutan. Hanya satu blok dalam rangkaian yang jalan.",
+            "kode": [
+                "n = 0",
+                "if n > 0:",
+                "    print(\"positif\")",
+                "elif n < 0:",
+                "    print(\"negatif\")",
+                "else:",
+                "    print(\"nol\")"
+            ]
+        },
+        {
+            "judul": "3. Indentasi dan titik dua",
+            "isi": "Setiap if, elif, dan else diakhiri titik dua dan isinya menjorok empat spasi."
+        },
+        {
+            "judul": "4. Bersarang dan majemuk",
+            "isi": "Gunakan and, or, dan kurung untuk syarat gabungan. Bersarang cocok bila tiap tingkat punya tindakan sendiri.",
+            "kode": [
+                "a, b = True, False",
+                "print(a and b, a or b)"
+            ]
+        },
+        {
+            "judul": "5. Ekspresi satu baris",
+            "isi": "nilai_a if kondisi else nilai_b untuk pilihan sederhana. Untuk tiga pilihan atau lebih, pakai if-elif-else.",
+            "kode": [
+                "print(\"Ya\" if 5 > 3 else \"Tidak\")"
+            ]
+        },
+        {
+            "judul": "6. match-case",
+            "isi": "Cocok untuk satu nilai dengan banyak pilihan tetap. Pola _ menangkap sisanya. Perlu Python 3.10 ke atas."
+        },
+        {
+            "judul": "7. Kesalahan umum satu unit",
+            "isi": "Periksa daftar ini sebelum menuduh Python salah.",
+            "butir": [
+                {
+                    "label": "if x = 5",
+                    "contoh": "SyntaxError",
+                    "deskripsi": "Pakai =="
+                },
+                {
+                    "label": "tanpa titik dua",
+                    "contoh": "SyntaxError",
+                    "deskripsi": "Akhiri dengan :"
+                },
+                {
+                    "label": "urutan elif salah",
+                    "contoh": "hasil keliru",
+                    "deskripsi": "Syarat ketat di atas."
+                },
+                {
+                    "label": "x == 1 or 2",
+                    "contoh": "selalu True",
+                    "deskripsi": "Tulis lengkap."
+                }
+            ],
+            "jebakan": "Python berhenti di syarat pertama yang True. Urutan if dan elif menentukan hasil."
+        }
+    ],
+    "area_coba": [
+        "# Latihan rangkuman Unit 4",
+        "skor = 88",
+        "if skor >= 90:",
+        "    print(\"A\")",
+        "elif skor >= 80:",
+        "    print(\"B\")",
+        "else:",
+        "    print(\"C\")"
+    ]
+}

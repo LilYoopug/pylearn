@@ -1,0 +1,148 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Satu pilihan",
+            "isi": "if menjalankan blok hanya bila kondisinya True.",
+            "kode": [
+                "nilai = 75",
+                "if nilai >= 60:",
+                "    print(\"Lulus\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Banyak baris",
+            "isi": "Semua baris yang menjorok di bawah if ikut dijalankan atau dilewati bersama.",
+            "kode": [
+                "x = 3",
+                "if x > 0:",
+                "    print(\"A\")",
+                "    print(\"B\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "x = 3",
+                "if x > 0:",
+                "    print(\"A\")",
+                "    print(\"B\")"
+            ],
+            "opsi": [
+                "A lalu B",
+                "A",
+                "B",
+                "Tidak ada output"
+            ],
+            "jawaban": "A lalu B",
+            "penjelasan": "Kondisi benar sehingga kedua baris jalan."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Siswa dinyatakan lulus jika nilainya minimal 60. Lengkapi kode berikut dengan operator perbandingan yang tepat.",
+            "kode": [
+                "nilai = 90",
+                "if nilai ___ 60:",
+                "    print(\"Lulus\")"
+            ],
+            "opsi": [
+                ">=",
+                "=",
+                "=>",
+                "=="
+            ],
+            "jawaban": ">=",
+            "penjelasan": ">= lebih besar atau sama."
+        },
+        {
+            "jenis": "study",
+            "judul": "Batas",
+            "isi": "Perhatikan nilai batas: 60 >= 60 benar, tetapi 60 > 60 salah.",
+            "kode": [
+                "print(60 >= 60)",
+                "print(60 > 60)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris if yang memeriksa apakah nilai minimal 60.",
+            "potongan": [
+                "if",
+                "nilai",
+                ">=",
+                "60",
+                ":",
+                "elif"
+            ],
+            "jawaban": [
+                "if",
+                "nilai",
+                ">=",
+                "60",
+                ":"
+            ],
+            "penjelasan": "elif adalah pengecoh."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel nilai sudah berisi angka. Gunakan if: jika nilai minimal 60 (nilai >= 60), tampilkan teks Lulus dengan print(). Jika tidak, jangan tampilkan apa pun.",
+            "tujuan": "Output yang diharapkan: Lulus",
+            "data": [
+                "nilai = 75"
+            ],
+            "awal": [
+                "# Tulis if di sini"
+            ],
+            "kode_solusi": [
+                "if nilai >= 60:",
+                "    print(\"Lulus\")"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "Lulus"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": 50
+                    },
+                    "keluaran": []
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": 60
+                    },
+                    "keluaran": [
+                        "Lulus"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "if"
+                    ]
+                }
+            ],
+            "penjelasan": "Perhatikan batas 60.",
+            "contoh": {
+                "data": [
+                    "nilai = 90"
+                ],
+                "keluaran": [
+                    "Lulus"
+                ]
+            }
+        }
+    ],
+    "id": "0403_if"
+}

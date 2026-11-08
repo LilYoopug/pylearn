@@ -1,0 +1,155 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Dua pilihan",
+            "isi": "else menjalankan blok lain bila kondisi if salah. Selalu tepat satu blok yang jalan.",
+            "kode": [
+                "nilai = 40",
+                "if nilai >= 60:",
+                "    print(\"Lulus\")",
+                "else:",
+                "    print(\"Remedial\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "else tanpa kondisi",
+            "isi": "else tidak punya kondisi; ia hanya menangkap sisanya. Tulis else: sejajar dengan if.",
+            "kode": [
+                "x = 5",
+                "if x > 10:",
+                "    print(\"Besar\")",
+                "else:",
+                "    print(\"Kecil\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "x = 5",
+                "if x > 10:",
+                "    print(\"Besar\")",
+                "else:",
+                "    print(\"Kecil\")"
+            ],
+            "opsi": [
+                "Kecil",
+                "Besar",
+                "Besar lalu Kecil",
+                "Error"
+            ],
+            "jawaban": "Kecil",
+            "penjelasan": "5 > 10 salah, jadi else jalan."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Jika kondisi if tidak terpenuhi, program menjalankan pilihan lain. Lengkapi kode berikut dengan kata kunci untuk pilihan tersebut.",
+            "kode": [
+                "x = 1",
+                "if x > 5:",
+                "    print(\"A\")",
+                "___:",
+                "    print(\"B\")"
+            ],
+            "opsi": [
+                "else",
+                "elif",
+                "if",
+                "for"
+            ],
+            "jawaban": "else",
+            "penjelasan": "else menangkap sisanya."
+        },
+        {
+            "jenis": "study",
+            "judul": "Jangan lupa titik dua",
+            "isi": "else diikuti titik dua tanpa kondisi.",
+            "kode": [
+                "if True:",
+                "    print(\"Ya\")",
+                "else:",
+                "    print(\"Tidak\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi baris yang memulai bagian pilihan lain setelah if.",
+            "potongan": [
+                "else",
+                ":",
+                "if",
+                "elif"
+            ],
+            "jawaban": [
+                "else",
+                ":"
+            ],
+            "penjelasan": "if dan elif adalah pengecoh."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel nilai sudah berisi angka. Gunakan if dan else: jika nilai minimal 60, tampilkan Lulus; jika tidak, tampilkan Remedial (keduanya dengan print()).",
+            "tujuan": "Output yang diharapkan: Lulus",
+            "data": [
+                "nilai = 75"
+            ],
+            "awal": [
+                "# Tulis if dan else"
+            ],
+            "kode_solusi": [
+                "if nilai >= 60:",
+                "    print(\"Lulus\")",
+                "else:",
+                "    print(\"Remedial\")"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "Lulus"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": 40
+                    },
+                    "keluaran": [
+                        "Remedial"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": 60
+                    },
+                    "keluaran": [
+                        "Lulus"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "if"
+                    ]
+                }
+            ],
+            "penjelasan": "Dua cabang: if dan else.",
+            "contoh": {
+                "data": [
+                    "nilai = 45"
+                ],
+                "keluaran": [
+                    "Remedial"
+                ]
+            }
+        }
+    ],
+    "id": "0404_else"
+}

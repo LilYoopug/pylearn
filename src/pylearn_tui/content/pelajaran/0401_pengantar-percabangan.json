@@ -1,0 +1,149 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Program yang memilih",
+            "isi": "Percabangan membuat program memilih jalan berdasarkan kondisi. Kalau kondisi benar, sebuah blok kode dijalankan.",
+            "kode": [
+                "suhu = 35",
+                "if suhu > 30:",
+                "    print(\"Panas\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Kondisi tidak terpenuhi",
+            "isi": "Bila kondisi salah, blok if dilewati begitu saja dan tidak ada yang tercetak.",
+            "kode": [
+                "suhu = 20",
+                "if suhu > 30:",
+                "    print(\"Panas\")",
+                "print(\"Selesai\")"
+            ],
+            "bisa_dijalankan": true,
+            "tips": "Baris yang tidak menjorok selalu dijalankan."
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "suhu = 10",
+                "if suhu > 30:",
+                "    print(\"Panas\")"
+            ],
+            "opsi": [
+                "Panas",
+                "Dingin",
+                "Tidak ada output",
+                "Error"
+            ],
+            "jawaban": "Tidak ada output",
+            "penjelasan": "Kondisi 10 > 30 salah, jadi blok dilewati."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Suhu 40 derajat dianggap panas jika lebih dari 30. Lengkapi kode berikut dengan kata kunci yang memeriksa kondisi tersebut.",
+            "kode": [
+                "suhu = 40",
+                "___ suhu > 30:",
+                "    print(\"Panas\")"
+            ],
+            "opsi": [
+                "if",
+                "for",
+                "def",
+                "print"
+            ],
+            "jawaban": "if",
+            "penjelasan": "if memulai percabangan."
+        },
+        {
+            "jenis": "study",
+            "judul": "Titik dua dan indentasi",
+            "isi": "Baris if diakhiri titik dua dan isinya menjorok 4 spasi.",
+            "kode": [
+                "x = 5",
+                "if x > 0:",
+                "    print(\"Positif\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris if yang memeriksa apakah suhu lebih dari 30.",
+            "potongan": [
+                "if",
+                "suhu",
+                ">",
+                "30",
+                ":",
+                "else"
+            ],
+            "jawaban": [
+                "if",
+                "suhu",
+                ">",
+                "30",
+                ":"
+            ],
+            "penjelasan": "else adalah pengecoh."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel suhu sudah berisi angka. Gunakan if untuk memeriksa suhu > 30. Jika benar, tampilkan teks Panas dengan print().",
+            "tujuan": "Output yang diharapkan: Panas",
+            "data": [
+                "suhu = 35"
+            ],
+            "awal": [
+                "# Tulis if di sini"
+            ],
+            "kode_solusi": [
+                "if suhu > 30:",
+                "    print(\"Panas\")"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "Panas"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "suhu": 20
+                    },
+                    "keluaran": []
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "suhu": 31
+                    },
+                    "keluaran": [
+                        "Panas"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "if"
+                    ]
+                }
+            ],
+            "penjelasan": "Gunakan if suhu > 30:",
+            "contoh": {
+                "data": [
+                    "suhu = 41"
+                ],
+                "keluaran": [
+                    "Panas"
+                ]
+            }
+        }
+    ],
+    "id": "0401_pengantar-percabangan"
+}

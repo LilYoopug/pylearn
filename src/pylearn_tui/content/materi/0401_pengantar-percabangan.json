@@ -1,0 +1,77 @@
+{
+    "id": "0401_pengantar-percabangan",
+    "ringkasan": "Percabangan membuat program memilih jalur berdasarkan kondisi, sehingga perilakunya bisa berbeda untuk data berbeda.",
+    "tag": [
+        "percabangan",
+        "kondisi",
+        "keputusan"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Program yang mengambil keputusan",
+            "isi": "Tanpa percabangan, program hanya menjalankan baris yang sama setiap kali. Aplikasi nyata harus memilih: jika saldo cukup, proses pembayaran; jika tidak, tampilkan pesan. Keputusan seperti ini ada di setiap aplikasi yang kamu pakai."
+        },
+        {
+            "judul": "2. Contoh keputusan sehari-hari",
+            "isi": "Kita mengambil keputusan dengan pola jika-maka setiap hari. Percabangan menuliskan pola itu sebagai kode.",
+            "butir": [
+                {
+                    "label": "Jika hujan",
+                    "contoh": "bawa payung",
+                    "deskripsi": "Satu syarat, satu tindakan."
+                },
+                {
+                    "label": "Jika saldo cukup",
+                    "contoh": "bayar, jika tidak batalkan",
+                    "deskripsi": "Dua jalur."
+                },
+                {
+                    "label": "Jika nilai >= 90 A, >= 80 B, selain itu C",
+                    "contoh": "banyak jalur",
+                    "deskripsi": "Beberapa syarat berurutan."
+                }
+            ]
+        },
+        {
+            "judul": "3. Kata kunci percabangan",
+            "isi": "Python menyediakan tiga kata kunci utama yang akan dibahas satu per satu.",
+            "butir": [
+                {
+                    "label": "if",
+                    "contoh": "jika",
+                    "deskripsi": "Menjalankan blok kalau kondisi True."
+                },
+                {
+                    "label": "elif",
+                    "contoh": "jika tidak, tetapi jika",
+                    "deskripsi": "Syarat tambahan."
+                },
+                {
+                    "label": "else",
+                    "contoh": "jika semua tidak",
+                    "deskripsi": "Jalur cadangan."
+                }
+            ]
+        },
+        {
+            "judul": "4. Pratinjau kode",
+            "isi": "Perhatikan dua hal: titik dua di akhir baris if, dan isi blok yang menjorok empat spasi.",
+            "kode": [
+                "saldo = 50000",
+                "if saldo >= 30000:",
+                "    print(\"Pembayaran berhasil\")"
+            ]
+        },
+        {
+            "judul": "5. Kondisi adalah bool",
+            "isi": "Setiap percabangan bertumpu pada kondisi yang bernilai True atau False. Karena itu pelajaran perbandingan dan logika di unit sebelumnya adalah fondasinya.",
+            "jebakan": "Baris if harus diakhiri titik dua. Lupa titik dua menghasilkan SyntaxError."
+        }
+    ],
+    "area_coba": [
+        "suhu = 34",
+        "if suhu > 30:",
+        "    print(\"Cuaca panas\")",
+        "print(\"Selesai\")"
+    ]
+}

@@ -1,0 +1,63 @@
+{
+    "id": "0403_if",
+    "ringkasan": "if menjalankan blok kode hanya ketika kondisinya True; baris yang menjorok adalah isi blok.",
+    "tag": [
+        "if",
+        "blok",
+        "indentasi"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Bentuk dasar",
+            "isi": "Tulis if, kondisi, lalu titik dua. Baris-baris berikutnya yang menjorok empat spasi adalah isi blok yang hanya jalan kalau kondisi True.",
+            "kode": [
+                "nilai = 85",
+                "if nilai >= 75:",
+                "    print(\"Lulus\")"
+            ]
+        },
+        {
+            "judul": "2. Kalau kondisi False",
+            "isi": "Jika kondisi False, seluruh blok dilewati tanpa pesan apa pun. Program lanjut ke baris berikutnya yang tidak menjorok.",
+            "kode": [
+                "nilai = 60",
+                "if nilai >= 75:",
+                "    print(\"Lulus\")",
+                "print(\"Pemeriksaan selesai\")"
+            ]
+        },
+        {
+            "judul": "3. Blok bisa berisi banyak baris",
+            "isi": "Semua baris yang sama-sama menjorok ikut dijalankan atau dilewati bersama. Baris pertama yang kembali rata kiri menandai akhir blok.",
+            "kode": [
+                "saldo = 80000",
+                "harga = 50000",
+                "if saldo >= harga:",
+                "    saldo -= harga",
+                "    print(\"Sisa saldo:\", saldo)"
+            ]
+        },
+        {
+            "judul": "4. Contoh: diskon member",
+            "isi": "Pelanggan member mendapat potongan. Kalau bukan member, harga tidak berubah.",
+            "kode": [
+                "harga = 100000",
+                "member = True",
+                "if member:",
+                "    harga = harga * 0.9",
+                "print(harga)"
+            ]
+        },
+        {
+            "judul": "5. Kesalahan umum",
+            "isi": "Pemula hampir selalu pernah lupa titik dua atau salah jorok.",
+            "jebakan": "Isi blok yang tidak menjorok menghasilkan IndentationError. Isi yang menjorok lebih dari baris lain di blok yang sama juga error."
+        }
+    ],
+    "area_coba": [
+        "jam = 21",
+        "if jam >= 18:",
+        "    print(\"Selamat malam\")",
+        "print(\"Terima kasih\")"
+    ]
+}

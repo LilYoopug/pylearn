@@ -1,0 +1,84 @@
+{
+    "id": "0304_perbandingan",
+    "ringkasan": "Operator perbandingan membandingkan dua nilai dan selalu menghasilkan True atau False.",
+    "tag": [
+        "==",
+        "!=",
+        ">",
+        "<",
+        "perbandingan"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Enam operator perbandingan",
+            "isi": "Hasil perbandingan adalah bool, bahan utama untuk mengambil keputusan di unit percabangan.",
+            "butir": [
+                {
+                    "label": "==",
+                    "contoh": "5 == 5",
+                    "deskripsi": "Sama dengan."
+                },
+                {
+                    "label": "!=",
+                    "contoh": "5 != 3",
+                    "deskripsi": "Tidak sama dengan."
+                },
+                {
+                    "label": ">  <",
+                    "contoh": "5 > 3, 5 < 3",
+                    "deskripsi": "Lebih besar, lebih kecil."
+                },
+                {
+                    "label": ">=  <=",
+                    "contoh": "5 >= 5, 3 <= 2",
+                    "deskripsi": "Lebih besar/kecil atau sama dengan."
+                }
+            ]
+        },
+        {
+            "judul": "2. Mencoba semuanya",
+            "isi": "Tebak hasilnya dulu sebelum menjalankan.",
+            "kode": [
+                "print(5 == 5)",
+                "print(5 != 3)",
+                "print(5 > 8)",
+                "print(5 >= 5)",
+                "print(3 <= 2)"
+            ]
+        },
+        {
+            "judul": "3. = versus ==",
+            "isi": "Satu sama dengan menyimpan, dua sama dengan bertanya. Menukar keduanya adalah kesalahan paling umum pemula.",
+            "kode": [
+                "umur = 17",
+                "print(umur == 17)",
+                "print(umur == 18)"
+            ],
+            "jebakan": "if umur = 17 adalah SyntaxError. Untuk membandingkan, selalu pakai ==."
+        },
+        {
+            "judul": "4. Membandingkan teks",
+            "isi": "String bisa dibandingkan sama atau tidak, dan juga diurutkan menurut abjad. Huruf besar dianggap lebih kecil daripada huruf kecil.",
+            "kode": [
+                "print(\"apel\" == \"apel\")",
+                "print(\"apel\" < \"jeruk\")",
+                "print(\"Apel\" == \"apel\")"
+            ]
+        },
+        {
+            "judul": "5. Perbandingan berantai",
+            "isi": "Python membolehkan menulis rentang seperti matematika. Cara ini lebih ringkas daripada menggabungkan dua perbandingan.",
+            "kode": [
+                "nilai = 75",
+                "print(60 <= nilai <= 100)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "saldo = 50000",
+        "harga = 35000",
+        "print(saldo >= harga)",
+        "print(saldo == harga)",
+        "print(10 <= saldo / harga <= 2)"
+    ]
+}

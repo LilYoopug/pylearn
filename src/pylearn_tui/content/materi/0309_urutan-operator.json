@@ -1,0 +1,83 @@
+{
+    "id": "0309_urutan-operator",
+    "ringkasan": "Prioritas operator menentukan urutan pengerjaan dalam ekspresi; kurung selalu menang dan membuat maksud jelas.",
+    "tag": [
+        "prioritas",
+        "urutan",
+        "kurung"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Matematika dulu, baru yang lain",
+            "isi": "Seperti di matematika, perkalian dikerjakan sebelum penjumlahan. 2 + 3 * 4 bernilai 14, bukan 20, karena 3 * 4 dihitung lebih dulu.",
+            "kode": [
+                "print(2 + 3 * 4)",
+                "print((2 + 3) * 4)"
+            ]
+        },
+        {
+            "judul": "2. Urutan dari tertinggi",
+            "isi": "Daftar singkat urutan prioritas, dari yang dikerjakan paling awal.",
+            "butir": [
+                {
+                    "label": "1",
+                    "contoh": "( )",
+                    "deskripsi": "Kurung selalu pertama."
+                },
+                {
+                    "label": "2",
+                    "contoh": "**",
+                    "deskripsi": "Pangkat."
+                },
+                {
+                    "label": "3",
+                    "contoh": "* / // %",
+                    "deskripsi": "Kali, bagi, sisa."
+                },
+                {
+                    "label": "4",
+                    "contoh": "+ -",
+                    "deskripsi": "Tambah, kurang."
+                },
+                {
+                    "label": "5",
+                    "contoh": "== != > < in is",
+                    "deskripsi": "Perbandingan."
+                },
+                {
+                    "label": "6",
+                    "contoh": "not, lalu and, lalu or",
+                    "deskripsi": "Logika."
+                }
+            ]
+        },
+        {
+            "judul": "3. Pangkat lebih kuat dari negatif",
+            "isi": "-2 ** 2 dibaca sebagai -(2 ** 2) sehingga hasilnya -4. Jika maksudmu kuadrat dari -2, beri kurung.",
+            "kode": [
+                "print(-2 ** 2)",
+                "print((-2) ** 2)"
+            ]
+        },
+        {
+            "judul": "4. Logika bertingkat",
+            "isi": "and lebih kuat dari or. Tanpa kurung, hasilnya bisa mengejutkan. Contoh: True or False and False dikerjakan sebagai True or (False and False).",
+            "kode": [
+                "print(True or False and False)",
+                "print((True or False) and False)"
+            ]
+        },
+        {
+            "judul": "5. Pakai kurung secara sadar",
+            "isi": "Jangan menghafal semua tingkat. Beri kurung setiap kali ekspresi lebih dari dua operator, dan pembacamu (termasuk dirimu sendiri nanti) akan berterima kasih.",
+            "jebakan": "Ekspresi seperti harga - diskon * jumlah dihitung sebagai harga - (diskon * jumlah). Tambahkan kurung jika maksudmu berbeda."
+        }
+    ],
+    "area_coba": [
+        "harga = 20000",
+        "diskon = 2000",
+        "jumlah = 3",
+        "print(harga - diskon * jumlah)",
+        "print((harga - diskon) * jumlah)"
+    ]
+}

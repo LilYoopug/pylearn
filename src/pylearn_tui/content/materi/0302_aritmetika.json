@@ -1,0 +1,83 @@
+{
+    "id": "0302_aritmetika",
+    "ringkasan": "Operator aritmetika: +, -, *, /, //, %, dan ** untuk menghitung angka.",
+    "tag": [
+        "aritmetika",
+        "modulus",
+        "pangkat"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Tujuh operator hitung",
+            "isi": "Python menyediakan tujuh operator aritmetika. Lima pertama sudah kamu kenal dari matematika, dua sisanya sangat berguna untuk pemrograman.",
+            "butir": [
+                {
+                    "label": "+  -  *",
+                    "contoh": "7 + 2, 7 - 2, 7 * 2",
+                    "deskripsi": "Tambah, kurang, kali."
+                },
+                {
+                    "label": "/",
+                    "contoh": "7 / 2",
+                    "deskripsi": "Bagi, hasil selalu float: 3.5."
+                },
+                {
+                    "label": "//",
+                    "contoh": "7 // 2",
+                    "deskripsi": "Bagi bulat: 3."
+                },
+                {
+                    "label": "%",
+                    "contoh": "7 % 2",
+                    "deskripsi": "Sisa bagi (modulus): 1."
+                },
+                {
+                    "label": "**",
+                    "contoh": "7 ** 2",
+                    "deskripsi": "Pangkat: 49."
+                }
+            ]
+        },
+        {
+            "judul": "2. Mencoba semuanya",
+            "isi": "Jalankan satu per satu dan cocokkan dengan tabel di atas.",
+            "kode": [
+                "print(7 + 2)",
+                "print(7 / 2)",
+                "print(7 // 2)",
+                "print(7 % 2)",
+                "print(7 ** 2)"
+            ]
+        },
+        {
+            "judul": "3. Modulus untuk genap dan ganjil",
+            "isi": "Angka genap jika sisanya 0 saat dibagi 2. Modulus juga dipakai untuk jam (putaran 24) dan menentukan kelompok bergilir.",
+            "kode": [
+                "print(10 % 2)",
+                "print(11 % 2)",
+                "print(100 % 7)"
+            ]
+        },
+        {
+            "judul": "4. Contoh: bagi rata dengan sisa",
+            "isi": "Pesanan 47 donat dimasukkan ke kotak berisi 6. Berapa kotak penuh dan berapa donat tersisa?",
+            "kode": [
+                "donat = 47",
+                "print(donat // 6)",
+                "print(donat % 6)"
+            ]
+        },
+        {
+            "judul": "5. Pembagian dengan nol",
+            "isi": "Python tidak bisa membagi dengan nol dan menghasilkan ZeroDivisionError. Cek pembagi sebelum membagi di program nyata.",
+            "jebakan": "5 / 0, 5 // 0, dan 5 % 0 semuanya menghasilkan ZeroDivisionError."
+        }
+    ],
+    "area_coba": [
+        "uang = 250000",
+        "anak = 4",
+        "print(uang // anak)",
+        "print(uang % anak)",
+        "print(2 ** 10)"
+    ]
+}
