@@ -12,7 +12,6 @@ from typing import Any
 
 from pylearn_tui.core import models as m
 
-# Program kecil yang dijalankan di proses terpisah.
 # Permintaan (JSON) masuk lewat stdin, hasilnya keluar lewat stdout dalam bentuk JSON.
 ANAK = r'''"""Dijalankan sebagai proses terpisah: permintaan JSON lewat stdin, hasil JSON lewat stdout."""
 import ast
@@ -175,7 +174,7 @@ def jelaskan(jenis: str, pesan: str) -> str:
             "atau tanda kutip/kurung yang tidak berpasangan.")
 
 
-def jalankan(kode: str, timeout: float = 5.0, variabel: dict[str, Any] | None = None,
+def jalankan(kode: str, timeout: float = 2.0, variabel: dict[str, Any] | None = None,
              ekspresi: str | None = None, data: str = "",
              masukan: list[str] | None = None, interaktif: bool = False) -> HasilJalan:
     """Menjalankan kode pelajar di proses terpisah dan mengembalikan hasilnya."""
