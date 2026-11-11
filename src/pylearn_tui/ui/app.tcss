@@ -141,6 +141,8 @@ TampilanBelajar { height: 1fr; }
 .chips { height: auto; }
 .chips.line { border-top: heavy $success; border-bottom: heavy $success; min-height: 5; margin-bottom: 1; }
 .chip { width: auto; min-width: 0; height: 3; padding: 0 1; margin-right: 1; }
+#editor { height: 8; border: tall $panel; background: $surface; margin-bottom: 1; }
+#sandbox { height: 7; border: tall $panel; background: $surface; margin-bottom: 1; }
 DialogKeluar, DialogKonfirmasi { align: center middle; background: #000000 65%; }
 #dlg Button { width: 100%; margin-top: 1; }
 
@@ -187,6 +189,7 @@ PyLearn.-mob .pane.off { display: none; }
 .mini { width: auto; min-width: 0; height: 3; padding: 0 1; margin-left: 1; }
 .term { width: 100%; height: auto; background: $surface; padding: 0; margin-bottom: 1; }
 .term.err { background: $error 8%; }
+#area { height: 12; border: tall $panel; background: $surface; margin-bottom: 0; }
 .obj { width: 100%; height: 3; border: tall $panel; padding: 0 1; margin-bottom: 0; }
 .obj.met { border: tall $success; color: $success; background: $success 12%; }
 #timer { width: 11; height: 3; border: tall $panel; content-align: center middle; margin-right: 1; }
@@ -287,6 +290,7 @@ TextArea > .text-area--cursor-line { background: $panel 40%; }
 #hint-card, #sol-card { border: tall $panel; }
 #posisi { margin: 1 0 1 0; height: 1; }
 .panel .codebox { padding: 0; }
+#ed-run, #sb-run { margin-bottom: 1; }
 #lbody .h1 { margin-bottom: 1; }
 /* header panel terminal / kode: setengah baris warna header di atas dan bawah judul, dengan garis tipis di bawahnya */
 .outhead { border-top: hkey $panel; border-bottom: hkey $panel; height: 3; background: $background; content-align: left middle; }
