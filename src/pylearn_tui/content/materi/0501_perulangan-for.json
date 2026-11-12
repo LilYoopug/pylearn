@@ -1,0 +1,40 @@
+{
+    "id": "0501_perulangan-for",
+    "ringkasan": "for mengulang blok untuk tiap angka dari range.",
+    "tag": [
+        "for",
+        "loop"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Bentuk",
+            "isi": "for menjalankan blok sekali untuk tiap item. Baris kepala diakhiri titik dua, dan variabel loop berisi item yang sedang diproses.",
+            "kode": [
+                "for i in range(3):",
+                "    print(i)"
+            ]
+        },
+        {
+            "judul": "2. Indentasi",
+            "isi": "Hanya baris yang menjorok yang diulang. Baris yang kembali ke tepi kiri dijalankan sekali setelah loop selesai.",
+            "kode": [
+                "for i in range(2):",
+                "    print(\"a\")",
+                "print(\"b\")"
+            ],
+            "jebakan": "Lupa titik dua menyebabkan SyntaxError."
+        },
+        {
+            "judul": "3. Teks",
+            "isi": "for tidak hanya untuk angka. Teks bisa dibaca huruf demi huruf.",
+            "kode": [
+                "for h in \"abc\":",
+                "    print(h)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "for i in range(5):",
+        "    print(i)"
+    ]
+}

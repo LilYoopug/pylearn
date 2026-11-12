@@ -230,5 +230,63 @@
         "is_ujian": true
       }
     ]
+  },
+  {
+    "id": "u5",
+    "judul": "Perulangan",
+    "warna": "#c43a6b",
+    "nuansa": "#992d53",
+    "daftar_pelajaran": [
+      {
+        "id": "0501_perulangan-for",
+        "judul": "Perulangan for",
+        "is_ujian": false
+      },
+      {
+        "id": "0502_range",
+        "judul": "Fungsi range",
+        "is_ujian": false
+      },
+      {
+        "id": "0503_while",
+        "judul": "Perulangan while",
+        "is_ujian": false
+      },
+      {
+        "id": "0504_akumulasi",
+        "judul": "Akumulasi",
+        "is_ujian": false
+      },
+      {
+        "id": "0505_tabel-perkalian",
+        "judul": "Misi: Tabel Perkalian",
+        "is_ujian": false
+      },
+      {
+        "id": "0506_break",
+        "judul": "Misi: break",
+        "is_ujian": false
+      },
+      {
+        "id": "0507_continue",
+        "judul": "Misi: continue",
+        "is_ujian": false
+      },
+      {
+        "id": "0508_loop-bersarang",
+        "judul": "Misi: Loop Bersarang",
+        "is_ujian": false
+      },
+      {
+        "id": "0509_validasi-input",
+        "judul": "Misi: Validasi Input",
+        "is_ujian": false
+      },
+      {
+        "id": "0510_ujian",
+        "judul": "Ujian Unit 5",
+        "is_ujian": true
+      }
+    ]
   }
 ]

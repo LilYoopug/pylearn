@@ -1,0 +1,41 @@
+{
+    "id": "0509_validasi-input",
+    "ringkasan": "Validasi memastikan data layak sebelum dipakai.",
+    "tag": [
+        "validasi",
+        "while"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Pola",
+            "isi": "Validasi berarti meminta ulang sampai data memenuhi syarat: baca, periksa, baca lagi.",
+            "kode": [
+                "s = \"\"",
+                "while s == \"\":",
+                "    s = input()",
+                "print(s)"
+            ]
+        },
+        {
+            "judul": "2. Angka",
+            "isi": "Ubah ketikan ke int sebelum dibandingkan, karena teks tidak bisa dibandingkan dengan angka.",
+            "kode": [
+                "n = 0",
+                "while n < 1:",
+                "    n = int(\"5\")",
+                "print(n)"
+            ]
+        },
+        {
+            "judul": "3. Jebakan",
+            "isi": "input() harus ada di dalam loop. Jika tidak, nilainya tidak pernah berubah.",
+            "jebakan": "input harus ada di dalam loop."
+        }
+    ],
+    "area_coba": [
+        "n = 3",
+        "while n > 0:",
+        "    print(n)",
+        "    n -= 1"
+    ]
+}
