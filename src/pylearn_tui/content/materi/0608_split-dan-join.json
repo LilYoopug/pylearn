@@ -1,0 +1,78 @@
+{
+    "id": "0608_split-dan-join",
+    "ringkasan": "split memecah teks menjadi list dan join menyatukannya lagi; keduanya kunci untuk memproses data berbentuk teks.",
+    "tag": [
+        "split",
+        "join",
+        "list"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Teks berisi banyak data",
+            "isi": "Satu baris teks seperti \"apel,jeruk,mangga\" sebenarnya berisi tiga item. Untuk memprosesnya, kita pecah dulu menjadi bagian-bagian kecil."
+        },
+        {
+            "judul": "2. split: memecah",
+            "isi": "split(pemisah) mengembalikan list string. Tanpa argumen, ia memecah di tiap spasi.",
+            "kode": [
+                "belanja = \"apel,jeruk,mangga\"",
+                "print(belanja.split(\",\"))",
+                "kalimat = \"aku suka belajar python\"",
+                "print(kalimat.split())"
+            ]
+        },
+        {
+            "judul": "3. Mengambil bagian tertentu",
+            "isi": "Hasil split adalah list, jadi kamu bisa mengakses tiap bagian dengan indeks, atau menghitung banyaknya.",
+            "kode": [
+                "tanggal = \"13-12-2026\"",
+                "bagian = tanggal.split(\"-\")",
+                "print(bagian[0])",
+                "print(bagian[2])",
+                "print(len(bagian))"
+            ]
+        },
+        {
+            "judul": "4. join: menyatukan",
+            "isi": "join adalah kebalikannya. Tulis pemisahnya lebih dulu, lalu isi list sebagai argumen.",
+            "butir": [
+                {
+                    "label": "\", \".join(daftar)",
+                    "contoh": "pisah koma dan spasi",
+                    "deskripsi": "Rapi untuk dibaca."
+                },
+                {
+                    "label": "\"-\".join(daftar)",
+                    "contoh": "pisah tanda hubung",
+                    "deskripsi": "Cocok untuk slug URL."
+                },
+                {
+                    "label": "\"\".join(daftar)",
+                    "contoh": "tanpa pemisah",
+                    "deskripsi": "Menempel langsung."
+                }
+            ],
+            "kode": [
+                "kata = [\"belajar\", \"python\", \"asyik\"]",
+                "print(\" \".join(kata))",
+                "print(\"-\".join(kata))"
+            ]
+        },
+        {
+            "judul": "5. Contoh: menghitung kata",
+            "isi": "Panjang list hasil split sama dengan jumlah kata. Ini dasar penghitung kata di aplikasi catatan.",
+            "kode": [
+                "catatan = \"rapat jam tiga di ruang dua\"",
+                "kata = catatan.split()",
+                "print(f\"Jumlah kata: {len(kata)}\")"
+            ],
+            "jebakan": "join hanya menerima list berisi string. Kalau ada angka, ubah dulu dengan str()."
+        }
+    ],
+    "area_coba": [
+        "data = \"Rina,17,Bandung\"",
+        "bagian = data.split(\",\")",
+        "print(bagian)",
+        "print(\" | \".join(bagian))"
+    ]
+}

@@ -288,5 +288,63 @@
         "is_ujian": true
       }
     ]
+  },
+  {
+    "id": "u6",
+    "judul": "String",
+    "warna": "#2f7d4f",
+    "nuansa": "#25623e",
+    "daftar_pelajaran": [
+      {
+        "id": "0601_memahami-string",
+        "judul": "Memahami String",
+        "is_ujian": false
+      },
+      {
+        "id": "0602_indexing",
+        "judul": "Indexing",
+        "is_ujian": false
+      },
+      {
+        "id": "0603_slicing",
+        "judul": "Slicing",
+        "is_ujian": false
+      },
+      {
+        "id": "0604_penyambungan-dan-pengulangan",
+        "judul": "Penyambungan dan Pengulangan",
+        "is_ujian": false
+      },
+      {
+        "id": "0605_metode-huruf",
+        "judul": "Metode Huruf",
+        "is_ujian": false
+      },
+      {
+        "id": "0606_metode-pencarian",
+        "judul": "Metode Pencarian",
+        "is_ujian": false
+      },
+      {
+        "id": "0607_metode-modifikasi",
+        "judul": "Metode Modifikasi",
+        "is_ujian": false
+      },
+      {
+        "id": "0608_split-dan-join",
+        "judul": "Split dan Join",
+        "is_ujian": false
+      },
+      {
+        "id": "0609_f-string-dan-format",
+        "judul": "F-String dan Format",
+        "is_ujian": false
+      },
+      {
+        "id": "0610_ujian",
+        "judul": "Ujian Unit 6",
+        "is_ujian": true
+      }
+    ]
   }
 ]
