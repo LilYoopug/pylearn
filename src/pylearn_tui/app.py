@@ -4,7 +4,11 @@ from pathlib import Path
 from textual.app import App
 from textual.binding import Binding
 
+from pylearn_tui.content.loader import muat_kurikulum, muat_pelajaran
+from pylearn_tui.core.progress import id_berikutnya
 from pylearn_tui.services import store
+from pylearn_tui.ui.screens.exam import LayarPengantarUjian, LayarUjian
+from pylearn_tui.ui.screens.lesson import LayarPelajaran, LayarStudio
 from pylearn_tui.ui.screens.main import LayarUtama
 from pylearn_tui.ui.theme import AKSEN, AKSEN_BAWAAN, buat_tema
 
@@ -87,3 +91,21 @@ class PyLearn(App):
     def action_toggle_mode(self):
         self.pengaturan.dark = not self.pengaturan.dark
         self.pasang_tema()
+
+    def mulai_pelajaran(self, id_pelajaran, lompat=None):
+        pelajaran = muat_pelajaran(id_pelajaran)
+        if pelajaran.jenis == "exam":
+            self.push_screen(LayarPengantarUjian(pelajaran, lompat))
+        elif pelajaran.jenis == "studio":
+            self.push_screen(LayarStudio(pelajaran))
+        else:
+            self.push_screen(LayarPelajaran(pelajaran))
+
+    def lanjut_berikutnya(self, id_pelajaran):
+        berikutnya = id_berikutnya(muat_kurikulum(), id_pelajaran)
+        self.pop_screen()
+        if berikutnya:
+            self.mulai_pelajaran(berikutnya)
+
+    def mulai_ujian(self, spek, lompat=None):
+        self.switch_screen(LayarUjian(spek, lompat))
