@@ -1,0 +1,38 @@
+{
+    "id": "0609_f-string-dan-format",
+    "ringkasan": "f-string dan karakter escape membuat keluaran rapi.",
+    "tag": [
+        "f-string",
+        "escape",
+        "format"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. f-string",
+            "isi": "Variabel ditulis dalam kurung kurawal.",
+            "kode": [
+                "umur = 17",
+                "print(f\"Umur {umur}\")"
+            ]
+        },
+        {
+            "judul": "2. Format angka",
+            "isi": ":.2f memberi dua desimal.",
+            "kode": [
+                "print(f\"{10/3:.2f}\")"
+            ]
+        },
+        {
+            "judul": "3. Escape",
+            "isi": "\\n baris baru, \\t tab.",
+            "kode": [
+                "print(\"a\\nb\")"
+            ],
+            "jebakan": "Lupa huruf f membuat kurawal tercetak apa adanya."
+        }
+    ],
+    "area_coba": [
+        "n = \"Sari\"",
+        "print(f\"Halo {n}\\n\\tSelamat\")"
+    ]
+}

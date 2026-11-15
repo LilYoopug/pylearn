@@ -1,0 +1,37 @@
+{
+    "id": "0508_loop-bersarang",
+    "ringkasan": "Loop bersarang untuk pola dua dimensi.",
+    "tag": [
+        "nested loop"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Urutan",
+            "isi": "Untuk setiap satu putaran loop luar, loop dalam berjalan dari awal sampai selesai.",
+            "kode": [
+                "for i in range(2):",
+                "    for j in range(3):",
+                "        print(i, j)"
+            ]
+        },
+        {
+            "judul": "2. Menyusun baris",
+            "isi": "Kumpulkan karakter ke variabel teks di loop dalam, lalu cetak sekali di loop luar.",
+            "kode": [
+                "b = \"\"",
+                "for j in range(4):",
+                "    b += \"#\"",
+                "print(b)"
+            ]
+        },
+        {
+            "judul": "3. Indentasi",
+            "isi": "Indentasi menunjukkan milik siapa sebuah baris. Tiap tingkat menjorok 4 spasi.",
+            "jebakan": "print di tingkat yang salah mengubah pola."
+        }
+    ],
+    "area_coba": [
+        "for i in range(1, 4):",
+        "    print(\"*\" * i)"
+    ]
+}

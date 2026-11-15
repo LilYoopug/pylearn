@@ -59,7 +59,7 @@ Button:focus { text-style: bold; background-tint: transparent; }
 .pad { margin-top: 1; }
 .grow { height: 1fr; }
 Input { width: 100%; height: 3; border: tall $panel; background: $surface; }
-Input:focus { border: tall $primary; }
+Input:focus { border: heavy $primary; }
 #name-save { height: 3; width: 14; min-width: 0; margin-right: 0; }
 #name-in { width: 1fr; }
 .tier { width: 100%; height: 5; text-align: left; content-align: left middle; padding: 0 1; margin-bottom: 1; background: $surface; }
@@ -141,6 +141,8 @@ TampilanBelajar { height: 1fr; }
 .chips { height: auto; }
 .chips.line { border-top: heavy $success; border-bottom: heavy $success; min-height: 5; margin-bottom: 1; }
 .chip { width: auto; min-width: 0; height: 3; padding: 0 1; margin-right: 1; }
+#editor { height: 8; border: tall $panel; background: $surface; margin-bottom: 1; }
+#sandbox { height: 7; border: tall $panel; background: $surface; margin-bottom: 1; }
 DialogKeluar, DialogKonfirmasi { align: center middle; background: #000000 65%; }
 #dlg Button { width: 100%; margin-top: 1; }
 
@@ -183,10 +185,12 @@ PyLearn.-mob .pane.off { display: none; }
 .cardhead { height: 3; width: 100%; }
 .cardhead .grow { width: 1fr; height: 1; }
 .cardhead.pad { margin-top: 1; height: 1; }
-.fname { color: $primary; border: tall $primary; padding: 0 1; width: auto; height: 3; content-align: left middle; }
+.fname { color: $primary; border: heavy $primary; padding: 0 1; width: auto; height: 3; content-align: left middle; }
 .mini { width: auto; min-width: 0; height: 3; padding: 0 1; margin-left: 1; }
 .term { width: 100%; height: auto; background: $surface; padding: 0; margin-bottom: 1; }
 .term.err { background: $error 8%; }
+#area { height: 12; border: tall $panel; background: $surface; margin-bottom: 0; }
+#editor:focus, #sandbox:focus, #area:focus { border: heavy $primary; }
 .obj { width: 100%; height: 3; border: tall $panel; padding: 0 1; margin-bottom: 0; }
 .obj.met { border: tall $success; color: $success; background: $success 12%; }
 #timer { width: 11; height: 3; border: tall $panel; content-align: center middle; margin-right: 1; }
@@ -229,7 +233,7 @@ PyLearn.-mob #dlg { width: 100%; border: none; border-top: tall $panel; }
 /* hasil */
 .stats { height: auto; margin-bottom: 1; }
 .stat { width: 1fr; height: 6; text-align: center; border: tall $panel; margin-right: 1; content-align: center middle; }
-.stat.g { border: tall #58cc02; } .stat.b { border: tall #1b8fcd; } .stat.p { border: tall $primary; } .stat.r { border: tall $error; }
+.stat.g { border: tall #58cc02; } .stat.b { border: tall #1b8fcd; } .stat.p { border: heavy $primary; } .stat.r { border: tall $error; }
 
 /* tombol netral kecil: tutup, salin, reset */
 .mini { height: 1; min-width: 0; width: 6; padding: 0; border: none; background: $panel; content-align: center middle; }
@@ -274,7 +278,7 @@ PyLearn.-mob #dlg { width: 100%; border: none; border-top: tall $panel; }
 
 /* panel kode + terminal: garis tepi tebal (mirip border 2px kartu web) */
 TextArea { border: tall $panel; background: $surface; padding: 0; }
-TextArea:focus { border: tall $primary; background: $surface; }
+TextArea:focus { border: heavy $primary; background: $surface; }
 TextArea > .text-area--cursor-line { background: $panel 40%; }
 .codebox, .codebox:focus { border: tall $panel; background: $surface; }
 .panel { border: tall $panel; }
@@ -283,10 +287,11 @@ TextArea > .text-area--cursor-line { background: $panel 40%; }
 .term { border: tall $panel; }
 .term.err { border: tall $error; }
 .edcard { border: none; padding: 0; background: transparent; }
-.mission.exam { border: tall $primary; }
+.mission.exam { border: heavy $primary; }
 #hint-card, #sol-card { border: tall $panel; }
 #posisi { margin: 1 0 1 0; height: 1; }
 .panel .codebox { padding: 0; }
+#ed-run, #sb-run { margin-bottom: 1; }
 #lbody .h1 { margin-bottom: 1; }
 /* header panel terminal / kode: setengah baris warna header di atas dan bawah judul, dengan garis tipis di bawahnya */
 .outhead { border-top: hkey $panel; border-bottom: hkey $panel; height: 3; background: $background; content-align: left middle; }
@@ -296,7 +301,7 @@ TextArea > .text-area--cursor-line { background: $panel 40%; }
 .cardhead.hdr { border-top: hkey $panel; border-bottom: hkey $panel; height: 3; background: $background; }
 /* wadah bergaris tebal: kartu materi, kartu misi, kartu editor (script.py .. Jalankan) */
 .lesson { border: tall $panel; }
-.mission { border: tall $primary; }
+.mission { border: heavy $primary; }
 .edcard { border: tall $panel; background: $surface; padding: 0 1; }
 .rd-intro { border: tall $success; }
 #rbody .lesson { margin-bottom: 1; }

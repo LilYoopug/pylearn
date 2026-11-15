@@ -1,0 +1,76 @@
+{
+    "id": "0607_metode-modifikasi",
+    "ringkasan": "replace, strip, dan zfill membersihkan serta memperbaiki teks; semuanya menghasilkan string baru.",
+    "tag": [
+        "replace",
+        "strip",
+        "membersihkan"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Teks dari dunia nyata itu kotor",
+            "isi": "Data dari formulir sering membawa spasi berlebih, tanda yang tidak seragam, atau format aneh. Method modifikasi membantumu membersihkannya sebelum diproses."
+        },
+        {
+            "judul": "2. replace: ganti sepotong teks",
+            "isi": "replace(lama, baru) mengganti semua kemunculan. Cocok misalnya untuk mengganti pemisah.",
+            "kode": [
+                "nomor = \"0812-3456-7890\"",
+                "print(nomor.replace(\"-\", \"\"))",
+                "print(nomor.replace(\"-\", \" \"))"
+            ]
+        },
+        {
+            "judul": "3. strip: buang spasi pinggir",
+            "isi": "Pengguna sering tak sengaja menambah spasi di awal atau akhir. strip membuangnya; lstrip hanya kiri, rstrip hanya kanan.",
+            "butir": [
+                {
+                    "label": "strip()",
+                    "contoh": "kiri dan kanan",
+                    "deskripsi": "Spasi dan baris baru."
+                },
+                {
+                    "label": "lstrip()",
+                    "contoh": "kiri saja",
+                    "deskripsi": "Awal teks."
+                },
+                {
+                    "label": "rstrip()",
+                    "contoh": "kanan saja",
+                    "deskripsi": "Akhir teks."
+                }
+            ],
+            "kode": [
+                "email = \"   rina@mail.com  \"",
+                "print(len(email))",
+                "bersih = email.strip()",
+                "print(len(bersih))",
+                "print(bersih)"
+            ]
+        },
+        {
+            "judul": "4. zfill: angka dengan nol di depan",
+            "isi": "Nomor antrean atau kode barang sering berformat 007. zfill menambah nol di depan sampai panjang yang diminta.",
+            "kode": [
+                "antrean = \"7\"",
+                "print(antrean.zfill(3))",
+                "print(str(42).zfill(5))"
+            ]
+        },
+        {
+            "judul": "5. Merangkai pembersih",
+            "isi": "Method bisa dirantai: hasil yang satu langsung diproses method berikutnya, dibaca dari kiri ke kanan.",
+            "kode": [
+                "mentah = \"  JAKARTA PUSAT  \"",
+                "rapi = mentah.strip().title()",
+                "print(rapi)"
+            ],
+            "jebakan": "replace dan strip tidak mengubah variabel asli. Simpan hasilnya: teks = teks.strip()."
+        }
+    ],
+    "area_coba": [
+        "kotor = \"  halo   dunia  \"",
+        "print(kotor.strip())",
+        "print(kotor.strip().replace(\"   \", \" \").title())"
+    ]
+}

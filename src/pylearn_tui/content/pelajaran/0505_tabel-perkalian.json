@@ -1,0 +1,73 @@
+{
+    "jenis": "studio",
+    "judul": "Tabel Perkalian",
+    "paragraf_belajar": [
+        "Pakai variabel loop di dalam print."
+    ],
+    "poin": [
+        "range(1, 6) untuk 1 sampai 5."
+    ],
+    "teks_misi": "Variabel angka sudah tersedia. Gunakan for dengan range(1, 6) untuk menampilkan hasil angka dikali 1, 2, 3, 4, lalu 5 dengan print(), satu hasil per baris.",
+    "kode_contoh": [
+        "for i in range(1, 3):",
+        "    print(i * 10)"
+    ],
+    "catatan_misi": "Contoh: jika angka = 3, output yang diharapkan adalah 3, 6, 9, 12, 15 pada lima baris.",
+    "data": [
+        "angka = 3"
+    ],
+    "awal": [
+        "# Tabel",
+        ""
+    ],
+    "teks_petunjuk": "Di dalam loop: print(angka * i)",
+    "kode_solusi": [
+        "for i in range(1, 6):",
+        "    print(angka * i)"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "3",
+                "6",
+                "9",
+                "12",
+                "15"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "angka": 2
+            },
+            "keluaran": [
+                "2",
+                "4",
+                "6",
+                "8",
+                "10"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "for"
+            ]
+        }
+    ],
+    "pesan_sukses": "Tabel perkaliannya jadi!",
+    "id": "0505_tabel-perkalian",
+    "contoh": {
+        "data": [
+            "angka = 7"
+        ],
+        "keluaran": [
+            "7",
+            "14",
+            "21",
+            "28",
+            "35"
+        ]
+    }
+}

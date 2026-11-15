@@ -1,0 +1,83 @@
+{
+    "id": "0604_penyambungan-dan-pengulangan",
+    "ringkasan": "Operator + menggabung string dan * mengulangnya; f-string adalah cara paling rapi menyusun kalimat dari variabel.",
+    "tag": [
+        "concatenation",
+        "repetition",
+        "f-string"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Menyambung teks",
+            "isi": "Notifikasi seperti \"Halo, Rina!\" disusun dari potongan teks dan nama pengguna. Operator + menyambung dua string menjadi satu.",
+            "kode": [
+                "depan = \"Rina\"",
+                "belakang = \"Putri\"",
+                "print(depan + \" \" + belakang)"
+            ]
+        },
+        {
+            "judul": "2. Mengulang teks",
+            "isi": "Operator * dengan bilangan bulat mengulang string. Berguna untuk garis pemisah atau dekorasi di terminal.",
+            "kode": [
+                "print(\"-\" * 20)",
+                "print(\"Ha\" * 3)",
+                "print(\"=\" * 5 + \" MENU \" + \"=\" * 5)"
+            ]
+        },
+        {
+            "judul": "3. Jangan campur teks dan angka",
+            "isi": "\"Umur: \" + 17 menghasilkan TypeError. Ubah angka jadi teks dengan str(), atau gunakan f-string.",
+            "kode": [
+                "umur = 17",
+                "print(\"Umur: \" + str(umur))"
+            ],
+            "jebakan": "\"Total: \" + 5000 menghasilkan TypeError, karena + tidak otomatis mengubah angka menjadi teks."
+        },
+        {
+            "judul": "4. f-string",
+            "isi": "Awali string dengan huruf f dan taruh variabel di dalam kurung kurawal. Python mengisi nilainya otomatis, tanpa str() dan tanpa banyak tanda +.",
+            "butir": [
+                {
+                    "label": "f\"{nama}\"",
+                    "contoh": "isi variabel",
+                    "deskripsi": "Nilai dimasukkan ke teks."
+                },
+                {
+                    "label": "f\"{a + b}\"",
+                    "contoh": "boleh ekspresi",
+                    "deskripsi": "Dihitung dulu lalu dimasukkan."
+                },
+                {
+                    "label": "f\"{harga:,}\"",
+                    "contoh": "pemisah ribuan",
+                    "deskripsi": "15000 jadi 15,000."
+                }
+            ],
+            "kode": [
+                "nama = \"Budi\"",
+                "saldo = 150000",
+                "print(f\"Halo {nama}, saldomu Rp{saldo:,}\")"
+            ]
+        },
+        {
+            "judul": "5. Contoh: struk mini",
+            "isi": "Kombinasikan tiga alat tadi untuk membuat struk sederhana.",
+            "kode": [
+                "barang = \"Kopi susu\"",
+                "harga = 18000",
+                "jumlah = 2",
+                "print(\"=\" * 22)",
+                "print(f\"{barang} x{jumlah}\")",
+                "print(f\"Total: Rp{harga * jumlah:,}\")",
+                "print(\"=\" * 22)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "nama = \"Dina\"",
+        "print(\"Halo, \" + nama + \"!\")",
+        "print(f\"Selamat datang, {nama}\")",
+        "print(\"*\" * 10)"
+    ]
+}

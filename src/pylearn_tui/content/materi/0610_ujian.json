@@ -1,0 +1,100 @@
+{
+    "id": "0610_ujian",
+    "ringkasan": "Rangkuman Unit 6: indeks, slicing, gabung dan ulang, method huruf, pencarian, pembersihan, split-join, dan validasi.",
+    "tag": [
+        "rangkuman",
+        "ujian",
+        "unit 6"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Indeks dan slicing",
+            "isi": "Indeks mulai dari 0, negatif dari belakang. Slice [a:b] mengambil dari a sampai sebelum b.",
+            "kode": [
+                "kata = \"PYTHON\"",
+                "print(kata[0], kata[-1])",
+                "print(kata[1:4])",
+                "print(kata[::-1])"
+            ]
+        },
+        {
+            "judul": "2. Menggabung dan menyusun",
+            "isi": "+ menyambung, * mengulang, f-string menyusun kalimat dari variabel tanpa str().",
+            "kode": [
+                "nama = \"Rina\"",
+                "print(f\"Halo {nama}! \" + \"=\" * 3)"
+            ]
+        },
+        {
+            "judul": "3. Merapikan huruf dan spasi",
+            "isi": "upper, lower, title, strip, dan replace menghasilkan string baru. Simpan hasilnya ke variabel.",
+            "kode": [
+                "teks = \"  halo DUNIA \"",
+                "print(teks.strip().title())"
+            ]
+        },
+        {
+            "judul": "4. Mencari dan menghitung",
+            "isi": "in untuk ya/tidak, find untuk posisi (-1 kalau tidak ada), count untuk jumlah.",
+            "kode": [
+                "t = \"satu dua satu\"",
+                "print(\"dua\" in t, t.find(\"satu\"), t.count(\"satu\"))"
+            ]
+        },
+        {
+            "judul": "5. Memecah dan menyatukan",
+            "isi": "split membuat list, join membuat string. Keduanya sering dipakai bergantian.",
+            "kode": [
+                "print(\"a,b,c\".split(\",\"))",
+                "print(\"-\".join([\"a\", \"b\", \"c\"]))"
+            ]
+        },
+        {
+            "judul": "6. Validasi dengan method is",
+            "isi": "isdigit, isalpha, isalnum menjawab True atau False. String kosong selalu False.",
+            "kode": [
+                "print(\"123\".isdigit(), \"abc\".isdigit(), \"\".isalpha())"
+            ]
+        },
+        {
+            "judul": "7. Kesalahan umum satu unit",
+            "isi": "Periksa daftar ini saat hasil stringmu tidak sesuai harapan.",
+            "butir": [
+                {
+                    "label": "kata[len(kata)]",
+                    "contoh": "IndexError",
+                    "deskripsi": "Indeks terakhir adalah len - 1."
+                },
+                {
+                    "label": "kata[0] = \"X\"",
+                    "contoh": "TypeError",
+                    "deskripsi": "String tidak bisa diubah per karakter."
+                },
+                {
+                    "label": "\"a\" + 1",
+                    "contoh": "TypeError",
+                    "deskripsi": "Pakai str() atau f-string."
+                },
+                {
+                    "label": "teks.strip()",
+                    "contoh": "tidak tersimpan",
+                    "deskripsi": "Tulis teks = teks.strip()."
+                },
+                {
+                    "label": "[0:3]",
+                    "contoh": "3 karakter",
+                    "deskripsi": "Akhir tidak ikut diambil."
+                }
+            ],
+            "jebakan": "Lupa bahwa method string mengembalikan string baru, sehingga variabel asli tidak berubah."
+        }
+    ],
+    "area_coba": [
+        "# Latihan rangkuman Unit 6",
+        "nama = \"  budi santoso  \"",
+        "rapi = nama.strip().title()",
+        "print(rapi)",
+        "print(rapi[0], len(rapi))",
+        "print(rapi.split())"
+    ]
+}

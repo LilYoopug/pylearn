@@ -1,0 +1,38 @@
+{
+    "id": "0502_range",
+    "ringkasan": "range(awal, akhir, langkah) menghasilkan deret angka.",
+    "tag": [
+        "range"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Satu argumen",
+            "isi": "range(n) menghasilkan n angka, dari 0 sampai n - 1.",
+            "kode": [
+                "for i in range(3):",
+                "    print(i)"
+            ]
+        },
+        {
+            "judul": "2. Dua argumen",
+            "isi": "range(awal, akhir) mulai dari awal dan berhenti sebelum akhir. Untuk menyertakan n, tulis n + 1.",
+            "kode": [
+                "for i in range(5, 8):",
+                "    print(i)"
+            ]
+        },
+        {
+            "judul": "3. Langkah",
+            "isi": "Argumen ketiga adalah jarak loncatan. Nilai negatif membuat hitungan mundur.",
+            "kode": [
+                "for i in range(6, 0, -2):",
+                "    print(i)"
+            ],
+            "jebakan": "Lupa + 1 membuat angka terakhir hilang."
+        }
+    ],
+    "area_coba": [
+        "for i in range(10, 0, -3):",
+        "    print(i)"
+    ]
+}

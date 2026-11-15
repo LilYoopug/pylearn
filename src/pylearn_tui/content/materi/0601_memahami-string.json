@@ -1,0 +1,80 @@
+{
+    "id": "0601_memahami-string",
+    "ringkasan": "String adalah urutan karakter bertanda kutip; hampir semua teks di aplikasi, dari nama pengguna sampai pesan chat, disimpan sebagai string.",
+    "tag": [
+        "string",
+        "karakter",
+        "len"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Teks ada di mana-mana",
+            "isi": "Nama akun, alamat email, isi chat, judul video: semuanya teks. Di Python, teks disimpan sebagai string, yaitu rangkaian karakter yang diapit tanda kutip. Tanda kutip tunggal dan ganda sama-sama boleh, asal pembuka dan penutupnya sama."
+        },
+        {
+            "judul": "2. Membuat string",
+            "isi": "Pilih kutip ganda kalau teksmu mengandung apostrof, dan kutip tunggal kalau teksmu mengandung kutip ganda. Dengan begitu kamu tidak perlu repot menghindarkannya.",
+            "kode": [
+                "nama = \"Rina\"",
+                "motto = 'Belajar \"pelan-pelan\" itu oke'",
+                "sapaan = \"Jangan lupa makan, ya\"",
+                "print(nama)",
+                "print(motto)",
+                "print(sapaan)"
+            ]
+        },
+        {
+            "judul": "3. Setiap karakter dihitung",
+            "isi": "Spasi, tanda baca, dan angka di dalam kutip juga karakter. Fungsi len() menghitung semuanya. Ini berguna misalnya untuk membatasi panjang caption atau password.",
+            "butir": [
+                {
+                    "label": "\"Halo\"",
+                    "contoh": "len = 4",
+                    "deskripsi": "Empat huruf."
+                },
+                {
+                    "label": "\"Halo dunia\"",
+                    "contoh": "len = 10",
+                    "deskripsi": "Spasi ikut dihitung."
+                },
+                {
+                    "label": "\"\"",
+                    "contoh": "len = 0",
+                    "deskripsi": "String kosong tetap string yang sah."
+                }
+            ],
+            "kode": [
+                "caption = \"Makan siang di warteg\"",
+                "print(len(caption))",
+                "print(len(\"\"))"
+            ]
+        },
+        {
+            "judul": "4. Angka dalam kutip bukan angka",
+            "isi": "\"25\" adalah teks, bukan bilangan. Kamu tidak bisa menjumlahkannya seperti angka biasa. Pakai int() kalau memang perlu menghitung.",
+            "kode": [
+                "umur_teks = \"25\"",
+                "umur = int(umur_teks)",
+                "print(type(umur_teks))",
+                "print(type(umur))",
+                "print(umur + 1)"
+            ],
+            "jebakan": "\"5\" + \"5\" menghasilkan \"55\" (digabung), bukan 10."
+        },
+        {
+            "judul": "5. Satu string, banyak baris",
+            "isi": "Untuk teks beberapa baris, pakai tiga tanda kutip. Cocok untuk pesan panjang atau struk sederhana.",
+            "kode": [
+                "struk = \"\"\"Bakso   15000",
+                "Es teh   5000",
+                "Total   20000\"\"\"",
+                "print(struk)"
+            ]
+        }
+    ],
+    "area_coba": [
+        "nama = \"Dina\"",
+        "print(nama)",
+        "print(len(nama))"
+    ]
+}

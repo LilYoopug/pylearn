@@ -1,0 +1,143 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Selama benar",
+            "isi": "while mengulang selama kondisinya True.",
+            "kode": [
+                "n = 0",
+                "while n < 3:",
+                "    print(n)",
+                "    n += 1"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Harus berubah",
+            "isi": "Kondisi harus suatu saat menjadi False.",
+            "kode": [
+                "x = 3",
+                "while x > 0:",
+                "    print(x)",
+                "    x -= 1"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa angka terakhir yang ditampilkan oleh kode berikut?",
+            "kode": [
+                "n = 1",
+                "while n < 3:",
+                "    print(n)",
+                "    n += 1"
+            ],
+            "opsi": [
+                "2",
+                "3",
+                "1",
+                "0"
+            ],
+            "jawaban": "2",
+            "penjelasan": "Saat n = 3 loop berhenti."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Perulangan berikut harus berjalan selama x kurang dari 2. Lengkapi dengan kata kunci yang tepat.",
+            "kode": [
+                "x = 0",
+                "___ x < 2:",
+                "    x += 1"
+            ],
+            "opsi": [
+                "while",
+                "for",
+                "if",
+                "until"
+            ],
+            "jawaban": "while",
+            "penjelasan": "while memakai kondisi."
+        },
+        {
+            "jenis": "study",
+            "judul": "for atau while?",
+            "isi": "for untuk jumlah putaran yang pasti, while untuk selama suatu syarat.",
+            "kode": [
+                "s = 1",
+                "while s < 20:",
+                "    s = s * 3",
+                "print(s)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang menambah variabel n sebanyak 1.",
+            "potongan": [
+                "n",
+                "+=",
+                "1",
+                "-="
+            ],
+            "jawaban": [
+                "n",
+                "+=",
+                "1"
+            ],
+            "penjelasan": "+= menambah."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel batas sudah tersedia. Mulai dari nilai = 1, gandakan nilai (nilai = nilai * 2) berulang kali dengan while selama nilai masih kurang dari batas. Setelah loop selesai, tampilkan nilai akhir dengan print().",
+            "tujuan": "Contoh: jika batas = 10, nilai berubah 1, 2, 4, 8, 16 dan output yang diharapkan adalah 16.",
+            "data": [
+                "batas = 10"
+            ],
+            "awal": [
+                "nilai = 1",
+                "print(nilai)"
+            ],
+            "kode_solusi": [
+                "nilai = 1",
+                "while nilai < batas:",
+                "    nilai = nilai * 2",
+                "print(nilai)"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "16"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "batas": 50
+                    },
+                    "keluaran": [
+                        "64"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "while"
+                    ]
+                }
+            ],
+            "penjelasan": "Loop berhenti saat nilai >= batas.",
+            "contoh": {
+                "data": [
+                    "batas = 20"
+                ],
+                "keluaran": [
+                    "32"
+                ]
+            }
+        }
+    ],
+    "id": "0503_while"
+}

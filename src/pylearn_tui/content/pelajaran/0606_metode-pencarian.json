@@ -1,0 +1,82 @@
+{
+    "jenis": "studio",
+    "judul": "Metode Pencarian",
+    "paragraf_belajar": [
+        "count(x) menghitung berapa kali x muncul. find(x) memberi indeks kemunculan pertama, atau -1 bila tidak ada."
+    ],
+    "poin": [
+        "kalimat.count(\"a\").",
+        "kalimat.find(\"a\") mengembalikan -1 bila tidak ada.",
+        "Indeks mulai dari 0."
+    ],
+    "teks_misi": "Variabel kalimat berisi sebuah kalimat. Dengan print(), tampilkan di baris pertama berapa kali kata \"kopi\" muncul (pakai count()), lalu di baris kedua posisi (indeks) kata \"suka\" (pakai find()).",
+    "kode_contoh": [
+        "print(\"banana\".count(\"a\"))",
+        "print(\"banana\".find(\"n\"))"
+    ],
+    "catatan_misi": "Output yang diharapkan: 2 pada baris pertama dan 5 pada baris kedua.",
+    "data": [
+        "kalimat = \"saya suka kopi, kopi enak\""
+    ],
+    "awal": [
+        "# Cetak count lalu find",
+        ""
+    ],
+    "teks_petunjuk": "Dua print: kalimat.count(\"kopi\") dan kalimat.find(\"suka\")",
+    "kode_solusi": [
+        "print(kalimat.count(\"kopi\"))",
+        "print(kalimat.find(\"suka\"))"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "keluaran": [
+                "2",
+                "5"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "kalimat": "kopi"
+            },
+            "keluaran": [
+                "1",
+                "-1"
+            ]
+        },
+        {
+            "jenis": "testcase",
+            "variabel": {
+                "kalimat": "suka teh"
+            },
+            "keluaran": [
+                "0",
+                "0"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "call:.count"
+            ]
+        },
+        {
+            "jenis": "sintaks",
+            "salah_satu": [
+                "call:.find"
+            ]
+        }
+    ],
+    "pesan_sukses": "Pencarian kata berhasil!",
+    "id": "0606_metode-pencarian",
+    "contoh": {
+        "data": [
+            "kalimat = \"kopi dan teh, saya suka kopi\""
+        ],
+        "keluaran": [
+            "2",
+            "19"
+        ]
+    }
+}

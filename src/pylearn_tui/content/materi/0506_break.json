@@ -1,0 +1,42 @@
+{
+    "id": "0506_break",
+    "ringkasan": "break keluar dari loop.",
+    "tag": [
+        "break"
+    ],
+    "daftar_bagian": [
+        {
+            "judul": "1. Fungsi",
+            "isi": "break langsung keluar dari loop. Sisa putaran tidak dijalankan.",
+            "kode": [
+                "for i in range(10):",
+                "    if i == 3:",
+                "        break",
+                "    print(i)"
+            ]
+        },
+        {
+            "judul": "2. Di while",
+            "isi": "while True berulang terus sampai bertemu break. Pastikan syarat menuju break bisa tercapai.",
+            "kode": [
+                "n = 0",
+                "while True:",
+                "    n += 1",
+                "    if n == 3:",
+                "        break",
+                "print(n)"
+            ]
+        },
+        {
+            "judul": "3. Letak",
+            "isi": "break hampir selalu berada di dalam if. Tanpa syarat, loop berhenti di putaran pertama.",
+            "jebakan": "break salah indentasi."
+        }
+    ],
+    "area_coba": [
+        "for h in \"python\":",
+        "    if h == \"h\":",
+        "        break",
+        "    print(h)"
+    ]
+}

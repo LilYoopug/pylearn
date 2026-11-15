@@ -1,0 +1,139 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Penampung",
+            "isi": "Siapkan variabel sebelum loop, lalu tambahkan di tiap putaran.",
+            "kode": [
+                "t = 0",
+                "for i in range(1, 4):",
+                "    t += i",
+                "print(t)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Menghitung banyaknya",
+            "isi": "Tambah 1 setiap syarat terpenuhi.",
+            "kode": [
+                "c = 0",
+                "for h in \"banana\":",
+                "    if h == \"a\":",
+                "        c += 1",
+                "print(c)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa nilai awal yang tepat untuk variabel penampung hasil penjumlahan?",
+            "opsi": [
+                "0",
+                "1",
+                "None",
+                "10"
+            ],
+            "jawaban": "0",
+            "penjelasan": "0 tidak mengubah jumlah."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan operator yang menambahkan i ke total pada tiap putaran.",
+            "kode": [
+                "total = 0",
+                "for i in range(3):",
+                "    total ___ i"
+            ],
+            "opsi": [
+                "+=",
+                "==",
+                "=",
+                "-="
+            ],
+            "jawaban": "+=",
+            "penjelasan": "+= menambah ke nilai lama."
+        },
+        {
+            "jenis": "study",
+            "judul": "Perkalian",
+            "isi": "Untuk hasil kali, mulai dari 1.",
+            "kode": [
+                "h = 1",
+                "for i in range(1, 5):",
+                "    h *= i",
+                "print(h)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu baris yang menambahkan i ke total.",
+            "potongan": [
+                "total",
+                "+=",
+                "i",
+                "=="
+            ],
+            "jawaban": [
+                "total",
+                "+=",
+                "i"
+            ],
+            "penjelasan": "== hanya membandingkan."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel n sudah tersedia. Siapkan variabel total bernilai 0, lalu gunakan for untuk menjumlahkan semua bilangan dari 1 sampai n ke total. Setelah loop, tampilkan total dengan print().",
+            "tujuan": "Contoh: jika n = 4, output yang diharapkan adalah 10.",
+            "data": [
+                "n = 4"
+            ],
+            "awal": [
+                "total = 0",
+                "print(total)"
+            ],
+            "kode_solusi": [
+                "total = 0",
+                "for i in range(1, n + 1):",
+                "    total += i",
+                "print(total)"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "10"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "n": 5
+                    },
+                    "keluaran": [
+                        "15"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "for",
+                        "while"
+                    ]
+                }
+            ],
+            "penjelasan": "Kumpulkan di total.",
+            "contoh": {
+                "data": [
+                    "n = 6"
+                ],
+                "keluaran": [
+                    "21"
+                ]
+            }
+        }
+    ],
+    "id": "0504_akumulasi"
+}
