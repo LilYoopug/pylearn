@@ -23,6 +23,7 @@ AKSEN = {
     "amber": "#e0a000",
     "blue": "#1b8fcd",
     "teal": "#14b8a6",
+    "yellow": "#fece37",
 }
 AKSEN_BAWAAN = "yellow"
 
