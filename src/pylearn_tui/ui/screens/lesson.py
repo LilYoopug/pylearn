@@ -398,9 +398,6 @@ class LayarHasil(Screen):
                 "masukan": item.masukan,
             })
 
-    def on_mount(self):
-        self.app.tandai_selesai([self.pelajaran.id])
-
     def compose(self) -> ComposeResult:
         daftar_hasil = self.daftar_hasil
         total = len(daftar_hasil)
@@ -428,6 +425,9 @@ class LayarHasil(Screen):
                     yield kotak_statistik(f"{coba_pertama}/{total}", "Langsung\nbenar", "b", IKON["check"])
                     yield kotak_statistik(str(self.salah), "Percobaan\nsalah", "r", IKON["cross"])
 
+                yield Label("Review Hasil Jawaban", classes="card-title pad")
+                for nomor, item in enumerate(daftar_hasil, 1):
+                    yield kartu_ulasan(nomor, item)
 
                 yield Horizontal(
                     Button("KEMBALI", id="res-retry"),
