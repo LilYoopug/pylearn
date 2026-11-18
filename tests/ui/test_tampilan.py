@@ -236,3 +236,4 @@ def test_warna_keluaran_ditentukan_flag_error_bukan_isi_teks():
 
             kotak.update("Baris 1: Exception: x", is_error=True)
             await pilot.pause()
+            assert RED in str(isi.render().spans[0].style)
