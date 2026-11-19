@@ -12,6 +12,7 @@ from typing import Any
 
 from pylearn_tui.core import models as m
 
+# Program kecil yang dijalankan di proses terpisah.
 # Permintaan (JSON) masuk lewat stdin, hasilnya keluar lewat stdout dalam bentuk JSON.
 ANAK = r'''"""Dijalankan sebagai proses terpisah: permintaan JSON lewat stdin, hasil JSON lewat stdout."""
 import ast
