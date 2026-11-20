@@ -1,145 +1,145 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Operator perbandingan",
+      "isi": "== sama dengan, != tidak sama, > lebih besar, < lebih kecil, >= lebih besar atau sama, <= lebih kecil atau sama. Hasilnya bool.",
+      "kode": [
+        "print(5 == 5)",
+        "print(5 != 5)",
+        "print(2 < 3)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "== bukan =",
+      "isi": "Satu = memberi nilai, dua == membandingkan. Jangan tertukar.",
+      "kode": [
+        "x = 4",
+        "print(x == 4)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+      "kode": [
+        "print(5 == 7)"
+      ],
+      "opsi": [
+        "False",
+        "True",
+        "5",
+        "Error"
+      ],
+      "jawaban": "False",
+      "penjelasan": "5 tidak sama dengan 7."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan operator yang memeriksa apakah dua nilai sama, sehingga hasilnya True.",
+      "kode": [
+        "print(3 ___ 3)  # True"
+      ],
+      "opsi": [
+        "==",
+        "=",
+        "!=",
+        ":="
+      ],
+      "jawaban": "==",
+      "penjelasan": "== membandingkan."
+    },
+    {
+      "jenis": "study",
+      "judul": "Membandingkan variabel",
+      "isi": "Perbandingan juga bisa antar variabel.",
+      "kode": [
+        "a = 3",
+        "b = 3",
+        "print(a == b)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan hasil pemeriksaan apakah a sama dengan b.",
+      "potongan": [
+        "print",
+        "(",
+        "a",
+        "==",
+        "b",
+        ")",
+        "="
+      ],
+      "jawaban": [
+        "print",
+        "(",
+        "a",
+        "==",
+        "b",
+        ")"
+      ],
+      "penjelasan": "= adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel a dan b sudah berisi angka. Periksa apakah a sama dengan b dengan operator ==, lalu tampilkan hasilnya (True atau False) dengan print().",
+      "tujuan": "Output yang diharapkan: False",
+      "data": [
+        "a = 5",
+        "b = 3"
+      ],
+      "awal": [
+        "# Cetak a == b"
+      ],
+      "kode_solusi": [
+        "print(a == b)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Operator perbandingan",
-            "isi": "== sama dengan, != tidak sama, > lebih besar, < lebih kecil, >= lebih besar atau sama, <= lebih kecil atau sama. Hasilnya bool.",
-            "kode": [
-                "print(5 == 5)",
-                "print(5 != 5)",
-                "print(2 < 3)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "False"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "== bukan =",
-            "isi": "Satu = memberi nilai, dua == membandingkan. Jangan tertukar.",
-            "kode": [
-                "x = 4",
-                "print(x == 4)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "a": 4,
+            "b": 4
+          },
+          "keluaran": [
+            "True"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
-            "kode": [
-                "print(5 == 7)"
-            ],
-            "opsi": [
-                "False",
-                "True",
-                "5",
-                "Error"
-            ],
-            "jawaban": "False",
-            "penjelasan": "5 tidak sama dengan 7."
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:print"
+          ]
         },
         {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan operator yang memeriksa apakah dua nilai sama, sehingga hasilnya True.",
-            "kode": [
-                "print(3 ___ 3)  # True"
-            ],
-            "opsi": [
-                "==",
-                "=",
-                "!=",
-                ":="
-            ],
-            "jawaban": "==",
-            "penjelasan": "== membandingkan."
-        },
-        {
-            "jenis": "study",
-            "judul": "Membandingkan variabel",
-            "isi": "Perbandingan juga bisa antar variabel.",
-            "kode": [
-                "a = 3",
-                "b = 3",
-                "print(a == b)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan hasil pemeriksaan apakah a sama dengan b.",
-            "potongan": [
-                "print",
-                "(",
-                "a",
-                "==",
-                "b",
-                ")",
-                "="
-            ],
-            "jawaban": [
-                "print",
-                "(",
-                "a",
-                "==",
-                "b",
-                ")"
-            ],
-            "penjelasan": "= adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel a dan b sudah berisi angka. Periksa apakah a sama dengan b dengan operator ==, lalu tampilkan hasilnya (True atau False) dengan print().",
-            "tujuan": "Output yang diharapkan: False",
-            "data": [
-                "a = 5",
-                "b = 3"
-            ],
-            "awal": [
-                "# Cetak a == b"
-            ],
-            "kode_solusi": [
-                "print(a == b)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "False"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "a": 4,
-                        "b": 4
-                    },
-                    "keluaran": [
-                        "True"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:print"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "=="
-                    ]
-                }
-            ],
-            "penjelasan": "Gunakan dua tanda sama dengan.",
-            "contoh": {
-                "data": [
-                    "a = 4",
-                    "b = 4"
-                ],
-                "keluaran": [
-                    "True"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "=="
+          ]
         }
-    ],
-    "id": "0304_perbandingan"
+      ],
+      "penjelasan": "Gunakan dua tanda sama dengan.",
+      "contoh": {
+        "data": [
+          "a = 4",
+          "b = 4"
+        ],
+        "keluaran": [
+          "True"
+        ]
+      }
+    }
+  ],
+  "id": "0304_perbandingan"
 }

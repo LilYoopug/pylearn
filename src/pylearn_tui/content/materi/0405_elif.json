@@ -1,93 +1,93 @@
 {
-    "id": "0405_elif",
-    "ringkasan": "elif menambah syarat berurutan; Python berhenti di syarat pertama yang True, sehingga urutan sangat penting.",
-    "tag": [
-        "elif",
-        "banyak jalur",
-        "urutan"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Lebih dari dua pilihan",
-            "isi": "Kalau pilihannya banyak, seperti predikat nilai A, B, C, rangkai syarat dengan elif. Python memeriksanya dari atas dan menjalankan blok pertama yang cocok.",
-            "kode": [
-                "nilai = 82",
-                "if nilai >= 90:",
-                "    print(\"A\")",
-                "elif nilai >= 80:",
-                "    print(\"B\")",
-                "elif nilai >= 70:",
-                "    print(\"C\")",
-                "else:",
-                "    print(\"D\")"
-            ]
-        },
-        {
-            "judul": "2. Hanya satu blok yang jalan",
-            "isi": "Begitu satu syarat True, sisa elif dan else dilewati meskipun syarat-syaratnya juga True. Itulah mengapa 82 tidak sekaligus jadi B dan C.",
-            "butir": [
-                {
-                    "label": "if",
-                    "contoh": "diperiksa pertama",
-                    "deskripsi": "Syarat paling ketat biasanya di atas."
-                },
-                {
-                    "label": "elif",
-                    "contoh": "diperiksa berikutnya",
-                    "deskripsi": "Boleh banyak."
-                },
-                {
-                    "label": "else",
-                    "contoh": "paling akhir",
-                    "deskripsi": "Opsional, menangkap sisa kasus."
-                }
-            ]
-        },
-        {
-            "judul": "3. Urutan syarat menentukan hasil",
-            "isi": "Jika kamu menaruh syarat longgar di atas, syarat ketat di bawahnya tidak pernah tercapai.",
-            "kode": [
-                "nilai = 95",
-                "if nilai >= 70:",
-                "    print(\"C\")",
-                "elif nilai >= 90:",
-                "    print(\"A\")"
-            ],
-            "jebakan": "Nilai 95 tercetak C karena >= 70 sudah True lebih dulu. Urutkan dari syarat paling ketat."
-        },
-        {
-            "judul": "4. Contoh: tarif parkir",
-            "isi": "Tarif parkir turun naik sesuai durasi. elif memudahkan menyusun tingkatan itu.",
-            "kode": [
-                "jam = 5",
-                "if jam <= 1:",
-                "    tarif = 3000",
-                "elif jam <= 4:",
-                "    tarif = 6000",
-                "else:",
-                "    tarif = 10000",
-                "print(tarif)"
-            ]
-        },
-        {
-            "judul": "5. if berderet bukan elif",
-            "isi": "Dua if berurutan diperiksa terpisah, dan keduanya bisa jalan. elif menjamin hanya satu pilihan. Pilih sesuai maksudmu.",
-            "kode": [
-                "x = 15",
-                "if x > 10:",
-                "    print(\"besar\")",
-                "if x > 5:",
-                "    print(\"sedang\")"
-            ]
-        }
-    ],
-    "area_coba": [
-        "skor = 74",
-        "if skor >= 85:",
-        "    print(\"Sangat baik\")",
-        "elif skor >= 70:",
-        "    print(\"Baik\")",
+  "id": "0405_elif",
+  "ringkasan": "elif menambah syarat berurutan; Python berhenti di syarat pertama yang True, sehingga urutan sangat penting.",
+  "tag": [
+    "elif",
+    "banyak jalur",
+    "urutan"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Lebih dari dua pilihan",
+      "isi": "Kalau pilihannya banyak, seperti predikat nilai A, B, C, rangkai syarat dengan elif. Python memeriksanya dari atas dan menjalankan blok pertama yang cocok.",
+      "kode": [
+        "nilai = 82",
+        "if nilai >= 90:",
+        "    print(\"A\")",
+        "elif nilai >= 80:",
+        "    print(\"B\")",
+        "elif nilai >= 70:",
+        "    print(\"C\")",
         "else:",
-        "    print(\"Perlu belajar\")"
-    ]
+        "    print(\"D\")"
+      ]
+    },
+    {
+      "judul": "2. Hanya satu blok yang jalan",
+      "isi": "Begitu satu syarat True, sisa elif dan else dilewati meskipun syarat-syaratnya juga True. Itulah mengapa 82 tidak sekaligus jadi B dan C.",
+      "butir": [
+        {
+          "label": "if",
+          "contoh": "diperiksa pertama",
+          "deskripsi": "Syarat paling ketat biasanya di atas."
+        },
+        {
+          "label": "elif",
+          "contoh": "diperiksa berikutnya",
+          "deskripsi": "Boleh banyak."
+        },
+        {
+          "label": "else",
+          "contoh": "paling akhir",
+          "deskripsi": "Opsional, menangkap sisa kasus."
+        }
+      ]
+    },
+    {
+      "judul": "3. Urutan syarat menentukan hasil",
+      "isi": "Jika kamu menaruh syarat longgar di atas, syarat ketat di bawahnya tidak pernah tercapai.",
+      "kode": [
+        "nilai = 95",
+        "if nilai >= 70:",
+        "    print(\"C\")",
+        "elif nilai >= 90:",
+        "    print(\"A\")"
+      ],
+      "jebakan": "Nilai 95 tercetak C karena >= 70 sudah True lebih dulu. Urutkan dari syarat paling ketat."
+    },
+    {
+      "judul": "4. Contoh: tarif parkir",
+      "isi": "Tarif parkir turun naik sesuai durasi. elif memudahkan menyusun tingkatan itu.",
+      "kode": [
+        "jam = 5",
+        "if jam <= 1:",
+        "    tarif = 3000",
+        "elif jam <= 4:",
+        "    tarif = 6000",
+        "else:",
+        "    tarif = 10000",
+        "print(tarif)"
+      ]
+    },
+    {
+      "judul": "5. if berderet bukan elif",
+      "isi": "Dua if berurutan diperiksa terpisah, dan keduanya bisa jalan. elif menjamin hanya satu pilihan. Pilih sesuai maksudmu.",
+      "kode": [
+        "x = 15",
+        "if x > 10:",
+        "    print(\"besar\")",
+        "if x > 5:",
+        "    print(\"sedang\")"
+      ]
+    }
+  ],
+  "area_coba": [
+    "skor = 74",
+    "if skor >= 85:",
+    "    print(\"Sangat baik\")",
+    "elif skor >= 70:",
+    "    print(\"Baik\")",
+    "else:",
+    "    print(\"Perlu belajar\")"
+  ]
 }

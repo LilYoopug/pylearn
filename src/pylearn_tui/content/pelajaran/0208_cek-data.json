@@ -1,74 +1,74 @@
 {
-    "jenis": "studio",
-    "judul": "Cek Data",
-    "paragraf_belajar": [
-        "isinstance memberi jawaban True atau False yang bisa langsung dicetak."
-    ],
-    "poin": [
-        "Satu print untuk satu pemeriksaan."
-    ],
-    "teks_misi": "Variabel nilai berisi angka 5. Dengan print(), tampilkan hasil isinstance(nilai, int) pada baris pertama, lalu hasil isinstance(nilai, str) pada baris kedua.",
-    "kode_contoh": [
-        "v = 2.0",
-        "print(isinstance(v, float))"
-    ],
-    "catatan_misi": "Output yang diharapkan: True pada baris pertama dan False pada baris kedua.",
-    "data": [
-        "nilai = 5"
-    ],
-    "awal": [
-        "# Dua pemeriksaan",
-        ""
-    ],
-    "teks_petunjuk": "isinstance(nilai, int) lalu isinstance(nilai, str)",
-    "kode_solusi": [
-        "print(isinstance(nilai, int))",
-        "print(isinstance(nilai, str))"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "True",
-                "False"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "nilai": "5"
-            },
-            "keluaran": [
-                "False",
-                "True"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "nilai": 5.0
-            },
-            "keluaran": [
-                "False",
-                "False"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:isinstance"
-            ]
-        }
-    ],
-    "pesan_sukses": "Pemeriksaan tipenya benar!",
-    "id": "0208_cek-data",
-    "contoh": {
-        "data": [
-            "nilai = \"lima\""
-        ],
-        "keluaran": [
-            "False",
-            "True"
-        ]
+  "jenis": "studio",
+  "judul": "Cek Data",
+  "paragraf_belajar": [
+    "isinstance memberi jawaban True atau False yang bisa langsung dicetak."
+  ],
+  "poin": [
+    "Satu print untuk satu pemeriksaan."
+  ],
+  "teks_misi": "Variabel nilai berisi angka 5. Dengan print(), tampilkan hasil isinstance(nilai, int) pada baris pertama, lalu hasil isinstance(nilai, str) pada baris kedua.",
+  "kode_contoh": [
+    "v = 2.0",
+    "print(isinstance(v, float))"
+  ],
+  "catatan_misi": "Output yang diharapkan: True pada baris pertama dan False pada baris kedua.",
+  "data": [
+    "nilai = 5"
+  ],
+  "awal": [
+    "# Dua pemeriksaan",
+    ""
+  ],
+  "teks_petunjuk": "isinstance(nilai, int) lalu isinstance(nilai, str)",
+  "kode_solusi": [
+    "print(isinstance(nilai, int))",
+    "print(isinstance(nilai, str))"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "True",
+        "False"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "nilai": "5"
+      },
+      "keluaran": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "nilai": 5.0
+      },
+      "keluaran": [
+        "False",
+        "False"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:isinstance"
+      ]
     }
+  ],
+  "pesan_sukses": "Pemeriksaan tipenya benar!",
+  "id": "0208_cek-data",
+  "contoh": {
+    "data": [
+      "nilai = \"lima\""
+    ],
+    "keluaran": [
+      "False",
+      "True"
+    ]
+  }
 }

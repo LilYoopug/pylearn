@@ -1,40 +1,40 @@
 {
-    "id": "0101_program-pertama",
-    "ringkasan": "print() menampilkan teks atau hasil hitungan; program berjalan dari atas ke bawah.",
-    "tag": [
-        "print",
-        "teks",
-        "komentar"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Instruksi berurutan",
-            "isi": "Program adalah daftar perintah. Python membacanya dari atas ke bawah, satu baris selesai dulu baru lanjut ke baris berikutnya, jadi urutan baris menentukan urutan hasil.",
-            "kode": [
-                "print(\"Satu\")",
-                "print(\"Dua\")"
-            ]
-        },
-        {
-            "judul": "2. Teks vs angka",
-            "isi": "Teks di dalam kutip ditampilkan persis seperti yang ditulis. Tanpa kutip, Python menganggapnya angka atau perhitungan dan menampilkan hasilnya.",
-            "kode": [
-                "print(\"10 - 4\")",
-                "print(10 - 4)"
-            ],
-            "jebakan": "Lupa menutup kutip menyebabkan SyntaxError."
-        },
-        {
-            "judul": "3. Komentar",
-            "isi": "Tanda # memulai komentar. Python mengabaikannya, jadi komentar dipakai untuk menjelaskan maksud kode kepada orang yang membaca, termasuk dirimu nanti.",
-            "kode": [
-                "# catatan untuk pembaca",
-                "print(\"ok\")"
-            ]
-        }
-    ],
-    "area_coba": [
-        "print(\"Halo\")",
-        "print(5 + 5)"
-    ]
+  "id": "0101_program-pertama",
+  "ringkasan": "print() menampilkan teks atau hasil hitungan; program berjalan dari atas ke bawah.",
+  "tag": [
+    "print",
+    "teks",
+    "komentar"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Instruksi berurutan",
+      "isi": "Program adalah daftar perintah. Python membacanya dari atas ke bawah, satu baris selesai dulu baru lanjut ke baris berikutnya, jadi urutan baris menentukan urutan hasil.",
+      "kode": [
+        "print(\"Satu\")",
+        "print(\"Dua\")"
+      ]
+    },
+    {
+      "judul": "2. Teks vs angka",
+      "isi": "Teks di dalam kutip ditampilkan persis seperti yang ditulis. Tanpa kutip, Python menganggapnya angka atau perhitungan dan menampilkan hasilnya.",
+      "kode": [
+        "print(\"10 - 4\")",
+        "print(10 - 4)"
+      ],
+      "jebakan": "Lupa menutup kutip menyebabkan SyntaxError."
+    },
+    {
+      "judul": "3. Komentar",
+      "isi": "Tanda # memulai komentar. Python mengabaikannya, jadi komentar dipakai untuk menjelaskan maksud kode kepada orang yang membaca, termasuk dirimu nanti.",
+      "kode": [
+        "# catatan untuk pembaca",
+        "print(\"ok\")"
+      ]
+    }
+  ],
+  "area_coba": [
+    "print(\"Halo\")",
+    "print(5 + 5)"
+  ]
 }

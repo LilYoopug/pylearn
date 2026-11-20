@@ -1,144 +1,144 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "String itu urutan huruf",
+      "isi": "String adalah urutan karakter: huruf, angka, spasi, dan simbol. Panjangnya dihitung dengan len().",
+      "kode": [
+        "kata = \"Belajar\"",
+        "print(len(kata))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Tanda kutip",
+      "isi": "String ditulis dengan kutip tunggal atau ganda. Spasi juga dihitung sebagai karakter.",
+      "kode": [
+        "print(len(\"a b\"))",
+        "print(len('Hai'))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai yang ditampilkan oleh kode berikut? (Spasi juga dihitung sebagai karakter.)",
+      "kode": [
+        "print(len(\"a b\"))"
+      ],
+      "opsi": [
+        "3",
+        "2",
+        "4",
+        "Error"
+      ],
+      "jawaban": "3",
+      "penjelasan": "a, spasi, dan b adalah tiga karakter."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan fungsi yang menghitung jumlah karakter pada teks, sehingga hasilnya 6.",
+      "kode": [
+        "print(___(\"Python\"))  # 6"
+      ],
+      "opsi": [
+        "len",
+        "sum",
+        "type",
+        "max"
+      ],
+      "jawaban": "len",
+      "penjelasan": "len() menghitung karakter."
+    },
+    {
+      "jenis": "study",
+      "judul": "String kosong",
+      "isi": "\"\" adalah string kosong dengan panjang 0.",
+      "kode": [
+        "print(len(\"\"))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan jumlah karakter pada variabel kata.",
+      "potongan": [
+        "print",
+        "(",
+        "len",
+        "(",
+        "kata",
+        ")",
+        ")",
+        "sum"
+      ],
+      "jawaban": [
+        "print",
+        "(",
+        "len",
+        "(",
+        "kata",
+        ")",
+        ")"
+      ],
+      "penjelasan": "sum adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel kata sudah berisi sebuah teks. Hitung jumlah karakternya dengan len(), lalu tampilkan hasilnya dengan print().",
+      "tujuan": "Output yang diharapkan: 7",
+      "data": [
+        "kata = \"Belajar\""
+      ],
+      "awal": [
+        "# Cetak len(kata)"
+      ],
+      "kode_solusi": [
+        "print(len(kata))"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "String itu urutan huruf",
-            "isi": "String adalah urutan karakter: huruf, angka, spasi, dan simbol. Panjangnya dihitung dengan len().",
-            "kode": [
-                "kata = \"Belajar\"",
-                "print(len(kata))"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "7"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Tanda kutip",
-            "isi": "String ditulis dengan kutip tunggal atau ganda. Spasi juga dihitung sebagai karakter.",
-            "kode": [
-                "print(len(\"a b\"))",
-                "print(len('Hai'))"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "kata": "Hi"
+          },
+          "keluaran": [
+            "2"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Berapa nilai yang ditampilkan oleh kode berikut? (Spasi juga dihitung sebagai karakter.)",
-            "kode": [
-                "print(len(\"a b\"))"
-            ],
-            "opsi": [
-                "3",
-                "2",
-                "4",
-                "Error"
-            ],
-            "jawaban": "3",
-            "penjelasan": "a, spasi, dan b adalah tiga karakter."
+          "jenis": "testcase",
+          "variabel": {
+            "kata": ""
+          },
+          "keluaran": [
+            "0"
+          ]
         },
         {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan fungsi yang menghitung jumlah karakter pada teks, sehingga hasilnya 6.",
-            "kode": [
-                "print(___(\"Python\"))  # 6"
-            ],
-            "opsi": [
-                "len",
-                "sum",
-                "type",
-                "max"
-            ],
-            "jawaban": "len",
-            "penjelasan": "len() menghitung karakter."
-        },
-        {
-            "jenis": "study",
-            "judul": "String kosong",
-            "isi": "\"\" adalah string kosong dengan panjang 0.",
-            "kode": [
-                "print(len(\"\"))"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan jumlah karakter pada variabel kata.",
-            "potongan": [
-                "print",
-                "(",
-                "len",
-                "(",
-                "kata",
-                ")",
-                ")",
-                "sum"
-            ],
-            "jawaban": [
-                "print",
-                "(",
-                "len",
-                "(",
-                "kata",
-                ")",
-                ")"
-            ],
-            "penjelasan": "sum adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel kata sudah berisi sebuah teks. Hitung jumlah karakternya dengan len(), lalu tampilkan hasilnya dengan print().",
-            "tujuan": "Output yang diharapkan: 7",
-            "data": [
-                "kata = \"Belajar\""
-            ],
-            "awal": [
-                "# Cetak len(kata)"
-            ],
-            "kode_solusi": [
-                "print(len(kata))"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "7"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "kata": "Hi"
-                    },
-                    "keluaran": [
-                        "2"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "kata": ""
-                    },
-                    "keluaran": [
-                        "0"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:len"
-                    ]
-                }
-            ],
-            "penjelasan": "Pakai len(kata).",
-            "contoh": {
-                "data": [
-                    "kata = \"Indonesia\""
-                ],
-                "keluaran": [
-                    "9"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:len"
+          ]
         }
-    ],
-    "id": "0601_memahami-string"
+      ],
+      "penjelasan": "Pakai len(kata).",
+      "contoh": {
+        "data": [
+          "kata = \"Indonesia\""
+        ],
+        "keluaran": [
+          "9"
+        ]
+      }
+    }
+  ],
+  "id": "0601_memahami-string"
 }

@@ -1,39 +1,39 @@
 {
-    "id": "0510_ujian",
-    "ringkasan": "Rangkuman for, range, while, break, continue.",
-    "tag": [
-        "rangkuman",
-        "ujian"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. for",
-            "isi": "Ulang: for dipakai saat item atau jumlah putaran sudah jelas.",
-            "kode": [
-                "for i in range(2):",
-                "    print(i)"
-            ]
-        },
-        {
-            "judul": "2. while",
-            "isi": "Ulang: while dipakai saat putaran bergantung pada syarat.",
-            "kode": [
-                "x = 2",
-                "while x > 0:",
-                "    x -= 1",
-                "print(x)"
-            ]
-        },
-        {
-            "judul": "3. Kendali",
-            "isi": "Ulang: break menghentikan loop, continue melewati satu putaran.",
-            "jebakan": "Loop while harus punya jalan keluar."
-        }
-    ],
-    "area_coba": [
-        "for i in range(1, 6):",
-        "    if i == 4:",
-        "        break",
+  "id": "0510_ujian",
+  "ringkasan": "Rangkuman for, range, while, break, continue.",
+  "tag": [
+    "rangkuman",
+    "ujian"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. for",
+      "isi": "Ulang: for dipakai saat item atau jumlah putaran sudah jelas.",
+      "kode": [
+        "for i in range(2):",
         "    print(i)"
-    ]
+      ]
+    },
+    {
+      "judul": "2. while",
+      "isi": "Ulang: while dipakai saat putaran bergantung pada syarat.",
+      "kode": [
+        "x = 2",
+        "while x > 0:",
+        "    x -= 1",
+        "print(x)"
+      ]
+    },
+    {
+      "judul": "3. Kendali",
+      "isi": "Ulang: break menghentikan loop, continue melewati satu putaran.",
+      "jebakan": "Loop while harus punya jalan keluar."
+    }
+  ],
+  "area_coba": [
+    "for i in range(1, 6):",
+    "    if i == 4:",
+    "        break",
+    "    print(i)"
+  ]
 }

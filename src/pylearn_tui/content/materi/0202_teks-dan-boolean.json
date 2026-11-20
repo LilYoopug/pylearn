@@ -1,39 +1,39 @@
 {
-    "id": "0202_teks-dan-boolean",
-    "ringkasan": "str menyimpan teks, bool menyimpan True atau False.",
-    "tag": [
-        "str",
-        "bool",
-        "len"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. String",
-            "isi": "str adalah teks dan selalu diapit kutip, tunggal atau ganda. Tanda + menyambung dua teks.",
-            "kode": [
-                "nama = \"Sari\"",
-                "print(nama + \"!\")"
-            ]
-        },
-        {
-            "judul": "2. Boolean",
-            "isi": "bool hanya punya dua nilai, True dan False, dengan huruf awal kapital. Dipakai untuk menyatakan ya atau tidak.",
-            "kode": [
-                "hujan = False",
-                "print(hujan)"
-            ],
-            "jebakan": "true dengan huruf kecil menyebabkan NameError."
-        },
-        {
-            "judul": "3. Panjang teks",
-            "isi": "len menghitung jumlah karakter, termasuk spasi dan tanda baca.",
-            "kode": [
-                "print(len(\"a b\"))"
-            ]
-        }
-    ],
-    "area_coba": [
-        "k = \"Python\"",
-        "print(len(k))"
-    ]
+  "id": "0202_teks-dan-boolean",
+  "ringkasan": "str menyimpan teks, bool menyimpan True atau False.",
+  "tag": [
+    "str",
+    "bool",
+    "len"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. String",
+      "isi": "str adalah teks dan selalu diapit kutip, tunggal atau ganda. Tanda + menyambung dua teks.",
+      "kode": [
+        "nama = \"Sari\"",
+        "print(nama + \"!\")"
+      ]
+    },
+    {
+      "judul": "2. Boolean",
+      "isi": "bool hanya punya dua nilai, True dan False, dengan huruf awal kapital. Dipakai untuk menyatakan ya atau tidak.",
+      "kode": [
+        "hujan = False",
+        "print(hujan)"
+      ],
+      "jebakan": "true dengan huruf kecil menyebabkan NameError."
+    },
+    {
+      "judul": "3. Panjang teks",
+      "isi": "len menghitung jumlah karakter, termasuk spasi dan tanda baca.",
+      "kode": [
+        "print(len(\"a b\"))"
+      ]
+    }
+  ],
+  "area_coba": [
+    "k = \"Python\"",
+    "print(len(k))"
+  ]
 }

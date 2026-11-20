@@ -1,124 +1,124 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Dua jenis angka",
+      "isi": "int adalah bilangan bulat, float adalah bilangan berkoma (ditulis dengan titik).",
+      "kode": [
+        "umur = 17",
+        "tinggi = 165.5",
+        "print(umur, tinggi)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Pembagian",
+      "isi": "Operator / selalu menghasilkan float.",
+      "kode": [
+        "print(10 / 2)",
+        "print(7 / 2)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai yang ditampilkan oleh perintah print(8 / 4)?",
+      "opsi": [
+        "2.0",
+        "2",
+        "4",
+        "Error"
+      ],
+      "jawaban": "2.0",
+      "penjelasan": "/ selalu menghasilkan float."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi tanda pada kode berikut agar harga bernilai desimal 12.5 (bertipe float).",
+      "kode": [
+        "harga = 12___5",
+        "print(harga)"
+      ],
+      "opsi": [
+        ".",
+        ",",
+        ":",
+        "-"
+      ],
+      "jawaban": ".",
+      "penjelasan": "Desimal memakai titik."
+    },
+    {
+      "jenis": "study",
+      "judul": "round()",
+      "isi": "round(angka, n) membulatkan sampai n angka di belakang koma.",
+      "kode": [
+        "print(round(10 / 3, 2))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu ekspresi yang membagi variabel total dengan variabel orang.",
+      "potongan": [
+        "total",
+        "/",
+        "orang",
+        ","
+      ],
+      "jawaban": [
+        "total",
+        "/",
+        "orang"
+      ],
+      "penjelasan": "Koma tidak diperlukan."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel nilai_a dan nilai_b sudah tersedia. Hitung rata-rata keduanya (jumlah keduanya dibagi 2), lalu tampilkan hasilnya dengan print().",
+      "tujuan": "Output yang diharapkan: 85.0",
+      "data": [
+        "nilai_a = 80",
+        "nilai_b = 90"
+      ],
+      "awal": [
+        "# (nilai_a + nilai_b) dibagi 2",
+        ""
+      ],
+      "kode_solusi": [
+        "print((nilai_a + nilai_b) / 2)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Dua jenis angka",
-            "isi": "int adalah bilangan bulat, float adalah bilangan berkoma (ditulis dengan titik).",
-            "kode": [
-                "umur = 17",
-                "tinggi = 165.5",
-                "print(umur, tinggi)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "85.0"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Pembagian",
-            "isi": "Operator / selalu menghasilkan float.",
-            "kode": [
-                "print(10 / 2)",
-                "print(7 / 2)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "choice",
-            "soal": "Berapa nilai yang ditampilkan oleh perintah print(8 / 4)?",
-            "opsi": [
-                "2.0",
-                "2",
-                "4",
-                "Error"
-            ],
-            "jawaban": "2.0",
-            "penjelasan": "/ selalu menghasilkan float."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi tanda pada kode berikut agar harga bernilai desimal 12.5 (bertipe float).",
-            "kode": [
-                "harga = 12___5",
-                "print(harga)"
-            ],
-            "opsi": [
-                ".",
-                ",",
-                ":",
-                "-"
-            ],
-            "jawaban": ".",
-            "penjelasan": "Desimal memakai titik."
-        },
-        {
-            "jenis": "study",
-            "judul": "round()",
-            "isi": "round(angka, n) membulatkan sampai n angka di belakang koma.",
-            "kode": [
-                "print(round(10 / 3, 2))"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu ekspresi yang membagi variabel total dengan variabel orang.",
-            "potongan": [
-                "total",
-                "/",
-                "orang",
-                ","
-            ],
-            "jawaban": [
-                "total",
-                "/",
-                "orang"
-            ],
-            "penjelasan": "Koma tidak diperlukan."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel nilai_a dan nilai_b sudah tersedia. Hitung rata-rata keduanya (jumlah keduanya dibagi 2), lalu tampilkan hasilnya dengan print().",
-            "tujuan": "Output yang diharapkan: 85.0",
-            "data": [
-                "nilai_a = 80",
-                "nilai_b = 90"
-            ],
-            "awal": [
-                "# (nilai_a + nilai_b) dibagi 2",
-                ""
-            ],
-            "kode_solusi": [
-                "print((nilai_a + nilai_b) / 2)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "85.0"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "nilai_a": 5,
-                        "nilai_b": 6
-                    },
-                    "keluaran": [
-                        "5.5"
-                    ]
-                }
-            ],
-            "penjelasan": "Kurung membuat penjumlahan dikerjakan dulu.",
-            "contoh": {
-                "data": [
-                    "nilai_a = 70",
-                    "nilai_b = 95"
-                ],
-                "keluaran": [
-                    "82.5"
-                ]
-            }
+          "jenis": "testcase",
+          "variabel": {
+            "nilai_a": 5,
+            "nilai_b": 6
+          },
+          "keluaran": [
+            "5.5"
+          ]
         }
-    ],
-    "id": "0201_angka"
+      ],
+      "penjelasan": "Kurung membuat penjumlahan dikerjakan dulu.",
+      "contoh": {
+        "data": [
+          "nilai_a = 70",
+          "nilai_b = 95"
+        ],
+        "keluaran": [
+          "82.5"
+        ]
+      }
+    }
+  ],
+  "id": "0201_angka"
 }

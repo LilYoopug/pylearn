@@ -1,41 +1,41 @@
 {
-    "id": "0102_membuat-variabel",
-    "ringkasan": "Variabel dibuat dengan nama = nilai dan dipakai lewat namanya.",
-    "tag": [
-        "variabel",
-        "assignment"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Membuat",
-            "isi": "Variabel adalah nama untuk menyimpan nilai. Tanda = berarti simpan: nilai di kanan diberi nama yang ada di kiri, lalu bisa dipakai berkali-kali.",
-            "kode": [
-                "kota = \"Banjar\"",
-                "print(kota)"
-            ]
-        },
-        {
-            "judul": "2. Mencetak bersama teks",
-            "isi": "print bisa menerima beberapa hal sekaligus jika dipisahkan koma. Python otomatis menaruh satu spasi di antaranya.",
-            "kode": [
-                "harga = 5000",
-                "print(\"Harga:\", harga)"
-            ]
-        },
-        {
-            "judul": "3. Kutip atau tidak",
-            "isi": "Dengan kutip, Python menampilkan tulisan itu sendiri. Tanpa kutip, Python mencari variabel bernama itu lalu menampilkan isinya.",
-            "kode": [
-                "kota = \"Solo\"",
-                "print(\"kota\")",
-                "print(kota)"
-            ],
-            "jebakan": "Variabel harus dibuat sebelum dipakai."
-        }
-    ],
-    "area_coba": [
-        "buah = \"Apel\"",
-        "jumlah = 3",
-        "print(buah, jumlah)"
-    ]
+  "id": "0102_membuat-variabel",
+  "ringkasan": "Variabel dibuat dengan nama = nilai dan dipakai lewat namanya.",
+  "tag": [
+    "variabel",
+    "assignment"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Membuat",
+      "isi": "Variabel adalah nama untuk menyimpan nilai. Tanda = berarti simpan: nilai di kanan diberi nama yang ada di kiri, lalu bisa dipakai berkali-kali.",
+      "kode": [
+        "kota = \"Banjar\"",
+        "print(kota)"
+      ]
+    },
+    {
+      "judul": "2. Mencetak bersama teks",
+      "isi": "print bisa menerima beberapa hal sekaligus jika dipisahkan koma. Python otomatis menaruh satu spasi di antaranya.",
+      "kode": [
+        "harga = 5000",
+        "print(\"Harga:\", harga)"
+      ]
+    },
+    {
+      "judul": "3. Kutip atau tidak",
+      "isi": "Dengan kutip, Python menampilkan tulisan itu sendiri. Tanpa kutip, Python mencari variabel bernama itu lalu menampilkan isinya.",
+      "kode": [
+        "kota = \"Solo\"",
+        "print(\"kota\")",
+        "print(kota)"
+      ],
+      "jebakan": "Variabel harus dibuat sebelum dipakai."
+    }
+  ],
+  "area_coba": [
+    "buah = \"Apel\"",
+    "jumlah = 3",
+    "print(buah, jumlah)"
+  ]
 }

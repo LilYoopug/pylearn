@@ -1,67 +1,67 @@
 {
-    "jenis": "studio",
-    "judul": "Logika NOT",
-    "paragraf_belajar": [
-        "not membalik nilai bool: not True menjadi False, dan not False menjadi True."
-    ],
-    "poin": [
-        "not True = False.",
-        "not False = True.",
-        "Berguna menyatakan kebalikan kondisi."
-    ],
-    "teks_misi": "Variabel hujan berisi True atau False (apakah sedang hujan). Dengan print(), tampilkan kebalikan nilai hujan memakai operator not.",
-    "kode_contoh": [
-        "print(not True)"
-    ],
-    "catatan_misi": "Output yang diharapkan: True",
-    "data": [
-        "hujan = False"
-    ],
-    "awal": [
-        "# Cetak kebalikan hujan",
-        ""
-    ],
-    "teks_petunjuk": "not membalik True menjadi False: print(not hujan)",
-    "kode_solusi": [
-        "print(not hujan)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "True"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "hujan": true
-            },
-            "keluaran": [
-                "False"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:print"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "not"
-            ]
-        }
-    ],
-    "pesan_sukses": "Kebalikannya tepat!",
-    "id": "0306_logika-not",
-    "contoh": {
-        "data": [
-            "hujan = True"
-        ],
-        "keluaran": [
-            "False"
-        ]
+  "jenis": "studio",
+  "judul": "Logika NOT",
+  "paragraf_belajar": [
+    "not membalik nilai bool: not True menjadi False, dan not False menjadi True."
+  ],
+  "poin": [
+    "not True = False.",
+    "not False = True.",
+    "Berguna menyatakan kebalikan kondisi."
+  ],
+  "teks_misi": "Variabel hujan berisi True atau False (apakah sedang hujan). Dengan print(), tampilkan kebalikan nilai hujan memakai operator not.",
+  "kode_contoh": [
+    "print(not True)"
+  ],
+  "catatan_misi": "Output yang diharapkan: True",
+  "data": [
+    "hujan = False"
+  ],
+  "awal": [
+    "# Cetak kebalikan hujan",
+    ""
+  ],
+  "teks_petunjuk": "not membalik True menjadi False: print(not hujan)",
+  "kode_solusi": [
+    "print(not hujan)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "True"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "hujan": true
+      },
+      "keluaran": [
+        "False"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:print"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "not"
+      ]
     }
+  ],
+  "pesan_sukses": "Kebalikannya tepat!",
+  "id": "0306_logika-not",
+  "contoh": {
+    "data": [
+      "hujan = True"
+    ],
+    "keluaran": [
+      "False"
+    ]
+  }
 }

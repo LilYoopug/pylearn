@@ -1,77 +1,77 @@
 {
-    "jenis": "studio",
-    "judul": "Split dan Join",
-    "paragraf_belajar": [
-        "split(pemisah) memecah string menjadi list. \"pemisah\".join(list) menggabungkan list string menjadi satu string."
-    ],
-    "poin": [
-        "\"a,b\".split(\",\") menghasilkan [\"a\", \"b\"].",
-        "\"-\".join([\"a\", \"b\"]) menghasilkan a-b.",
-        "Elemen yang digabung harus string."
-    ],
-    "teks_misi": "Variabel kalimat berisi huruf-huruf yang dipisahkan koma. Pecah kalimat berdasarkan koma dengan split(), lalu gabungkan kembali dengan tanda minus memakai join(). Tampilkan hasilnya dengan print().",
-    "kode_contoh": [
-        "print(\"a b\".split())"
-    ],
-    "catatan_misi": "Output yang diharapkan: a-b-c",
-    "data": [
-        "kalimat = \"a,b,c\""
-    ],
-    "awal": [
-        "# split lalu join",
-        ""
-    ],
-    "teks_petunjuk": "Dua langkah: hasil = kalimat.split(\",\"), lalu print(\"-\".join(hasil))",
-    "kode_solusi": [
-        "hasil = kalimat.split(\",\")",
-        "print(\"-\".join(hasil))"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "a-b-c"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "kalimat": "x,y"
-            },
-            "keluaran": [
-                "x-y"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "kalimat": "satu"
-            },
-            "keluaran": [
-                "satu"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:.split"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:.join"
-            ]
-        }
-    ],
-    "pesan_sukses": "Split dan join berhasil!",
-    "id": "0608_split-dan-join",
-    "contoh": {
-        "data": [
-            "kalimat = \"x,y,z,w\""
-        ],
-        "keluaran": [
-            "x-y-z-w"
-        ]
+  "jenis": "studio",
+  "judul": "Split dan Join",
+  "paragraf_belajar": [
+    "split(pemisah) memecah string menjadi list. \"pemisah\".join(list) menggabungkan list string menjadi satu string."
+  ],
+  "poin": [
+    "\"a,b\".split(\",\") menghasilkan [\"a\", \"b\"].",
+    "\"-\".join([\"a\", \"b\"]) menghasilkan a-b.",
+    "Elemen yang digabung harus string."
+  ],
+  "teks_misi": "Variabel kalimat berisi huruf-huruf yang dipisahkan koma. Pecah kalimat berdasarkan koma dengan split(), lalu gabungkan kembali dengan tanda minus memakai join(). Tampilkan hasilnya dengan print().",
+  "kode_contoh": [
+    "print(\"a b\".split())"
+  ],
+  "catatan_misi": "Output yang diharapkan: a-b-c",
+  "data": [
+    "kalimat = \"a,b,c\""
+  ],
+  "awal": [
+    "# split lalu join",
+    ""
+  ],
+  "teks_petunjuk": "Dua langkah: hasil = kalimat.split(\",\"), lalu print(\"-\".join(hasil))",
+  "kode_solusi": [
+    "hasil = kalimat.split(\",\")",
+    "print(\"-\".join(hasil))"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "a-b-c"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "kalimat": "x,y"
+      },
+      "keluaran": [
+        "x-y"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "kalimat": "satu"
+      },
+      "keluaran": [
+        "satu"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:.split"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:.join"
+      ]
     }
+  ],
+  "pesan_sukses": "Split dan join berhasil!",
+  "id": "0608_split-dan-join",
+  "contoh": {
+    "data": [
+      "kalimat = \"x,y,z,w\""
+    ],
+    "keluaran": [
+      "x-y-z-w"
+    ]
+  }
 }

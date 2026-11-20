@@ -1,60 +1,60 @@
 {
-    "jenis": "studio",
-    "judul": "Tukar Isi Variabel",
-    "paragraf_belajar": [
-        "Untuk menukar isi dua variabel, simpan salah satunya dulu di variabel sementara, atau tulis a, b = b, a."
-    ],
-    "poin": [
-        "Mengisi a langsung akan menghapus nilai lamanya."
-    ],
-    "teks_misi": "Variabel kiri berisi \"kopi\" dan variabel kanan berisi \"teh\". Tukar isinya supaya kiri berisi teh dan kanan berisi kopi. Lalu tampilkan kiri dan kanan dalam satu baris dengan print().",
-    "kode_contoh": [
-        "depan = \"A\"",
-        "belakang = \"Z\"",
-        "depan, belakang = belakang, depan",
-        "print(depan)"
-    ],
-    "catatan_misi": "Output yang diharapkan: teh kopi",
-    "data": [
-        "kiri = \"kopi\"",
-        "kanan = \"teh\""
-    ],
-    "awal": [
-        "# Tukar di sini",
-        "print(kiri, kanan)"
-    ],
-    "teks_petunjuk": "Tukar dalam satu baris: kiri, kanan = kanan, kiri",
-    "kode_solusi": [
-        "kiri, kanan = kanan, kiri",
-        "print(kiri, kanan)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "teh kopi"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "kiri": 1,
-                "kanan": 2
-            },
-            "keluaran": [
-                "2 1"
-            ]
-        }
-    ],
-    "pesan_sukses": "Isinya sudah tertukar!",
-    "id": "0108_tukar-isi",
-    "contoh": {
-        "data": [
-            "kiri = \"nasi\"",
-            "kanan = \"roti\""
-        ],
-        "keluaran": [
-            "roti nasi"
-        ]
+  "jenis": "studio",
+  "judul": "Tukar Isi Variabel",
+  "paragraf_belajar": [
+    "Untuk menukar isi dua variabel, simpan salah satunya dulu di variabel sementara, atau tulis a, b = b, a."
+  ],
+  "poin": [
+    "Mengisi a langsung akan menghapus nilai lamanya."
+  ],
+  "teks_misi": "Variabel kiri berisi \"kopi\" dan variabel kanan berisi \"teh\". Tukar isinya supaya kiri berisi teh dan kanan berisi kopi. Lalu tampilkan kiri dan kanan dalam satu baris dengan print().",
+  "kode_contoh": [
+    "depan = \"A\"",
+    "belakang = \"Z\"",
+    "depan, belakang = belakang, depan",
+    "print(depan)"
+  ],
+  "catatan_misi": "Output yang diharapkan: teh kopi",
+  "data": [
+    "kiri = \"kopi\"",
+    "kanan = \"teh\""
+  ],
+  "awal": [
+    "# Tukar di sini",
+    "print(kiri, kanan)"
+  ],
+  "teks_petunjuk": "Tukar dalam satu baris: kiri, kanan = kanan, kiri",
+  "kode_solusi": [
+    "kiri, kanan = kanan, kiri",
+    "print(kiri, kanan)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "teh kopi"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "kiri": 1,
+        "kanan": 2
+      },
+      "keluaran": [
+        "2 1"
+      ]
     }
+  ],
+  "pesan_sukses": "Isinya sudah tertukar!",
+  "id": "0108_tukar-isi",
+  "contoh": {
+    "data": [
+      "kiri = \"nasi\"",
+      "kanan = \"roti\""
+    ],
+    "keluaran": [
+      "roti nasi"
+    ]
+  }
 }

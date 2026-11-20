@@ -1,79 +1,79 @@
 {
-    "id": "0606_metode-pencarian",
-    "ringkasan": "find, index, count, startswith, endswith, dan operator in dipakai untuk menemukan atau menghitung bagian teks.",
-    "tag": [
-        "find",
-        "count",
-        "in"
-    ],
-    "daftar_bagian": [
+  "id": "0606_metode-pencarian",
+  "ringkasan": "find, index, count, startswith, endswith, dan operator in dipakai untuk menemukan atau menghitung bagian teks.",
+  "tag": [
+    "find",
+    "count",
+    "in"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Mencari di dalam teks",
+      "isi": "Kolom pencarian, filter komentar, dan deteksi kata kunci semuanya berawal dari pertanyaan sama: apakah potongan teks ini ada di dalam teks itu?"
+    },
+    {
+      "judul": "2. Operator in",
+      "isi": "Cara paling ringkas: potongan in teks menghasilkan True atau False.",
+      "kode": [
+        "pesan = \"Paket kamu sudah dikirim\"",
+        "print(\"paket\" in pesan)",
+        "print(\"Paket\" in pesan)",
+        "print(\"dikirim\" in pesan)"
+      ]
+    },
+    {
+      "judul": "3. find, index, dan count",
+      "isi": "find memberi nomor indeks kemunculan pertama, atau -1 kalau tidak ketemu. count menghitung berapa kali muncul.",
+      "butir": [
         {
-            "judul": "1. Mencari di dalam teks",
-            "isi": "Kolom pencarian, filter komentar, dan deteksi kata kunci semuanya berawal dari pertanyaan sama: apakah potongan teks ini ada di dalam teks itu?"
+          "label": "find(x)",
+          "contoh": "indeks pertama atau -1",
+          "deskripsi": "Tidak error kalau tidak ada."
         },
         {
-            "judul": "2. Operator in",
-            "isi": "Cara paling ringkas: potongan in teks menghasilkan True atau False.",
-            "kode": [
-                "pesan = \"Paket kamu sudah dikirim\"",
-                "print(\"paket\" in pesan)",
-                "print(\"Paket\" in pesan)",
-                "print(\"dikirim\" in pesan)"
-            ]
+          "label": "index(x)",
+          "contoh": "indeks pertama",
+          "deskripsi": "ValueError kalau tidak ada."
         },
         {
-            "judul": "3. find, index, dan count",
-            "isi": "find memberi nomor indeks kemunculan pertama, atau -1 kalau tidak ketemu. count menghitung berapa kali muncul.",
-            "butir": [
-                {
-                    "label": "find(x)",
-                    "contoh": "indeks pertama atau -1",
-                    "deskripsi": "Tidak error kalau tidak ada."
-                },
-                {
-                    "label": "index(x)",
-                    "contoh": "indeks pertama",
-                    "deskripsi": "ValueError kalau tidak ada."
-                },
-                {
-                    "label": "count(x)",
-                    "contoh": "jumlah kemunculan",
-                    "deskripsi": "Hasilnya bilangan bulat."
-                }
-            ],
-            "kode": [
-                "kalimat = \"kopi enak, kopi murah\"",
-                "print(kalimat.find(\"kopi\"))",
-                "print(kalimat.find(\"teh\"))",
-                "print(kalimat.count(\"kopi\"))"
-            ]
-        },
-        {
-            "judul": "4. Awalan dan akhiran",
-            "isi": "startswith dan endswith memeriksa ujung teks, misalnya untuk mengecek ekstensi file atau awalan nomor.",
-            "kode": [
-                "file = \"laporan.pdf\"",
-                "print(file.endswith(\".pdf\"))",
-                "print(file.startswith(\"lap\"))",
-                "nomor = \"08123\"",
-                "print(nomor.startswith(\"08\"))"
-            ]
-        },
-        {
-            "judul": "5. Contoh: filter kata terlarang",
-            "isi": "Pesan yang mengandung kata tertentu bisa ditandai otomatis.",
-            "kode": [
-                "komentar = \"Promo gratis, klik sekarang\"",
-                "if \"gratis\" in komentar:",
-                "    print(\"Ditandai sebagai spam\")"
-            ],
-            "jebakan": "find(\"x\") bernilai 0 kalau x ada di awal. Jangan tulis if teks.find(\"x\"): karena 0 dianggap False."
+          "label": "count(x)",
+          "contoh": "jumlah kemunculan",
+          "deskripsi": "Hasilnya bilangan bulat."
         }
-    ],
-    "area_coba": [
-        "teks = \"ibu pergi ke pasar, ibu beli ikan\"",
-        "print(teks.count(\"ibu\"))",
-        "print(teks.find(\"pasar\"))",
-        "print(\"ikan\" in teks)"
-    ]
+      ],
+      "kode": [
+        "kalimat = \"kopi enak, kopi murah\"",
+        "print(kalimat.find(\"kopi\"))",
+        "print(kalimat.find(\"teh\"))",
+        "print(kalimat.count(\"kopi\"))"
+      ]
+    },
+    {
+      "judul": "4. Awalan dan akhiran",
+      "isi": "startswith dan endswith memeriksa ujung teks, misalnya untuk mengecek ekstensi file atau awalan nomor.",
+      "kode": [
+        "file = \"laporan.pdf\"",
+        "print(file.endswith(\".pdf\"))",
+        "print(file.startswith(\"lap\"))",
+        "nomor = \"08123\"",
+        "print(nomor.startswith(\"08\"))"
+      ]
+    },
+    {
+      "judul": "5. Contoh: filter kata terlarang",
+      "isi": "Pesan yang mengandung kata tertentu bisa ditandai otomatis.",
+      "kode": [
+        "komentar = \"Promo gratis, klik sekarang\"",
+        "if \"gratis\" in komentar:",
+        "    print(\"Ditandai sebagai spam\")"
+      ],
+      "jebakan": "find(\"x\") bernilai 0 kalau x ada di awal. Jangan tulis if teks.find(\"x\"): karena 0 dianggap False."
+    }
+  ],
+  "area_coba": [
+    "teks = \"ibu pergi ke pasar, ibu beli ikan\"",
+    "print(teks.count(\"ibu\"))",
+    "print(teks.find(\"pasar\"))",
+    "print(\"ikan\" in teks)"
+  ]
 }

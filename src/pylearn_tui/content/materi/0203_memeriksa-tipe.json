@@ -1,39 +1,39 @@
 {
-    "id": "0203_memeriksa-tipe",
-    "ringkasan": "type() dan isinstance() memeriksa jenis nilai.",
-    "tag": [
-        "type",
-        "isinstance",
-        "None"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. type",
-            "isi": "type() memberi tahu jenis sebuah nilai. Ini alat pertama yang dipakai saat hasil program terasa aneh.",
-            "kode": [
-                "print(type(True))"
-            ]
-        },
-        {
-            "judul": "2. isinstance",
-            "isi": "isinstance(nilai, jenis) menjawab True atau False, sehingga cocok dipakai sebagai pemeriksaan.",
-            "kode": [
-                "print(isinstance(2.5, float))"
-            ]
-        },
-        {
-            "judul": "3. None",
-            "isi": "None berarti belum ada nilai. None bukan 0, bukan teks kosong, dan bukan False.",
-            "kode": [
-                "hasil = None",
-                "print(hasil)"
-            ],
-            "jebakan": "None berbeda dari teks \"None\"."
-        }
-    ],
-    "area_coba": [
-        "n = 7",
-        "print(type(n))",
-        "print(isinstance(n, int))"
-    ]
+  "id": "0203_memeriksa-tipe",
+  "ringkasan": "type() dan isinstance() memeriksa jenis nilai.",
+  "tag": [
+    "type",
+    "isinstance",
+    "None"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. type",
+      "isi": "type() memberi tahu jenis sebuah nilai. Ini alat pertama yang dipakai saat hasil program terasa aneh.",
+      "kode": [
+        "print(type(True))"
+      ]
+    },
+    {
+      "judul": "2. isinstance",
+      "isi": "isinstance(nilai, jenis) menjawab True atau False, sehingga cocok dipakai sebagai pemeriksaan.",
+      "kode": [
+        "print(isinstance(2.5, float))"
+      ]
+    },
+    {
+      "judul": "3. None",
+      "isi": "None berarti belum ada nilai. None bukan 0, bukan teks kosong, dan bukan False.",
+      "kode": [
+        "hasil = None",
+        "print(hasil)"
+      ],
+      "jebakan": "None berbeda dari teks \"None\"."
+    }
+  ],
+  "area_coba": [
+    "n = 7",
+    "print(type(n))",
+    "print(isinstance(n, int))"
+  ]
 }

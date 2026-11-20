@@ -1,62 +1,62 @@
 {
-    "jenis": "studio",
-    "judul": "Perbaiki Konversi",
-    "paragraf_belajar": [
-        "Kode tanpa error belum tentu benar: menyambung teks tidak sama dengan menjumlah."
-    ],
-    "poin": [
-        "Periksa jenis sebelum menghitung."
-    ],
-    "teks_misi": "Kode berikut menampilkan 105 (bukan 15) karena a dan b berupa teks, sehingga keduanya disambung, bukan dijumlahkan. Ubah a dan b menjadi bilangan bulat dengan int() agar print() menampilkan hasil penjumlahan 15.",
-    "kode_contoh": [
-        "print(int(\"1\") + int(\"1\"))"
-    ],
-    "catatan_misi": "Output yang diharapkan: 15",
-    "data": [
-        "a = \"10\"",
-        "b = \"5\""
-    ],
-    "awal": [
-        "total = a + b",
-        "print(total)"
-    ],
-    "teks_petunjuk": "Bungkus a dan b dengan int(): int(a) + int(b).",
-    "kode_solusi": [
-        "total = int(a) + int(b)",
-        "print(total)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "15"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "a": "3",
-                "b": "4"
-            },
-            "keluaran": [
-                "7"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "ekspresi": "total",
-            "harapan": 15
-        }
-    ],
-    "pesan_sukses": "Hasilnya sudah 15!",
-    "id": "0209_perbaiki-konversi",
-    "contoh": {
-        "data": [
-            "a = \"7\"",
-            "b = \"20\""
-        ],
-        "keluaran": [
-            "27"
-        ]
+  "jenis": "studio",
+  "judul": "Perbaiki Konversi",
+  "paragraf_belajar": [
+    "Kode tanpa error belum tentu benar: menyambung teks tidak sama dengan menjumlah."
+  ],
+  "poin": [
+    "Periksa jenis sebelum menghitung."
+  ],
+  "teks_misi": "Kode berikut menampilkan 105 (bukan 15) karena a dan b berupa teks, sehingga keduanya disambung, bukan dijumlahkan. Ubah a dan b menjadi bilangan bulat dengan int() agar print() menampilkan hasil penjumlahan 15.",
+  "kode_contoh": [
+    "print(int(\"1\") + int(\"1\"))"
+  ],
+  "catatan_misi": "Output yang diharapkan: 15",
+  "data": [
+    "a = \"10\"",
+    "b = \"5\""
+  ],
+  "awal": [
+    "total = a + b",
+    "print(total)"
+  ],
+  "teks_petunjuk": "Bungkus a dan b dengan int(): int(a) + int(b).",
+  "kode_solusi": [
+    "total = int(a) + int(b)",
+    "print(total)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "15"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "a": "3",
+        "b": "4"
+      },
+      "keluaran": [
+        "7"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "ekspresi": "total",
+      "harapan": 15
     }
+  ],
+  "pesan_sukses": "Hasilnya sudah 15!",
+  "id": "0209_perbaiki-konversi",
+  "contoh": {
+    "data": [
+      "a = \"7\"",
+      "b = \"20\""
+    ],
+    "keluaran": [
+      "27"
+    ]
+  }
 }

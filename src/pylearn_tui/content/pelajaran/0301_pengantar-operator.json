@@ -1,138 +1,138 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Simbol operasi",
+      "isi": "Operator adalah simbol yang melakukan operasi pada nilai, misalnya +, -, *, dan /. Nilai yang dioperasikan disebut operand.",
+      "kode": [
+        "print(6 + 2)",
+        "print(6 * 2)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Jenis operator",
+      "isi": "Python punya operator aritmetika, penugasan, perbandingan, logika, keanggotaan, dan identitas. Kamu akan mempelajarinya satu per satu.",
+      "kode": [
+        "print(10 - 4)",
+        "print(10 / 4)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+      "kode": [
+        "print(6 * 2)"
+      ],
+      "opsi": [
+        "12",
+        "8",
+        "62",
+        "Error"
+      ],
+      "jawaban": "12",
+      "penjelasan": "6 * 2 = 12."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan operator pengurangan agar hasilnya 5.",
+      "kode": [
+        "print(9 ___ 4)"
+      ],
+      "opsi": [
+        "-",
+        "+",
+        "*",
+        "="
+      ],
+      "jawaban": "-",
+      "penjelasan": "- mengurangi."
+    },
+    {
+      "jenis": "study",
+      "judul": "Operator pada variabel",
+      "isi": "Operator bekerja juga pada variabel.",
+      "kode": [
+        "a = 3",
+        "b = 4",
+        "print(a + b)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan hasil perkalian a dan b.",
+      "potongan": [
+        "print",
+        "(",
+        "a",
+        "*",
+        "b",
+        ")",
+        "+"
+      ],
+      "jawaban": [
+        "print",
+        "(",
+        "a",
+        "*",
+        "b",
+        ")"
+      ],
+      "penjelasan": "+ adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel a dan b sudah berisi angka. Kalikan a dan b dengan operator *, lalu tampilkan hasilnya dengan print().",
+      "tujuan": "Output yang diharapkan: 42",
+      "data": [
+        "a = 6",
+        "b = 7"
+      ],
+      "awal": [
+        "# Cetak a * b"
+      ],
+      "kode_solusi": [
+        "print(a * b)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Simbol operasi",
-            "isi": "Operator adalah simbol yang melakukan operasi pada nilai, misalnya +, -, *, dan /. Nilai yang dioperasikan disebut operand.",
-            "kode": [
-                "print(6 + 2)",
-                "print(6 * 2)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "42"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Jenis operator",
-            "isi": "Python punya operator aritmetika, penugasan, perbandingan, logika, keanggotaan, dan identitas. Kamu akan mempelajarinya satu per satu.",
-            "kode": [
-                "print(10 - 4)",
-                "print(10 / 4)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "a": 2,
+            "b": 5
+          },
+          "keluaran": [
+            "10"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
-            "kode": [
-                "print(6 * 2)"
-            ],
-            "opsi": [
-                "12",
-                "8",
-                "62",
-                "Error"
-            ],
-            "jawaban": "12",
-            "penjelasan": "6 * 2 = 12."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan operator pengurangan agar hasilnya 5.",
-            "kode": [
-                "print(9 ___ 4)"
-            ],
-            "opsi": [
-                "-",
-                "+",
-                "*",
-                "="
-            ],
-            "jawaban": "-",
-            "penjelasan": "- mengurangi."
-        },
-        {
-            "jenis": "study",
-            "judul": "Operator pada variabel",
-            "isi": "Operator bekerja juga pada variabel.",
-            "kode": [
-                "a = 3",
-                "b = 4",
-                "print(a + b)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan hasil perkalian a dan b.",
-            "potongan": [
-                "print",
-                "(",
-                "a",
-                "*",
-                "b",
-                ")",
-                "+"
-            ],
-            "jawaban": [
-                "print",
-                "(",
-                "a",
-                "*",
-                "b",
-                ")"
-            ],
-            "penjelasan": "+ adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel a dan b sudah berisi angka. Kalikan a dan b dengan operator *, lalu tampilkan hasilnya dengan print().",
-            "tujuan": "Output yang diharapkan: 42",
-            "data": [
-                "a = 6",
-                "b = 7"
-            ],
-            "awal": [
-                "# Cetak a * b"
-            ],
-            "kode_solusi": [
-                "print(a * b)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "42"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "a": 2,
-                        "b": 5
-                    },
-                    "keluaran": [
-                        "10"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:print"
-                    ]
-                }
-            ],
-            "penjelasan": "Kalikan a dan b.",
-            "contoh": {
-                "data": [
-                    "a = 9",
-                    "b = 5"
-                ],
-                "keluaran": [
-                    "45"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:print"
+          ]
         }
-    ],
-    "id": "0301_pengantar-operator"
+      ],
+      "penjelasan": "Kalikan a dan b.",
+      "contoh": {
+        "data": [
+          "a = 9",
+          "b = 5"
+        ],
+        "keluaran": [
+          "45"
+        ]
+      }
+    }
+  ],
+  "id": "0301_pengantar-operator"
 }

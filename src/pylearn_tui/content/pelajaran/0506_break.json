@@ -1,68 +1,68 @@
 {
-    "jenis": "studio",
-    "judul": "Berhenti Lebih Awal",
-    "paragraf_belajar": [
-        "break menghentikan loop seketika."
-    ],
-    "poin": [
-        "Letakkan di dalam if."
-    ],
-    "teks_misi": "Variabel d dan e sudah tersedia. Gunakan for untuk mencari bilangan pertama (mulai dari 1) yang habis dibagi d DAN habis dibagi e. Tampilkan bilangan itu dengan print(), lalu hentikan loop dengan break.",
-    "kode_contoh": [
-        "for i in range(10, 100):",
-        "    if i % 9 == 0:",
-        "        print(\"Ketemu\", i)",
-        "        break"
-    ],
-    "catatan_misi": "Contoh: jika d = 4 dan e = 6, output yang diharapkan adalah 12.",
-    "data": [
-        "d = 4",
-        "e = 6"
-    ],
-    "awal": [
-        "# Cari lalu break",
-        ""
-    ],
-    "teks_petunjuk": "Syaratnya: if i % d == 0 and i % e == 0, lalu print(i) dan break.",
-    "kode_solusi": [
-        "for i in range(1, 1000):",
-        "    if i % d == 0 and i % e == 0:",
-        "        print(i)",
-        "        break"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "12"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "d": 3,
-                "e": 5
-            },
-            "keluaran": [
-                "15"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "break"
-            ]
-        }
-    ],
-    "pesan_sukses": "Berhenti tepat waktu!",
-    "id": "0506_break",
-    "contoh": {
-        "data": [
-            "d = 6",
-            "e = 8"
-        ],
-        "keluaran": [
-            "24"
-        ]
+  "jenis": "studio",
+  "judul": "Berhenti Lebih Awal",
+  "paragraf_belajar": [
+    "break menghentikan loop seketika."
+  ],
+  "poin": [
+    "Letakkan di dalam if."
+  ],
+  "teks_misi": "Variabel d dan e sudah tersedia. Gunakan for untuk mencari bilangan pertama (mulai dari 1) yang habis dibagi d DAN habis dibagi e. Tampilkan bilangan itu dengan print(), lalu hentikan loop dengan break.",
+  "kode_contoh": [
+    "for i in range(10, 100):",
+    "    if i % 9 == 0:",
+    "        print(\"Ketemu\", i)",
+    "        break"
+  ],
+  "catatan_misi": "Contoh: jika d = 4 dan e = 6, output yang diharapkan adalah 12.",
+  "data": [
+    "d = 4",
+    "e = 6"
+  ],
+  "awal": [
+    "# Cari lalu break",
+    ""
+  ],
+  "teks_petunjuk": "Syaratnya: if i % d == 0 and i % e == 0, lalu print(i) dan break.",
+  "kode_solusi": [
+    "for i in range(1, 1000):",
+    "    if i % d == 0 and i % e == 0:",
+    "        print(i)",
+    "        break"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "12"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "d": 3,
+        "e": 5
+      },
+      "keluaran": [
+        "15"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "break"
+      ]
     }
+  ],
+  "pesan_sukses": "Berhenti tepat waktu!",
+  "id": "0506_break",
+  "contoh": {
+    "data": [
+      "d = 6",
+      "e = 8"
+    ],
+    "keluaran": [
+      "24"
+    ]
+  }
 }

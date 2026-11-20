@@ -1,40 +1,40 @@
 {
-    "id": "0503_while",
-    "ringkasan": "while cocok saat jumlah putaran belum diketahui.",
-    "tag": [
-        "while"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Bentuk",
-            "isi": "while memeriksa kondisi sebelum setiap putaran. Selama True, bloknya diulang. Jika sejak awal False, blok tidak pernah jalan.",
-            "kode": [
-                "i = 0",
-                "while i < 2:",
-                "    print(i)",
-                "    i += 1"
-            ]
-        },
-        {
-            "judul": "2. Loop tak berhenti",
-            "isi": "Sesuatu di dalam blok harus membuat kondisi akhirnya False. Jika tidak, program berputar tanpa henti.",
-            "jebakan": "Lupa memperbarui penghitung."
-        },
-        {
-            "judul": "3. Hitung mundur",
-            "isi": "Hitung mundur memakai -= dan kondisi > 0. Cocok saat jumlah putaran bergantung pada sebuah nilai.",
-            "kode": [
-                "t = 3",
-                "while t > 0:",
-                "    print(t)",
-                "    t -= 1"
-            ]
-        }
-    ],
-    "area_coba": [
-        "a = 100",
-        "while a > 10:",
-        "    a = a / 2",
-        "print(a)"
-    ]
+  "id": "0503_while",
+  "ringkasan": "while cocok saat jumlah putaran belum diketahui.",
+  "tag": [
+    "while"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Bentuk",
+      "isi": "while memeriksa kondisi sebelum setiap putaran. Selama True, bloknya diulang. Jika sejak awal False, blok tidak pernah jalan.",
+      "kode": [
+        "i = 0",
+        "while i < 2:",
+        "    print(i)",
+        "    i += 1"
+      ]
+    },
+    {
+      "judul": "2. Loop tak berhenti",
+      "isi": "Sesuatu di dalam blok harus membuat kondisi akhirnya False. Jika tidak, program berputar tanpa henti.",
+      "jebakan": "Lupa memperbarui penghitung."
+    },
+    {
+      "judul": "3. Hitung mundur",
+      "isi": "Hitung mundur memakai -= dan kondisi > 0. Cocok saat jumlah putaran bergantung pada sebuah nilai.",
+      "kode": [
+        "t = 3",
+        "while t > 0:",
+        "    print(t)",
+        "    t -= 1"
+      ]
+    }
+  ],
+  "area_coba": [
+    "a = 100",
+    "while a > 10:",
+    "    a = a / 2",
+    "print(a)"
+  ]
 }

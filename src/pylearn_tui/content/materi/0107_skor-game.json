@@ -1,38 +1,38 @@
 {
-    "id": "0107_skor-game",
-    "ringkasan": "Nilai variabel bisa diperbarui dari nilai sebelumnya.",
-    "tag": [
-        "update",
-        "variabel"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Mengganti nilai",
-            "isi": "Variabel hanya menyimpan satu nilai. Memberi nilai baru akan menggantikan nilai lama sepenuhnya.",
-            "kode": [
-                "level = 1",
-                "level = 2",
-                "print(level)"
-            ]
-        },
-        {
-            "judul": "2. Memakai nilai lama",
-            "isi": "Pada nyawa = nyawa - 1, sisi kanan dihitung dulu memakai nilai lama, lalu hasilnya disimpan kembali ke nyawa.",
-            "kode": [
-                "nyawa = 3",
-                "nyawa = nyawa - 1",
-                "print(nyawa)"
-            ]
-        },
-        {
-            "judul": "3. Urutan baris",
-            "isi": "Python menjalankan baris berurutan. print hanya menampilkan nilai yang berlaku pada saat baris itu dijalankan.",
-            "jebakan": "print sebelum pembaruan menampilkan nilai lama."
-        }
-    ],
-    "area_coba": [
-        "skor = 10",
-        "skor = skor + 5",
-        "print(skor)"
-    ]
+  "id": "0107_skor-game",
+  "ringkasan": "Nilai variabel bisa diperbarui dari nilai sebelumnya.",
+  "tag": [
+    "update",
+    "variabel"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Mengganti nilai",
+      "isi": "Variabel hanya menyimpan satu nilai. Memberi nilai baru akan menggantikan nilai lama sepenuhnya.",
+      "kode": [
+        "level = 1",
+        "level = 2",
+        "print(level)"
+      ]
+    },
+    {
+      "judul": "2. Memakai nilai lama",
+      "isi": "Pada nyawa = nyawa - 1, sisi kanan dihitung dulu memakai nilai lama, lalu hasilnya disimpan kembali ke nyawa.",
+      "kode": [
+        "nyawa = 3",
+        "nyawa = nyawa - 1",
+        "print(nyawa)"
+      ]
+    },
+    {
+      "judul": "3. Urutan baris",
+      "isi": "Python menjalankan baris berurutan. print hanya menampilkan nilai yang berlaku pada saat baris itu dijalankan.",
+      "jebakan": "print sebelum pembaruan menampilkan nilai lama."
+    }
+  ],
+  "area_coba": [
+    "skor = 10",
+    "skor = skor + 5",
+    "print(skor)"
+  ]
 }

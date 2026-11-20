@@ -1,84 +1,84 @@
 {
-    "jenis": "studio",
-    "judul": "Validasi Input",
-    "paragraf_belajar": [
-        "while bisa meminta ulang sampai masukan benar."
-    ],
-    "poin": [
-        "Baca input di dalam loop."
-    ],
-    "teks_misi": "Minta pengguna mengetik bilangan lebih dari 0 dengan input() dan int(). Selama bilangan yang diketik 0 atau kurang, minta lagi dengan input(). Setelah bilangan valid (lebih dari 0), tampilkan bilangan itu dengan print().",
-    "kode_contoh": [
-        "p = \"\"",
-        "while p != \"ya\":",
-        "    p = input()",
-        "print(\"ok\")"
-    ],
-    "catatan_misi": "Contoh: jika pengguna mengetik -1, 0, lalu 7, output yang diharapkan adalah 7.",
-    "masukan": [
+  "jenis": "studio",
+  "judul": "Validasi Input",
+  "paragraf_belajar": [
+    "while bisa meminta ulang sampai masukan benar."
+  ],
+  "poin": [
+    "Baca input di dalam loop."
+  ],
+  "teks_misi": "Minta pengguna mengetik bilangan lebih dari 0 dengan input() dan int(). Selama bilangan yang diketik 0 atau kurang, minta lagi dengan input(). Setelah bilangan valid (lebih dari 0), tampilkan bilangan itu dengan print().",
+  "kode_contoh": [
+    "p = \"\"",
+    "while p != \"ya\":",
+    "    p = input()",
+    "print(\"ok\")"
+  ],
+  "catatan_misi": "Contoh: jika pengguna mengetik -1, 0, lalu 7, output yang diharapkan adalah 7.",
+  "masukan": [
+    "-1",
+    "0",
+    "7"
+  ],
+  "awal": [
+    "# Minta ulang",
+    ""
+  ],
+  "teks_petunjuk": "Ketik angka = int(input()) lebih dulu, lalu while angka <= 0: minta lagi dengan input().",
+  "kode_solusi": [
+    "angka = int(input())",
+    "while angka <= 0:",
+    "    angka = int(input())",
+    "print(angka)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "masukan": [
         "-1",
         "0",
         "7"
-    ],
-    "awal": [
-        "# Minta ulang",
-        ""
-    ],
-    "teks_petunjuk": "Ketik angka = int(input()) lebih dulu, lalu while angka <= 0: minta lagi dengan input().",
-    "kode_solusi": [
-        "angka = int(input())",
-        "while angka <= 0:",
-        "    angka = int(input())",
-        "print(angka)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "masukan": [
-                "-1",
-                "0",
-                "7"
-            ],
-            "keluaran": [
-                "7"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "masukan": [
-                "3"
-            ],
-            "keluaran": [
-                "3"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "masukan": [
-                "-5",
-                "9"
-            ],
-            "keluaran": [
-                "9"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "while"
-            ]
-        }
-    ],
-    "pesan_sukses": "Validasinya berjalan!",
-    "id": "0509_validasi-input",
-    "contoh": {
-        "masukan": [
-            "0",
-            "-3",
-            "5"
-        ],
-        "keluaran": [
-            "5"
-        ]
+      ],
+      "keluaran": [
+        "7"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "masukan": [
+        "3"
+      ],
+      "keluaran": [
+        "3"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "masukan": [
+        "-5",
+        "9"
+      ],
+      "keluaran": [
+        "9"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "while"
+      ]
     }
+  ],
+  "pesan_sukses": "Validasinya berjalan!",
+  "id": "0509_validasi-input",
+  "contoh": {
+    "masukan": [
+      "0",
+      "-3",
+      "5"
+    ],
+    "keluaran": [
+      "5"
+    ]
+  }
 }
