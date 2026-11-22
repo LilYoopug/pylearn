@@ -88,3 +88,33 @@ Untuk pengembangan, pasang juga dependensi tambahan: `pip install -e ".[dev]"`.
 ## Penggunaan
 
 ```bash
+pylearn
+```
+
+Atau tanpa perintah terpasang: `python -m pylearn_tui`.
+
+| Tombol | Fungsi |
+|:---:|---|
+| `d` | Ganti mode gelap / terang |
+| `q` | Keluar dari aplikasi (di dalam pelajaran: minta konfirmasi dulu) |
+| `Esc` | Tutup kartu pelajaran di jalur belajar |
+
+Progres dan pengaturan disimpan di `state.json` pada folder data pengguna
+(lokasinya mengikuti sistem operasi lewat [platformdirs](https://pypi.org/project/platformdirs/)).
+
+### Ikon
+
+Secara bawaan ikon memakai simbol Unicode biasa, jadi **tidak perlu font tambahan**. Kalau ingin
+ikon yang lebih rapi, pasang [Nerd Font](https://www.nerdfonts.com/font-downloads) di terminalmu
+lalu jalankan dengan:
+
+```bash
+PYLEARN_IKON=nerd pylearn          # Windows PowerShell: $env:PYLEARN_IKON="nerd"; pylearn
+```
+
+## Arsitektur
+
+Logika dipisahkan dari tampilan supaya bisa diuji tanpa Textual.
+
+```text
+src/pylearn_tui/
