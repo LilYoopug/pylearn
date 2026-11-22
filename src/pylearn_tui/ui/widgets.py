@@ -87,7 +87,7 @@ class Spanduk(Button):
     """Kartu unit satu baris: judul, garis pemisah, lalu ikon terminal."""
 
     LEBAR_TEKS = PW - 6
-    PEMISAH = "#0d5f91"
+    PEMISAH = "#1071ab"
 
     def __init__(self, judul: str):
         label = label_spanduk(judul, self.LEBAR_TEKS, self.PEMISAH)

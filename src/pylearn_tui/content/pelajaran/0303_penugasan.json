@@ -1,138 +1,138 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Penugasan singkat",
+      "isi": "Operator seperti += menambah nilai langsung ke variabel. k += 8 sama dengan k = k + 8.",
+      "kode": [
+        "k = 2",
+        "k += 8",
+        "print(k)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Keluarga operator",
+      "isi": "Ada -=, *=, //=, dan lainnya yang bekerja serupa.",
+      "kode": [
+        "x = 10",
+        "x -= 3",
+        "x *= 2",
+        "print(x)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai k yang ditampilkan setelah kode berikut dijalankan?",
+      "kode": [
+        "k = 2",
+        "k += 8",
+        "print(k)"
+      ],
+      "opsi": [
+        "10",
+        "8",
+        "2",
+        "Error"
+      ],
+      "jawaban": "10",
+      "penjelasan": "2 + 8 = 10."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan operator yang menambahkan 3 ke n, sehingga hasilnya 8.",
+      "kode": [
+        "n = 5",
+        "n ___ 3",
+        "print(n)  # 8"
+      ],
+      "opsi": [
+        "+=",
+        "=+",
+        "==",
+        "+"
+      ],
+      "jawaban": "+=",
+      "penjelasan": "+= menambah ke variabel."
+    },
+    {
+      "jenis": "study",
+      "judul": "Kapan dipakai?",
+      "isi": "Dipakai untuk menghitung, menjumlahkan, dan menghitung ulang dengan ringkas.",
+      "kode": [
+        "total = 0",
+        "total += 5",
+        "total += 5",
+        "print(total)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu baris yang menambahkan 8 ke variabel k.",
+      "potongan": [
+        "k",
+        "+=",
+        "8",
+        "="
+      ],
+      "jawaban": [
+        "k",
+        "+=",
+        "8"
+      ],
+      "penjelasan": "= adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel k bernilai 2. Tambahkan 8 ke k dengan operator +=, lalu tampilkan k dengan print().",
+      "tujuan": "Output yang diharapkan: 10",
+      "data": [
+        "k = 2"
+      ],
+      "awal": [
+        "# Tambah 8 ke k lalu cetak"
+      ],
+      "kode_solusi": [
+        "k += 8",
+        "print(k)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Penugasan singkat",
-            "isi": "Operator seperti += menambah nilai langsung ke variabel. k += 8 sama dengan k = k + 8.",
-            "kode": [
-                "k = 2",
-                "k += 8",
-                "print(k)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "10"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Keluarga operator",
-            "isi": "Ada -=, *=, //=, dan lainnya yang bekerja serupa.",
-            "kode": [
-                "x = 10",
-                "x -= 3",
-                "x *= 2",
-                "print(x)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "k": 5
+          },
+          "keluaran": [
+            "13"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Berapa nilai k yang ditampilkan setelah kode berikut dijalankan?",
-            "kode": [
-                "k = 2",
-                "k += 8",
-                "print(k)"
-            ],
-            "opsi": [
-                "10",
-                "8",
-                "2",
-                "Error"
-            ],
-            "jawaban": "10",
-            "penjelasan": "2 + 8 = 10."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan operator yang menambahkan 3 ke n, sehingga hasilnya 8.",
-            "kode": [
-                "n = 5",
-                "n ___ 3",
-                "print(n)  # 8"
-            ],
-            "opsi": [
-                "+=",
-                "=+",
-                "==",
-                "+"
-            ],
-            "jawaban": "+=",
-            "penjelasan": "+= menambah ke variabel."
-        },
-        {
-            "jenis": "study",
-            "judul": "Kapan dipakai?",
-            "isi": "Dipakai untuk menghitung, menjumlahkan, dan menghitung ulang dengan ringkas.",
-            "kode": [
-                "total = 0",
-                "total += 5",
-                "total += 5",
-                "print(total)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu baris yang menambahkan 8 ke variabel k.",
-            "potongan": [
-                "k",
-                "+=",
-                "8",
-                "="
-            ],
-            "jawaban": [
-                "k",
-                "+=",
-                "8"
-            ],
-            "penjelasan": "= adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel k bernilai 2. Tambahkan 8 ke k dengan operator +=, lalu tampilkan k dengan print().",
-            "tujuan": "Output yang diharapkan: 10",
-            "data": [
-                "k = 2"
-            ],
-            "awal": [
-                "# Tambah 8 ke k lalu cetak"
-            ],
-            "kode_solusi": [
-                "k += 8",
-                "print(k)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "10"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "k": 5
-                    },
-                    "keluaran": [
-                        "13"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "+="
-                    ]
-                }
-            ],
-            "penjelasan": "Pakai k += 8.",
-            "contoh": {
-                "data": [
-                    "k = 5"
-                ],
-                "keluaran": [
-                    "13"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "+="
+          ]
         }
-    ],
-    "id": "0303_penugasan"
+      ],
+      "penjelasan": "Pakai k += 8.",
+      "contoh": {
+        "data": [
+          "k = 5"
+        ],
+        "keluaran": [
+          "13"
+        ]
+      }
+    }
+  ],
+  "id": "0303_penugasan"
 }

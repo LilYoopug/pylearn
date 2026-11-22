@@ -1,137 +1,137 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Kenapa mengulang?",
+      "isi": "Daripada menulis print berkali-kali, for mengulang blok yang menjorok.",
+      "kode": [
+        "for i in range(3):",
+        "    print(\"Halo\")"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Variabel loop",
+      "isi": "i berisi angka yang berbeda di tiap putaran, mulai dari 0.",
+      "kode": [
+        "for i in range(3):",
+        "    print(i)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa kali isi perulangan berjalan pada for i in range(4)?",
+      "opsi": [
+        "4",
+        "3",
+        "5",
+        "1"
+      ],
+      "jawaban": "4",
+      "penjelasan": "range(4) berisi 0 sampai 3."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan kata kunci perulangan agar angka 0 dan 1 ditampilkan.",
+      "kode": [
+        "___ i in range(2):",
+        "    print(i)"
+      ],
+      "opsi": [
+        "for",
+        "if",
+        "loop",
+        "def"
+      ],
+      "jawaban": "for",
+      "penjelasan": "for memulai perulangan."
+    },
+    {
+      "jenis": "study",
+      "judul": "Indentasi",
+      "isi": "Hanya baris yang menjorok yang diulang.",
+      "kode": [
+        "for i in range(2):",
+        "    print(\"dalam\")",
+        "print(\"luar\")"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu baris pembuka perulangan for yang berjalan 3 kali.",
+      "potongan": [
+        "for",
+        "i",
+        "in",
+        "range(3)",
+        ":",
+        "if"
+      ],
+      "jawaban": [
+        "for",
+        "i",
+        "in",
+        "range(3)",
+        ":"
+      ],
+      "penjelasan": "Diakhiri titik dua."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel n sudah berisi jumlah pengulangan. Gunakan for dengan range(n) untuk menampilkan teks Semangat sebanyak n kali, satu per baris (dengan print()).",
+      "tujuan": "Contoh: jika n = 3, teks Semangat tampil tiga baris.",
+      "data": [
+        "n = 3"
+      ],
+      "awal": [
+        "# Pakai for",
+        ""
+      ],
+      "kode_solusi": [
+        "for i in range(n):",
+        "    print(\"Semangat\")"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Kenapa mengulang?",
-            "isi": "Daripada menulis print berkali-kali, for mengulang blok yang menjorok.",
-            "kode": [
-                "for i in range(3):",
-                "    print(\"Halo\")"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "Semangat",
+            "Semangat",
+            "Semangat"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Variabel loop",
-            "isi": "i berisi angka yang berbeda di tiap putaran, mulai dari 0.",
-            "kode": [
-                "for i in range(3):",
-                "    print(i)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "n": 2
+          },
+          "keluaran": [
+            "Semangat",
+            "Semangat"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Berapa kali isi perulangan berjalan pada for i in range(4)?",
-            "opsi": [
-                "4",
-                "3",
-                "5",
-                "1"
-            ],
-            "jawaban": "4",
-            "penjelasan": "range(4) berisi 0 sampai 3."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan kata kunci perulangan agar angka 0 dan 1 ditampilkan.",
-            "kode": [
-                "___ i in range(2):",
-                "    print(i)"
-            ],
-            "opsi": [
-                "for",
-                "if",
-                "loop",
-                "def"
-            ],
-            "jawaban": "for",
-            "penjelasan": "for memulai perulangan."
-        },
-        {
-            "jenis": "study",
-            "judul": "Indentasi",
-            "isi": "Hanya baris yang menjorok yang diulang.",
-            "kode": [
-                "for i in range(2):",
-                "    print(\"dalam\")",
-                "print(\"luar\")"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu baris pembuka perulangan for yang berjalan 3 kali.",
-            "potongan": [
-                "for",
-                "i",
-                "in",
-                "range(3)",
-                ":",
-                "if"
-            ],
-            "jawaban": [
-                "for",
-                "i",
-                "in",
-                "range(3)",
-                ":"
-            ],
-            "penjelasan": "Diakhiri titik dua."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel n sudah berisi jumlah pengulangan. Gunakan for dengan range(n) untuk menampilkan teks Semangat sebanyak n kali, satu per baris (dengan print()).",
-            "tujuan": "Contoh: jika n = 3, teks Semangat tampil tiga baris.",
-            "data": [
-                "n = 3"
-            ],
-            "awal": [
-                "# Pakai for",
-                ""
-            ],
-            "kode_solusi": [
-                "for i in range(n):",
-                "    print(\"Semangat\")"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "Semangat",
-                        "Semangat",
-                        "Semangat"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "n": 2
-                    },
-                    "keluaran": [
-                        "Semangat",
-                        "Semangat"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "for"
-                    ]
-                }
-            ],
-            "penjelasan": "range(n) mengulang n kali.",
-            "contoh": {
-                "data": [
-                    "n = 2"
-                ],
-                "keluaran": [
-                    "Semangat",
-                    "Semangat"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "for"
+          ]
         }
-    ],
-    "id": "0501_perulangan-for"
+      ],
+      "penjelasan": "range(n) mengulang n kali.",
+      "contoh": {
+        "data": [
+          "n = 2"
+        ],
+        "keluaran": [
+          "Semangat",
+          "Semangat"
+        ]
+      }
+    }
+  ],
+  "id": "0501_perulangan-for"
 }

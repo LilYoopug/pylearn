@@ -1,76 +1,76 @@
 {
-    "id": "0402_memahami-kondisi-boolean",
-    "ringkasan": "Kondisi adalah ekspresi yang bernilai True atau False; nilai non-bool pun dinilai lewat aturan truthy dan falsy.",
-    "tag": [
-        "kondisi",
-        "bool",
-        "truthy"
-    ],
-    "daftar_bagian": [
+  "id": "0402_memahami-kondisi-boolean",
+  "ringkasan": "Kondisi adalah ekspresi yang bernilai True atau False; nilai non-bool pun dinilai lewat aturan truthy dan falsy.",
+  "tag": [
+    "kondisi",
+    "bool",
+    "truthy"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dari perbandingan ke kondisi",
+      "isi": "Kondisi paling umum adalah hasil perbandingan seperti umur >= 17. Hasilnya bool, dan itulah yang if butuhkan untuk memutuskan.",
+      "kode": [
+        "umur = 19",
+        "print(umur >= 17)",
+        "print(umur == 20)"
+      ]
+    },
+    {
+      "judul": "2. Menggabungkan syarat",
+      "isi": "Operator and, or, dan not menyatukan beberapa syarat menjadi satu kondisi. Pakai kurung agar urutannya jelas.",
+      "kode": [
+        "umur = 19",
+        "punya_ktp = True",
+        "print(umur >= 17 and punya_ktp)",
+        "print(not punya_ktp)"
+      ]
+    },
+    {
+      "judul": "3. Truthy dan falsy",
+      "isi": "if tidak harus menerima bool murni. Nilai 0, string kosong, None, dan list kosong dianggap False; selebihnya True.",
+      "kode": [
+        "print(bool(0))",
+        "print(bool(\"halo\"))",
+        "print(bool([]))"
+      ]
+    },
+    {
+      "judul": "4. Memakai langsung variabel bool",
+      "isi": "Kalau sebuah variabel sudah bool, tidak perlu dibandingkan dengan True. Tulis if sudah_bayar:, bukan if sudah_bayar == True:.",
+      "kode": [
+        "sudah_bayar = True",
+        "if sudah_bayar:",
+        "    print(\"Lunas\")"
+      ]
+    },
+    {
+      "judul": "5. Kondisi yang gampang salah",
+      "isi": "Dua kesalahan klasik: memakai = alih-alih ==, dan menulis perbandingan setengah jadi.",
+      "butir": [
         {
-            "judul": "1. Dari perbandingan ke kondisi",
-            "isi": "Kondisi paling umum adalah hasil perbandingan seperti umur >= 17. Hasilnya bool, dan itulah yang if butuhkan untuk memutuskan.",
-            "kode": [
-                "umur = 19",
-                "print(umur >= 17)",
-                "print(umur == 20)"
-            ]
+          "label": "if x = 5:",
+          "contoh": "SyntaxError",
+          "deskripsi": "Gunakan =="
         },
         {
-            "judul": "2. Menggabungkan syarat",
-            "isi": "Operator and, or, dan not menyatukan beberapa syarat menjadi satu kondisi. Pakai kurung agar urutannya jelas.",
-            "kode": [
-                "umur = 19",
-                "punya_ktp = True",
-                "print(umur >= 17 and punya_ktp)",
-                "print(not punya_ktp)"
-            ]
+          "label": "if x == 1 or 2:",
+          "contoh": "selalu True",
+          "deskripsi": "Tulis x == 1 or x == 2."
         },
         {
-            "judul": "3. Truthy dan falsy",
-            "isi": "if tidak harus menerima bool murni. Nilai 0, string kosong, None, dan list kosong dianggap False; selebihnya True.",
-            "kode": [
-                "print(bool(0))",
-                "print(bool(\"halo\"))",
-                "print(bool([]))"
-            ]
-        },
-        {
-            "judul": "4. Memakai langsung variabel bool",
-            "isi": "Kalau sebuah variabel sudah bool, tidak perlu dibandingkan dengan True. Tulis if sudah_bayar:, bukan if sudah_bayar == True:.",
-            "kode": [
-                "sudah_bayar = True",
-                "if sudah_bayar:",
-                "    print(\"Lunas\")"
-            ]
-        },
-        {
-            "judul": "5. Kondisi yang gampang salah",
-            "isi": "Dua kesalahan klasik: memakai = alih-alih ==, dan menulis perbandingan setengah jadi.",
-            "butir": [
-                {
-                    "label": "if x = 5:",
-                    "contoh": "SyntaxError",
-                    "deskripsi": "Gunakan =="
-                },
-                {
-                    "label": "if x == 1 or 2:",
-                    "contoh": "selalu True",
-                    "deskripsi": "Tulis x == 1 or x == 2."
-                },
-                {
-                    "label": "if \"a\" == \"A\":",
-                    "contoh": "False",
-                    "deskripsi": "Huruf besar-kecil dibedakan."
-                }
-            ]
+          "label": "if \"a\" == \"A\":",
+          "contoh": "False",
+          "deskripsi": "Huruf besar-kecil dibedakan."
         }
-    ],
-    "area_coba": [
-        "stok = 0",
-        "print(bool(stok))",
-        "stok = 12",
-        "print(bool(stok))",
-        "print(stok > 10 and stok < 20)"
-    ]
+      ]
+    }
+  ],
+  "area_coba": [
+    "stok = 0",
+    "print(bool(stok))",
+    "stok = 12",
+    "print(bool(stok))",
+    "print(stok > 10 and stok < 20)"
+  ]
 }

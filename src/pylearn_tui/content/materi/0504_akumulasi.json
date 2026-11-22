@@ -1,41 +1,41 @@
 {
-    "id": "0504_akumulasi",
-    "ringkasan": "Akumulator mengumpulkan hasil dari tiap putaran.",
-    "tag": [
-        "akumulasi",
-        "penghitung"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Jumlah",
-            "isi": "Akumulasi berarti mengumpulkan hasil sedikit demi sedikit. Siapkan penampung bernilai 0 sebelum loop, lalu tambah di tiap putaran.",
-            "kode": [
-                "s = 0",
-                "for i in range(5):",
-                "    s += i",
-                "print(s)"
-            ]
-        },
-        {
-            "judul": "2. Hitung",
-            "isi": "Untuk menghitung banyaknya, tambahkan 1, bukan nilai itemnya.",
-            "kode": [
-                "c = 0",
-                "for h in \"kopi\":",
-                "    c += 1",
-                "print(c)"
-            ]
-        },
-        {
-            "judul": "3. Letak print",
-            "isi": "print di dalam loop menampilkan proses tiap putaran. print di luar loop menampilkan hasil akhir saja.",
-            "jebakan": "Membuat s = 0 di dalam loop menghapus hasil."
-        }
-    ],
-    "area_coba": [
+  "id": "0504_akumulasi",
+  "ringkasan": "Akumulator mengumpulkan hasil dari tiap putaran.",
+  "tag": [
+    "akumulasi",
+    "penghitung"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Jumlah",
+      "isi": "Akumulasi berarti mengumpulkan hasil sedikit demi sedikit. Siapkan penampung bernilai 0 sebelum loop, lalu tambah di tiap putaran.",
+      "kode": [
         "s = 0",
-        "for i in range(1, 11):",
+        "for i in range(5):",
         "    s += i",
         "print(s)"
-    ]
+      ]
+    },
+    {
+      "judul": "2. Hitung",
+      "isi": "Untuk menghitung banyaknya, tambahkan 1, bukan nilai itemnya.",
+      "kode": [
+        "c = 0",
+        "for h in \"kopi\":",
+        "    c += 1",
+        "print(c)"
+      ]
+    },
+    {
+      "judul": "3. Letak print",
+      "isi": "print di dalam loop menampilkan proses tiap putaran. print di luar loop menampilkan hasil akhir saja.",
+      "jebakan": "Membuat s = 0 di dalam loop menghapus hasil."
+    }
+  ],
+  "area_coba": [
+    "s = 0",
+    "for i in range(1, 11):",
+    "    s += i",
+    "print(s)"
+  ]
 }

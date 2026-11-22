@@ -1,151 +1,151 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Memotong string",
+      "isi": "kata[a:b] mengambil huruf dari indeks a sampai sebelum b. Bila a dikosongkan, mulai dari awal.",
+      "kode": [
+        "kata = \"Python\"",
+        "print(kata[0:3])",
+        "print(kata[:3])"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Ke akhir dan terbalik",
+      "isi": "kata[2:] mengambil dari indeks 2 sampai akhir. kata[::-1] membalik string.",
+      "kode": [
+        "kata = \"Python\"",
+        "print(kata[2:])",
+        "print(kata[::-1])"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+      "kode": [
+        "print(\"Python\"[:3])"
+      ],
+      "opsi": [
+        "Pyt",
+        "Pyth",
+        "yth",
+        "Error"
+      ],
+      "jawaban": "Pyt",
+      "penjelasan": "Indeks 0, 1, 2 diambil; 3 tidak ikut."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi batas akhir pada kode berikut agar yang ditampilkan adalah tiga huruf pertama, yaitu abc.",
+      "kode": [
+        "kata = \"abcdef\"",
+        "print(kata[:___])"
+      ],
+      "opsi": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "jawaban": "3",
+      "penjelasan": "[:3] mengambil tiga huruf pertama."
+    },
+    {
+      "jenis": "study",
+      "judul": "Tidak mengubah asli",
+      "isi": "Slicing menghasilkan string baru; string asli tidak berubah.",
+      "kode": [
+        "x = \"abcd\"",
+        "print(x[1:3])",
+        "print(x)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan tiga huruf pertama dari kata.",
+      "potongan": [
+        "print",
+        "(",
+        "kata",
+        "[",
+        ":",
+        "3",
+        "]",
+        ")",
+        "-"
+      ],
+      "jawaban": [
+        "print",
+        "(",
+        "kata",
+        "[",
+        ":",
+        "3",
+        "]",
+        ")"
+      ],
+      "penjelasan": "- adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel kata sudah berisi sebuah teks. Ambil tiga huruf pertamanya dengan slicing (kata[:3]), lalu tampilkan dengan print().",
+      "tujuan": "Output yang diharapkan: Pyt",
+      "data": [
+        "kata = \"Python\""
+      ],
+      "awal": [
+        "# Cetak kata[:3]"
+      ],
+      "kode_solusi": [
+        "print(kata[:3])"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Memotong string",
-            "isi": "kata[a:b] mengambil huruf dari indeks a sampai sebelum b. Bila a dikosongkan, mulai dari awal.",
-            "kode": [
-                "kata = \"Python\"",
-                "print(kata[0:3])",
-                "print(kata[:3])"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "Pyt"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Ke akhir dan terbalik",
-            "isi": "kata[2:] mengambil dari indeks 2 sampai akhir. kata[::-1] membalik string.",
-            "kode": [
-                "kata = \"Python\"",
-                "print(kata[2:])",
-                "print(kata[::-1])"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "kata": "abcdef"
+          },
+          "keluaran": [
+            "abc"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
-            "kode": [
-                "print(\"Python\"[:3])"
-            ],
-            "opsi": [
-                "Pyt",
-                "Pyth",
-                "yth",
-                "Error"
-            ],
-            "jawaban": "Pyt",
-            "penjelasan": "Indeks 0, 1, 2 diambil; 3 tidak ikut."
+          "jenis": "testcase",
+          "variabel": {
+            "kata": "ab"
+          },
+          "keluaran": [
+            "ab"
+          ]
         },
         {
-            "jenis": "cloze",
-            "soal": "Lengkapi batas akhir pada kode berikut agar yang ditampilkan adalah tiga huruf pertama, yaitu abc.",
-            "kode": [
-                "kata = \"abcdef\"",
-                "print(kata[:___])"
-            ],
-            "opsi": [
-                "3",
-                "2",
-                "4",
-                "5"
-            ],
-            "jawaban": "3",
-            "penjelasan": "[:3] mengambil tiga huruf pertama."
-        },
-        {
-            "jenis": "study",
-            "judul": "Tidak mengubah asli",
-            "isi": "Slicing menghasilkan string baru; string asli tidak berubah.",
-            "kode": [
-                "x = \"abcd\"",
-                "print(x[1:3])",
-                "print(x)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan tiga huruf pertama dari kata.",
-            "potongan": [
-                "print",
-                "(",
-                "kata",
-                "[",
-                ":",
-                "3",
-                "]",
-                ")",
-                "-"
-            ],
-            "jawaban": [
-                "print",
-                "(",
-                "kata",
-                "[",
-                ":",
-                "3",
-                "]",
-                ")"
-            ],
-            "penjelasan": "- adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel kata sudah berisi sebuah teks. Ambil tiga huruf pertamanya dengan slicing (kata[:3]), lalu tampilkan dengan print().",
-            "tujuan": "Output yang diharapkan: Pyt",
-            "data": [
-                "kata = \"Python\""
-            ],
-            "awal": [
-                "# Cetak kata[:3]"
-            ],
-            "kode_solusi": [
-                "print(kata[:3])"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "Pyt"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "kata": "abcdef"
-                    },
-                    "keluaran": [
-                        "abc"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "kata": "ab"
-                    },
-                    "keluaran": [
-                        "ab"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "slice"
-                    ]
-                }
-            ],
-            "penjelasan": "kata[:3].",
-            "contoh": {
-                "data": [
-                    "kata = \"Belajar\""
-                ],
-                "keluaran": [
-                    "Bel"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "slice"
+          ]
         }
-    ],
-    "id": "0603_slicing"
+      ],
+      "penjelasan": "kata[:3].",
+      "contoh": {
+        "data": [
+          "kata = \"Belajar\""
+        ],
+        "keluaran": [
+          "Bel"
+        ]
+      }
+    }
+  ],
+  "id": "0603_slicing"
 }

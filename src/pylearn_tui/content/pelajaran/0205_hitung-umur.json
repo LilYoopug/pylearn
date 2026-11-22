@@ -1,64 +1,64 @@
 {
-    "jenis": "studio",
-    "judul": "Hitung Umur",
-    "paragraf_belajar": [
-        "input() menghasilkan teks, jadi ubah dengan int() sebelum dihitung."
-    ],
-    "poin": [
-        "int(input()) membaca bilangan bulat."
-    ],
-    "teks_misi": "Buat program penghitung umur. Minta pengguna mengetik tahun lahirnya dengan input(), ubah menjadi bilangan bulat dengan int(), lalu tampilkan umurnya pada tahun 2026 (2026 dikurangi tahun lahir) dengan print().",
-    "kode_contoh": [
-        "n = int(input())",
-        "print(n * 2)"
-    ],
-    "catatan_misi": "Contoh: jika pengguna mengetik 2008, output yang diharapkan adalah 18.",
-    "masukan": [
+  "jenis": "studio",
+  "judul": "Hitung Umur",
+  "paragraf_belajar": [
+    "input() menghasilkan teks, jadi ubah dengan int() sebelum dihitung."
+  ],
+  "poin": [
+    "int(input()) membaca bilangan bulat."
+  ],
+  "teks_misi": "Buat program penghitung umur. Minta pengguna mengetik tahun lahirnya dengan input(), ubah menjadi bilangan bulat dengan int(), lalu tampilkan umurnya pada tahun 2026 (2026 dikurangi tahun lahir) dengan print().",
+  "kode_contoh": [
+    "n = int(input())",
+    "print(n * 2)"
+  ],
+  "catatan_misi": "Contoh: jika pengguna mengetik 2008, output yang diharapkan adalah 18.",
+  "masukan": [
+    "2008"
+  ],
+  "awal": [
+    "# Hitung umur",
+    ""
+  ],
+  "teks_petunjuk": "input() menghasilkan teks, jadi bungkus dengan int(): tahun = int(input()). Lalu hitung 2026 - tahun.",
+  "kode_solusi": [
+    "tahun = int(input())",
+    "print(2026 - tahun)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "masukan": [
         "2008"
-    ],
-    "awal": [
-        "# Hitung umur",
-        ""
-    ],
-    "teks_petunjuk": "input() menghasilkan teks, jadi bungkus dengan int(): tahun = int(input()). Lalu hitung 2026 - tahun.",
-    "kode_solusi": [
-        "tahun = int(input())",
-        "print(2026 - tahun)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "masukan": [
-                "2008"
-            ],
-            "keluaran": [
-                "18"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "masukan": [
-                "2000"
-            ],
-            "keluaran": [
-                "26"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:int"
-            ]
-        }
-    ],
-    "pesan_sukses": "Umurnya terhitung dengan benar!",
-    "id": "0205_hitung-umur",
-    "contoh": {
-        "masukan": [
-            "1999"
-        ],
-        "keluaran": [
-            "27"
-        ]
+      ],
+      "keluaran": [
+        "18"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "masukan": [
+        "2000"
+      ],
+      "keluaran": [
+        "26"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:int"
+      ]
     }
+  ],
+  "pesan_sukses": "Umurnya terhitung dengan benar!",
+  "id": "0205_hitung-umur",
+  "contoh": {
+    "masukan": [
+      "1999"
+    ],
+    "keluaran": [
+      "27"
+    ]
+  }
 }

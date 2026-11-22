@@ -1,38 +1,38 @@
 {
-    "id": "0208_cek-data",
-    "ringkasan": "Memeriksa jenis mencegah salah olah data.",
-    "tag": [
-        "isinstance",
-        "validasi"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Bentuk",
-            "isi": "isinstance menerima dua hal: nilai yang diperiksa lalu jenis yang diharapkan, tanpa kutip.",
-            "kode": [
-                "print(isinstance(\"a\", str))"
-            ]
-        },
-        {
-            "judul": "2. Beda rupa",
-            "isi": "Tampilan print bisa sama, padahal jenisnya beda. 5 adalah angka, sedangkan \"5\" adalah teks.",
-            "kode": [
-                "print(type(5))",
-                "print(type(\"5\"))"
-            ]
-        },
-        {
-            "judul": "3. bool()",
-            "isi": "bool() menganggap 0 dan teks kosong sebagai False. Nilai lain, termasuk teks \"0\", dianggap True.",
-            "kode": [
-                "print(bool(\"\"))",
-                "print(bool(\"0\"))"
-            ],
-            "jebakan": "bool(\"False\") tetap True karena teksnya tidak kosong."
-        }
-    ],
-    "area_coba": [
-        "n = 0",
-        "print(bool(n))"
-    ]
+  "id": "0208_cek-data",
+  "ringkasan": "Memeriksa jenis mencegah salah olah data.",
+  "tag": [
+    "isinstance",
+    "validasi"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Bentuk",
+      "isi": "isinstance menerima dua hal: nilai yang diperiksa lalu jenis yang diharapkan, tanpa kutip.",
+      "kode": [
+        "print(isinstance(\"a\", str))"
+      ]
+    },
+    {
+      "judul": "2. Beda rupa",
+      "isi": "Tampilan print bisa sama, padahal jenisnya beda. 5 adalah angka, sedangkan \"5\" adalah teks.",
+      "kode": [
+        "print(type(5))",
+        "print(type(\"5\"))"
+      ]
+    },
+    {
+      "judul": "3. bool()",
+      "isi": "bool() menganggap 0 dan teks kosong sebagai False. Nilai lain, termasuk teks \"0\", dianggap True.",
+      "kode": [
+        "print(bool(\"\"))",
+        "print(bool(\"0\"))"
+      ],
+      "jebakan": "bool(\"False\") tetap True karena teksnya tidak kosong."
+    }
+  ],
+  "area_coba": [
+    "n = 0",
+    "print(bool(n))"
+  ]
 }

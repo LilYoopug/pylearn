@@ -1,82 +1,82 @@
 {
-    "id": "0602_indexing",
-    "ringkasan": "Indeks memberi nomor pada tiap karakter, dimulai dari 0, dan indeks negatif menghitung dari belakang.",
-    "tag": [
-        "indeks",
-        "index",
-        "negatif"
-    ],
-    "daftar_bagian": [
+  "id": "0602_indexing",
+  "ringkasan": "Indeks memberi nomor pada tiap karakter, dimulai dari 0, dan indeks negatif menghitung dari belakang.",
+  "tag": [
+    "indeks",
+    "index",
+    "negatif"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Setiap karakter punya nomor",
+      "isi": "Bayangkan kursi di bioskop: tiap kursi bernomor. Karakter dalam string juga punya nomor yang disebut indeks. Python mulai menghitung dari 0, bukan dari 1."
+    },
+    {
+      "judul": "2. Mengambil satu karakter",
+      "isi": "Tulis nama string diikuti nomor indeks dalam kurung siku. Huruf pertama selalu di indeks 0.",
+      "butir": [
         {
-            "judul": "1. Setiap karakter punya nomor",
-            "isi": "Bayangkan kursi di bioskop: tiap kursi bernomor. Karakter dalam string juga punya nomor yang disebut indeks. Python mulai menghitung dari 0, bukan dari 1."
+          "label": "kata[0]",
+          "contoh": "huruf pertama",
+          "deskripsi": "Mulai dari nol."
         },
         {
-            "judul": "2. Mengambil satu karakter",
-            "isi": "Tulis nama string diikuti nomor indeks dalam kurung siku. Huruf pertama selalu di indeks 0.",
-            "butir": [
-                {
-                    "label": "kata[0]",
-                    "contoh": "huruf pertama",
-                    "deskripsi": "Mulai dari nol."
-                },
-                {
-                    "label": "kata[1]",
-                    "contoh": "huruf kedua",
-                    "deskripsi": "Naik satu-satu."
-                },
-                {
-                    "label": "kata[len(kata) - 1]",
-                    "contoh": "huruf terakhir",
-                    "deskripsi": "Indeks terakhir = panjang dikurangi 1."
-                }
-            ],
-            "kode": [
-                "kata = \"KOPI\"",
-                "print(kata[0])",
-                "print(kata[1])",
-                "print(kata[3])"
-            ]
+          "label": "kata[1]",
+          "contoh": "huruf kedua",
+          "deskripsi": "Naik satu-satu."
         },
         {
-            "judul": "3. Indeks negatif",
-            "isi": "Angka negatif menghitung dari belakang: -1 adalah karakter terakhir, -2 sebelum terakhir. Praktis kalau kamu tidak tahu atau tidak mau menghitung panjang teks.",
-            "kode": [
-                "plat = \"D 1234 AB\"",
-                "print(plat[-1])",
-                "print(plat[-2])",
-                "print(plat[0])"
-            ]
-        },
-        {
-            "judul": "4. Contoh nyata: inisial nama",
-            "isi": "Banyak aplikasi menampilkan lingkaran inisial di foto profil kosong. Itu hanyalah karakter pertama dari nama.",
-            "kode": [
-                "nama = \"budi santoso\"",
-                "inisial = nama[0].upper()",
-                "print(\"Avatar:\", inisial)"
-            ]
-        },
-        {
-            "judul": "5. Indeks di luar batas",
-            "isi": "Kalau nomor yang diminta tidak ada, Python berhenti dengan IndexError. Pastikan indeks selalu lebih kecil dari panjang string.",
-            "kode": [
-                "kata = \"ABC\"",
-                "print(len(kata))",
-                "print(kata[2])"
-            ],
-            "jebakan": "kata[3] pada string 3 huruf menghasilkan IndexError, karena indeks terakhirnya 2."
-        },
-        {
-            "judul": "6. String tidak bisa diubah per karakter",
-            "isi": "Kamu boleh membaca kata[0], tetapi tidak boleh menulis kata[0] = \"X\". String bersifat tetap; untuk mengubah, buat string baru.",
-            "jebakan": "kata[0] = \"X\" menghasilkan TypeError karena string immutable."
+          "label": "kata[len(kata) - 1]",
+          "contoh": "huruf terakhir",
+          "deskripsi": "Indeks terakhir = panjang dikurangi 1."
         }
-    ],
-    "area_coba": [
-        "kata = \"PYTHON\"",
+      ],
+      "kode": [
+        "kata = \"KOPI\"",
         "print(kata[0])",
-        "print(kata[-1])",
+        "print(kata[1])",
+        "print(kata[3])"
+      ]
+    },
+    {
+      "judul": "3. Indeks negatif",
+      "isi": "Angka negatif menghitung dari belakang: -1 adalah karakter terakhir, -2 sebelum terakhir. Praktis kalau kamu tidak tahu atau tidak mau menghitung panjang teks.",
+      "kode": [
+        "plat = \"D 1234 AB\"",
+        "print(plat[-1])",
+        "print(plat[-2])",
+        "print(plat[0])"
+      ]
+    },
+    {
+      "judul": "4. Contoh nyata: inisial nama",
+      "isi": "Banyak aplikasi menampilkan lingkaran inisial di foto profil kosong. Itu hanyalah karakter pertama dari nama.",
+      "kode": [
+        "nama = \"budi santoso\"",
+        "inisial = nama[0].upper()",
+        "print(\"Avatar:\", inisial)"
+      ]
+    },
+    {
+      "judul": "5. Indeks di luar batas",
+      "isi": "Kalau nomor yang diminta tidak ada, Python berhenti dengan IndexError. Pastikan indeks selalu lebih kecil dari panjang string.",
+      "kode": [
+        "kata = \"ABC\"",
+        "print(len(kata))",
         "print(kata[2])"
-    ]
+      ],
+      "jebakan": "kata[3] pada string 3 huruf menghasilkan IndexError, karena indeks terakhirnya 2."
+    },
+    {
+      "judul": "6. String tidak bisa diubah per karakter",
+      "isi": "Kamu boleh membaca kata[0], tetapi tidak boleh menulis kata[0] = \"X\". String bersifat tetap; untuk mengubah, buat string baru.",
+      "jebakan": "kata[0] = \"X\" menghasilkan TypeError karena string immutable."
+    }
+  ],
+  "area_coba": [
+    "kata = \"PYTHON\"",
+    "print(kata[0])",
+    "print(kata[-1])",
+    "print(kata[2])"
+  ]
 }

@@ -83,7 +83,7 @@ def kartu_kode(judul, kode, salin=True):
     """Panel kode dengan judul dan (opsional) tombol Salin."""
     kepala_kartu = [Static(judul, classes="kick-sm"), Static(classes="grow")]
     if salin:
-        tombol = Button("Copy", classes="mini txt")
+        tombol = Button("Salin", classes="mini txt")
         tombol.kode = kode
         kepala_kartu.append(tombol)
     return Vertical(Horizontal(*kepala_kartu, classes="cardhead hdr"), kotak_kode(kode), classes="panel")

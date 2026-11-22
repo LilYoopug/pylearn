@@ -1,83 +1,83 @@
 {
-    "id": "0603_slicing",
-    "ringkasan": "Slicing mengambil potongan string dengan pola [awal:akhir:langkah]; batas akhir tidak ikut diambil.",
-    "tag": [
-        "slicing",
-        "potongan",
-        "langkah"
-    ],
-    "daftar_bagian": [
+  "id": "0603_slicing",
+  "ringkasan": "Slicing mengambil potongan string dengan pola [awal:akhir:langkah]; batas akhir tidak ikut diambil.",
+  "tag": [
+    "slicing",
+    "potongan",
+    "langkah"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Mengambil sepotong teks",
+      "isi": "Kadang kamu butuh beberapa karakter sekaligus, misalnya kode area dari nomor telepon. Slicing menulis dua nomor dipisah titik dua: [awal:akhir]."
+    },
+    {
+      "judul": "2. Awal ikut, akhir tidak",
+      "isi": "Karakter di indeks awal diambil, karakter di indeks akhir tidak. Jadi [0:3] mengambil indeks 0, 1, dan 2 saja.",
+      "butir": [
         {
-            "judul": "1. Mengambil sepotong teks",
-            "isi": "Kadang kamu butuh beberapa karakter sekaligus, misalnya kode area dari nomor telepon. Slicing menulis dua nomor dipisah titik dua: [awal:akhir]."
+          "label": "[0:3]",
+          "contoh": "tiga karakter pertama",
+          "deskripsi": "Indeks 0, 1, 2."
         },
         {
-            "judul": "2. Awal ikut, akhir tidak",
-            "isi": "Karakter di indeks awal diambil, karakter di indeks akhir tidak. Jadi [0:3] mengambil indeks 0, 1, dan 2 saja.",
-            "butir": [
-                {
-                    "label": "[0:3]",
-                    "contoh": "tiga karakter pertama",
-                    "deskripsi": "Indeks 0, 1, 2."
-                },
-                {
-                    "label": "[2:5]",
-                    "contoh": "indeks 2 sampai 4",
-                    "deskripsi": "5 tidak ikut."
-                },
-                {
-                    "label": "[:4]",
-                    "contoh": "dari awal sampai 3",
-                    "deskripsi": "Awal boleh dikosongkan."
-                },
-                {
-                    "label": "[4:]",
-                    "contoh": "dari 4 sampai habis",
-                    "deskripsi": "Akhir boleh dikosongkan."
-                }
-            ],
-            "kode": [
-                "kode = \"ABCDEFG\"",
-                "print(kode[0:3])",
-                "print(kode[2:5])",
-                "print(kode[:4])",
-                "print(kode[4:])"
-            ]
+          "label": "[2:5]",
+          "contoh": "indeks 2 sampai 4",
+          "deskripsi": "5 tidak ikut."
         },
         {
-            "judul": "3. Contoh: nomor telepon",
-            "isi": "Dari nomor 081234567890, tiga digit pertama menandakan operator. Slicing membuatnya mudah dipisah.",
-            "kode": [
-                "nomor = \"081234567890\"",
-                "print(nomor[:4])",
-                "print(nomor[4:])",
-                "print(nomor[-4:])"
-            ]
+          "label": "[:4]",
+          "contoh": "dari awal sampai 3",
+          "deskripsi": "Awal boleh dikosongkan."
         },
         {
-            "judul": "4. Langkah dan membalik",
-            "isi": "Angka ketiga menentukan lompatan. [::2] mengambil selang-seling, dan [::-1] membalik seluruh string.",
-            "kode": [
-                "kata = \"BELAJAR\"",
-                "print(kata[::2])",
-                "print(kata[::-1])"
-            ]
-        },
-        {
-            "judul": "5. Aman dari IndexError",
-            "isi": "Berbeda dengan indeks tunggal, slicing tidak error kalau batasnya melebihi panjang. Ia mengambil sebanyak yang ada.",
-            "kode": [
-                "kata = \"AKU\"",
-                "print(kata[0:100])",
-                "print(kata[5:10] == \"\")"
-            ],
-            "jebakan": "Mengira [0:3] mengambil 4 karakter. Hasilnya selalu akhir dikurangi awal, yaitu 3."
+          "label": "[4:]",
+          "contoh": "dari 4 sampai habis",
+          "deskripsi": "Akhir boleh dikosongkan."
         }
-    ],
-    "area_coba": [
-        "teks = \"Selamat pagi\"",
-        "print(teks[:7])",
-        "print(teks[8:])",
-        "print(teks[::-1])"
-    ]
+      ],
+      "kode": [
+        "kode = \"ABCDEFG\"",
+        "print(kode[0:3])",
+        "print(kode[2:5])",
+        "print(kode[:4])",
+        "print(kode[4:])"
+      ]
+    },
+    {
+      "judul": "3. Contoh: nomor telepon",
+      "isi": "Dari nomor 081234567890, tiga digit pertama menandakan operator. Slicing membuatnya mudah dipisah.",
+      "kode": [
+        "nomor = \"081234567890\"",
+        "print(nomor[:4])",
+        "print(nomor[4:])",
+        "print(nomor[-4:])"
+      ]
+    },
+    {
+      "judul": "4. Langkah dan membalik",
+      "isi": "Angka ketiga menentukan lompatan. [::2] mengambil selang-seling, dan [::-1] membalik seluruh string.",
+      "kode": [
+        "kata = \"BELAJAR\"",
+        "print(kata[::2])",
+        "print(kata[::-1])"
+      ]
+    },
+    {
+      "judul": "5. Aman dari IndexError",
+      "isi": "Berbeda dengan indeks tunggal, slicing tidak error kalau batasnya melebihi panjang. Ia mengambil sebanyak yang ada.",
+      "kode": [
+        "kata = \"AKU\"",
+        "print(kata[0:100])",
+        "print(kata[5:10] == \"\")"
+      ],
+      "jebakan": "Mengira [0:3] mengambil 4 karakter. Hasilnya selalu akhir dikurangi awal, yaitu 3."
+    }
+  ],
+  "area_coba": [
+    "teks = \"Selamat pagi\"",
+    "print(teks[:7])",
+    "print(teks[8:])",
+    "print(teks[::-1])"
+  ]
 }

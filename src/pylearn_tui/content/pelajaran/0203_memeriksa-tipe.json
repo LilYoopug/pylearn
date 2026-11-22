@@ -1,132 +1,132 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "type()",
+      "isi": "type() memberi tahu jenis sebuah nilai.",
+      "kode": [
+        "print(type(5))",
+        "print(type(\"5\"))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "isinstance()",
+      "isi": "isinstance(nilai, jenis) menghasilkan True atau False.",
+      "kode": [
+        "print(isinstance(5, int))",
+        "print(isinstance(\"5\", int))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa tipe data dari nilai 3.0?",
+      "opsi": [
+        "float",
+        "int",
+        "str",
+        "bool"
+      ],
+      "jawaban": "float",
+      "penjelasan": "Ada titik desimal."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut agar program memeriksa apakah x bertipe teks (str).",
+      "kode": [
+        "x = \"a\"",
+        "print(isinstance(x, ___))"
+      ],
+      "opsi": [
+        "str",
+        "int",
+        "teks",
+        "bool"
+      ],
+      "jawaban": "str",
+      "penjelasan": "Jenis teks adalah str."
+    },
+    {
+      "jenis": "study",
+      "judul": "None",
+      "isi": "None berarti belum ada nilai.",
+      "kode": [
+        "pemenang = None",
+        "print(pemenang)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu pemanggilan fungsi type() yang memeriksa tipe data variabel data.",
+      "potongan": [
+        "type",
+        "(",
+        "data",
+        ")",
+        "kind"
+      ],
+      "jawaban": [
+        "type",
+        "(",
+        "data",
+        ")"
+      ],
+      "penjelasan": "Nama fungsinya type."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel data berisi angka 10. Tampilkan tipe data isinya dengan print() dan type().",
+      "tujuan": "Output yang diharapkan: <class 'int'>",
+      "data": [
+        "data = 10"
+      ],
+      "awal": [
+        "# Pakai type",
+        ""
+      ],
+      "kode_solusi": [
+        "print(type(data))"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "type()",
-            "isi": "type() memberi tahu jenis sebuah nilai.",
-            "kode": [
-                "print(type(5))",
-                "print(type(\"5\"))"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "<class 'int'>"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "isinstance()",
-            "isi": "isinstance(nilai, jenis) menghasilkan True atau False.",
-            "kode": [
-                "print(isinstance(5, int))",
-                "print(isinstance(\"5\", int))"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "data": "a"
+          },
+          "keluaran": [
+            "<class 'str'>"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa tipe data dari nilai 3.0?",
-            "opsi": [
-                "float",
-                "int",
-                "str",
-                "bool"
-            ],
-            "jawaban": "float",
-            "penjelasan": "Ada titik desimal."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut agar program memeriksa apakah x bertipe teks (str).",
-            "kode": [
-                "x = \"a\"",
-                "print(isinstance(x, ___))"
-            ],
-            "opsi": [
-                "str",
-                "int",
-                "teks",
-                "bool"
-            ],
-            "jawaban": "str",
-            "penjelasan": "Jenis teks adalah str."
-        },
-        {
-            "jenis": "study",
-            "judul": "None",
-            "isi": "None berarti belum ada nilai.",
-            "kode": [
-                "pemenang = None",
-                "print(pemenang)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu pemanggilan fungsi type() yang memeriksa tipe data variabel data.",
-            "potongan": [
-                "type",
-                "(",
-                "data",
-                ")",
-                "kind"
-            ],
-            "jawaban": [
-                "type",
-                "(",
-                "data",
-                ")"
-            ],
-            "penjelasan": "Nama fungsinya type."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel data berisi angka 10. Tampilkan tipe data isinya dengan print() dan type().",
-            "tujuan": "Output yang diharapkan: <class 'int'>",
-            "data": [
-                "data = 10"
-            ],
-            "awal": [
-                "# Pakai type",
-                ""
-            ],
-            "kode_solusi": [
-                "print(type(data))"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "<class 'int'>"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "data": "a"
-                    },
-                    "keluaran": [
-                        "<class 'str'>"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "data": 1.5
-                    },
-                    "keluaran": [
-                        "<class 'float'>"
-                    ]
-                }
-            ],
-            "penjelasan": "type(data) membaca jenis nilai.",
-            "contoh": {
-                "data": [
-                    "data = \"halo\""
-                ],
-                "keluaran": [
-                    "<class 'str'>"
-                ]
-            }
+          "jenis": "testcase",
+          "variabel": {
+            "data": 1.5
+          },
+          "keluaran": [
+            "<class 'float'>"
+          ]
         }
-    ],
-    "id": "0203_memeriksa-tipe"
+      ],
+      "penjelasan": "type(data) membaca jenis nilai.",
+      "contoh": {
+        "data": [
+          "data = \"halo\""
+        ],
+        "keluaran": [
+          "<class 'str'>"
+        ]
+      }
+    }
+  ],
+  "id": "0203_memeriksa-tipe"
 }

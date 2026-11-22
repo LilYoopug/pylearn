@@ -1,38 +1,38 @@
 {
-    "id": "0201_angka",
-    "ringkasan": "int untuk bilangan bulat, float untuk desimal.",
-    "tag": [
-        "int",
-        "float"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Bulat dan desimal",
-            "isi": "int adalah bilangan bulat, float adalah bilangan berkoma yang ditulis dengan titik. 3 dan 3.0 nilainya sama tetapi tipenya berbeda.",
-            "kode": [
-                "a = 3",
-                "b = 3.0",
-                "print(a, b)"
-            ]
-        },
-        {
-            "judul": "2. Pembagian",
-            "isi": "Operator / selalu menghasilkan float, bahkan saat habis dibagi. Pakai // jika butuh hasil bagi bulat.",
-            "kode": [
-                "print(9 / 3)"
-            ]
-        },
-        {
-            "judul": "3. Pembulatan",
-            "isi": "round(angka, n) membulatkan ke n angka di belakang titik. Tanpa n, hasilnya bilangan bulat terdekat.",
-            "kode": [
-                "print(round(2.678, 1))"
-            ],
-            "jebakan": "Menulis 2,5 dengan koma menghasilkan dua nilai, bukan desimal."
-        }
-    ],
-    "area_coba": [
-        "x = 22 / 7",
-        "print(round(x, 3))"
-    ]
+  "id": "0201_angka",
+  "ringkasan": "int untuk bilangan bulat, float untuk desimal.",
+  "tag": [
+    "int",
+    "float"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Bulat dan desimal",
+      "isi": "int adalah bilangan bulat, float adalah bilangan berkoma yang ditulis dengan titik. 3 dan 3.0 nilainya sama tetapi tipenya berbeda.",
+      "kode": [
+        "a = 3",
+        "b = 3.0",
+        "print(a, b)"
+      ]
+    },
+    {
+      "judul": "2. Pembagian",
+      "isi": "Operator / selalu menghasilkan float, bahkan saat habis dibagi. Pakai // jika butuh hasil bagi bulat.",
+      "kode": [
+        "print(9 / 3)"
+      ]
+    },
+    {
+      "judul": "3. Pembulatan",
+      "isi": "round(angka, n) membulatkan ke n angka di belakang titik. Tanpa n, hasilnya bilangan bulat terdekat.",
+      "kode": [
+        "print(round(2.678, 1))"
+      ],
+      "jebakan": "Menulis 2,5 dengan koma menghasilkan dua nilai, bukan desimal."
+    }
+  ],
+  "area_coba": [
+    "x = 22 / 7",
+    "print(round(x, 3))"
+  ]
 }

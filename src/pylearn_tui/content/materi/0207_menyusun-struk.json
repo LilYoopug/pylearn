@@ -1,36 +1,36 @@
 {
-    "id": "0207_menyusun-struk",
-    "ringkasan": "str() diperlukan saat menyambung angka ke teks.",
-    "tag": [
-        "str",
-        "gabung"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Menyambung",
-            "isi": "+ menyambung teks apa adanya. Spasi dan tanda baca harus kamu tulis sendiri di dalam kutip.",
-            "kode": [
-                "print(\"A\" + \"B\")"
-            ]
-        },
-        {
-            "judul": "2. Angka",
-            "isi": "Angka harus diubah dengan str() sebelum disambung dengan teks memakai +.",
-            "kode": [
-                "print(\"No. \" + str(7))"
-            ],
-            "jebakan": "Teks + angka menyebabkan TypeError."
-        },
-        {
-            "judul": "3. Alternatif",
-            "isi": "Koma di print tidak butuh str(), tetapi selalu menambah spasi. Pilih + jika jarak harus diatur persis.",
-            "kode": [
-                "print(\"Rp\", 500)"
-            ]
-        }
-    ],
-    "area_coba": [
-        "x = 9",
-        "print(\"x=\" + str(x))"
-    ]
+  "id": "0207_menyusun-struk",
+  "ringkasan": "str() diperlukan saat menyambung angka ke teks.",
+  "tag": [
+    "str",
+    "gabung"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Menyambung",
+      "isi": "+ menyambung teks apa adanya. Spasi dan tanda baca harus kamu tulis sendiri di dalam kutip.",
+      "kode": [
+        "print(\"A\" + \"B\")"
+      ]
+    },
+    {
+      "judul": "2. Angka",
+      "isi": "Angka harus diubah dengan str() sebelum disambung dengan teks memakai +.",
+      "kode": [
+        "print(\"No. \" + str(7))"
+      ],
+      "jebakan": "Teks + angka menyebabkan TypeError."
+    },
+    {
+      "judul": "3. Alternatif",
+      "isi": "Koma di print tidak butuh str(), tetapi selalu menambah spasi. Pilih + jika jarak harus diatur persis.",
+      "kode": [
+        "print(\"Rp\", 500)"
+      ]
+    }
+  ],
+  "area_coba": [
+    "x = 9",
+    "print(\"x=\" + str(x))"
+  ]
 }

@@ -1,143 +1,143 @@
 {
-    "jenis": "exam",
-    "id_unit": "u2",
-    "judul": "Ujian Unit 2",
-    "judul_modul": "Unit 2 (Tipe Data dan Konversi)",
-    "detik": 210,
-    "daftar_kuis": [
-        {
-            "jenis": "choice",
-            "soal": "Apa tipe data dari nilai \"7\" (angka 7 yang diapit tanda kutip)?",
-            "opsi": [
-                "str",
-                "int",
-                "float"
-            ],
-            "jawaban": "str"
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut agar ketikan pengguna dari input() diubah menjadi bilangan bulat.",
-            "kode": [
-                "n = ___(input())"
-            ],
-            "opsi": [
-                "int",
-                "str"
-            ],
-            "jawaban": "int"
-        },
-        {
-            "jenis": "choice",
-            "soal": "Berapa nilai yang ditampilkan oleh perintah print(int(4.8))?",
-            "opsi": [
-                "4",
-                "5",
-                "4.8"
-            ],
-            "jawaban": "4"
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi ekspresi yang menyambung teks dengan angka n yang sudah diubah menjadi teks.",
-            "potongan": [
-                "teks",
-                "+",
-                "str",
-                "(",
-                "n",
-                ")"
-            ],
-            "jawaban": [
-                "teks",
-                "+",
-                "str",
-                "(",
-                "n",
-                ")"
-            ]
-        }
-    ],
-    "judul_kasus": "Patungan",
-    "skenario_kasus": "Beberapa orang patungan membayar satu tagihan. (1) Minta pengguna mengetik total tagihan dengan input(), ubah menjadi bilangan bulat dengan int(), simpan di variabel total. (2) Lakukan hal yang sama untuk jumlah orang, simpan di variabel orang. (3) Hitung bagian = total dibagi orang, simpan di variabel bagian, lalu tampilkan bagian dengan print().",
-    "masukan": [
-        "90000",
-        "3"
-    ],
-    "awal": [
-        "# Tulis programmu",
-        ""
-    ],
-    "kode_solusi": [
-        "total = int(input())",
-        "orang = int(input())",
-        "bagian = total / orang",
-        "print(bagian)"
-    ],
-    "daftar_objektif": [
-        {
-            "label": "Variabel bagian = total / orang",
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "masukan": [
-                        "90000",
-                        "3"
-                    ],
-                    "ekspresi": "bagian",
-                    "harapan": 30000.0
-                },
-                {
-                    "jenis": "testcase",
-                    "masukan": [
-                        "5",
-                        "2"
-                    ],
-                    "ekspresi": "bagian",
-                    "harapan": 2.5
-                }
-            ]
-        },
-        {
-            "label": "Output bagian (pakai input() dan int())",
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "masukan": [
-                        "90000",
-                        "3"
-                    ],
-                    "keluaran": [
-                        "30000.0"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "masukan": [
-                        "100",
-                        "4"
-                    ],
-                    "keluaran": [
-                        "25.0"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:int"
-                    ]
-                }
-            ]
-        }
-    ],
-    "id": "0210_ujian",
-    "contoh": {
-        "masukan": [
-            "60000",
-            "4"
-        ],
-        "keluaran": [
-            "15000.0"
-        ]
+  "jenis": "exam",
+  "id_unit": "u2",
+  "judul": "Ujian Unit 2",
+  "judul_modul": "Unit 2 (Tipe Data dan Konversi)",
+  "detik": 210,
+  "daftar_kuis": [
+    {
+      "jenis": "choice",
+      "soal": "Apa tipe data dari nilai \"7\" (angka 7 yang diapit tanda kutip)?",
+      "opsi": [
+        "str",
+        "int",
+        "float"
+      ],
+      "jawaban": "str"
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut agar ketikan pengguna dari input() diubah menjadi bilangan bulat.",
+      "kode": [
+        "n = ___(input())"
+      ],
+      "opsi": [
+        "int",
+        "str"
+      ],
+      "jawaban": "int"
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai yang ditampilkan oleh perintah print(int(4.8))?",
+      "opsi": [
+        "4",
+        "5",
+        "4.8"
+      ],
+      "jawaban": "4"
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi ekspresi yang menyambung teks dengan angka n yang sudah diubah menjadi teks.",
+      "potongan": [
+        "teks",
+        "+",
+        "str",
+        "(",
+        "n",
+        ")"
+      ],
+      "jawaban": [
+        "teks",
+        "+",
+        "str",
+        "(",
+        "n",
+        ")"
+      ]
     }
+  ],
+  "judul_kasus": "Patungan",
+  "skenario_kasus": "Beberapa orang patungan membayar satu tagihan. (1) Minta pengguna mengetik total tagihan dengan input(), ubah menjadi bilangan bulat dengan int(), simpan di variabel total. (2) Lakukan hal yang sama untuk jumlah orang, simpan di variabel orang. (3) Hitung bagian = total dibagi orang, simpan di variabel bagian, lalu tampilkan bagian dengan print().",
+  "masukan": [
+    "90000",
+    "3"
+  ],
+  "awal": [
+    "# Tulis programmu",
+    ""
+  ],
+  "kode_solusi": [
+    "total = int(input())",
+    "orang = int(input())",
+    "bagian = total / orang",
+    "print(bagian)"
+  ],
+  "daftar_objektif": [
+    {
+      "label": "Variabel bagian = total / orang",
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "masukan": [
+            "90000",
+            "3"
+          ],
+          "ekspresi": "bagian",
+          "harapan": 30000.0
+        },
+        {
+          "jenis": "testcase",
+          "masukan": [
+            "5",
+            "2"
+          ],
+          "ekspresi": "bagian",
+          "harapan": 2.5
+        }
+      ]
+    },
+    {
+      "label": "Output bagian (pakai input() dan int())",
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "masukan": [
+            "90000",
+            "3"
+          ],
+          "keluaran": [
+            "30000.0"
+          ]
+        },
+        {
+          "jenis": "testcase",
+          "masukan": [
+            "100",
+            "4"
+          ],
+          "keluaran": [
+            "25.0"
+          ]
+        },
+        {
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:int"
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "0210_ujian",
+  "contoh": {
+    "masukan": [
+      "60000",
+      "4"
+    ],
+    "keluaran": [
+      "15000.0"
+    ]
+  }
 }

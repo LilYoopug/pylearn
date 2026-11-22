@@ -1,40 +1,40 @@
 {
-    "id": "0106_total-belanja",
-    "ringkasan": "Hasil hitungan antar variabel bisa disimpan ke variabel baru.",
-    "tag": [
-        "hitung",
-        "variabel"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Operasi dasar",
-            "isi": "Gunakan + untuk tambah, - untuk kurang, dan * untuk kali. Operasi ini bisa memakai angka langsung maupun variabel.",
-            "kode": [
-                "p = 8",
-                "l = 5",
-                "print(p * l)"
-            ]
-        },
-        {
-            "judul": "2. Simpan hasil",
-            "isi": "Simpan hasil hitungan dengan nama yang jelas. Kalau datanya berubah, hasil ikut benar karena dihitung dari variabel, bukan diketik manual.",
-            "kode": [
-                "luas = 8 * 5",
-                "print(luas)"
-            ]
-        },
-        {
-            "judul": "3. Urutan",
-            "isi": "Kali dikerjakan sebelum tambah dan kurang. Pakai kurung bila bagian tertentu harus dihitung lebih dulu.",
-            "kode": [
-                "print(2 + 3 * 4)"
-            ],
-            "jebakan": "Jangan menulis angka hasil secara langsung."
-        }
-    ],
-    "area_coba": [
-        "harga = 2000",
-        "jumlah = 4",
-        "print(harga * jumlah)"
-    ]
+  "id": "0106_total-belanja",
+  "ringkasan": "Hasil hitungan antar variabel bisa disimpan ke variabel baru.",
+  "tag": [
+    "hitung",
+    "variabel"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Operasi dasar",
+      "isi": "Gunakan + untuk tambah, - untuk kurang, dan * untuk kali. Operasi ini bisa memakai angka langsung maupun variabel.",
+      "kode": [
+        "p = 8",
+        "l = 5",
+        "print(p * l)"
+      ]
+    },
+    {
+      "judul": "2. Simpan hasil",
+      "isi": "Simpan hasil hitungan dengan nama yang jelas. Kalau datanya berubah, hasil ikut benar karena dihitung dari variabel, bukan diketik manual.",
+      "kode": [
+        "luas = 8 * 5",
+        "print(luas)"
+      ]
+    },
+    {
+      "judul": "3. Urutan",
+      "isi": "Kali dikerjakan sebelum tambah dan kurang. Pakai kurung bila bagian tertentu harus dihitung lebih dulu.",
+      "kode": [
+        "print(2 + 3 * 4)"
+      ],
+      "jebakan": "Jangan menulis angka hasil secara langsung."
+    }
+  ],
+  "area_coba": [
+    "harga = 2000",
+    "jumlah = 4",
+    "print(harga * jumlah)"
+  ]
 }

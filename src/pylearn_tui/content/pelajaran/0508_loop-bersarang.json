@@ -1,72 +1,72 @@
 {
-    "jenis": "studio",
-    "judul": "Segitiga Bintang",
-    "paragraf_belajar": [
-        "Loop di dalam loop: loop dalam selesai penuh di tiap putaran luar.",
-        "Teks bisa diulang dengan *, misalnya \"-\" * 3."
-    ],
-    "poin": [
-        "Baris ke-i berisi i bintang."
-    ],
-    "teks_misi": "Variabel t sudah berisi tinggi segitiga. Gunakan perulangan bersarang untuk menampilkan segitiga bintang setinggi t baris dengan print(): baris pertama satu bintang, baris kedua dua bintang, dan seterusnya.",
-    "kode_contoh": [
-        "for i in range(2):",
-        "    for j in range(2):",
-        "        print(i, j)"
-    ],
-    "catatan_misi": "Contoh: jika t = 3, output yang diharapkan adalah *, **, *** pada tiga baris.",
-    "data": [
-        "t = 3"
-    ],
-    "awal": [
-        "# Bangun segitiga",
-        ""
-    ],
-    "teks_petunjuk": "Loop luar untuk baris ke-i; loop dalam menambah satu * ke teks baris sebanyak i kali, lalu print(baris).",
-    "kode_solusi": [
-        "for i in range(1, t + 1):",
-        "    baris = \"\"",
-        "    for j in range(i):",
-        "        baris += \"*\"",
-        "    print(baris)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "*",
-                "**",
-                "***"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "t": 2
-            },
-            "keluaran": [
-                "*",
-                "**"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "for"
-            ]
-        }
-    ],
-    "pesan_sukses": "Segitiganya jadi!",
-    "id": "0508_loop-bersarang",
-    "contoh": {
-        "data": [
-            "t = 4"
-        ],
-        "keluaran": [
-            "*",
-            "**",
-            "***",
-            "****"
-        ]
+  "jenis": "studio",
+  "judul": "Segitiga Bintang",
+  "paragraf_belajar": [
+    "Loop di dalam loop: loop dalam selesai penuh di tiap putaran luar.",
+    "Teks bisa diulang dengan *, misalnya \"-\" * 3."
+  ],
+  "poin": [
+    "Baris ke-i berisi i bintang."
+  ],
+  "teks_misi": "Variabel t sudah berisi tinggi segitiga. Gunakan perulangan bersarang untuk menampilkan segitiga bintang setinggi t baris dengan print(): baris pertama satu bintang, baris kedua dua bintang, dan seterusnya.",
+  "kode_contoh": [
+    "for i in range(2):",
+    "    for j in range(2):",
+    "        print(i, j)"
+  ],
+  "catatan_misi": "Contoh: jika t = 3, output yang diharapkan adalah *, **, *** pada tiga baris.",
+  "data": [
+    "t = 3"
+  ],
+  "awal": [
+    "# Bangun segitiga",
+    ""
+  ],
+  "teks_petunjuk": "Loop luar untuk baris ke-i; loop dalam menambah satu * ke teks baris sebanyak i kali, lalu print(baris).",
+  "kode_solusi": [
+    "for i in range(1, t + 1):",
+    "    baris = \"\"",
+    "    for j in range(i):",
+    "        baris += \"*\"",
+    "    print(baris)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "*",
+        "**",
+        "***"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "t": 2
+      },
+      "keluaran": [
+        "*",
+        "**"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "for"
+      ]
     }
+  ],
+  "pesan_sukses": "Segitiganya jadi!",
+  "id": "0508_loop-bersarang",
+  "contoh": {
+    "data": [
+      "t = 4"
+    ],
+    "keluaran": [
+      "*",
+      "**",
+      "***",
+      "****"
+    ]
+  }
 }

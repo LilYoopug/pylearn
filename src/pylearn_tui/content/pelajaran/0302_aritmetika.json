@@ -1,138 +1,138 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Operator aritmetika",
+      "isi": "+ tambah, - kurang, * kali, / bagi (hasil float), // bagi bulat, % sisa bagi, ** pangkat.",
+      "kode": [
+        "print(7 // 2)",
+        "print(7 % 2)",
+        "print(2 ** 4)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Sisa bagi",
+      "isi": "% memberi sisa pembagian. Berguna untuk mengecek ganjil atau genap: bilangan genap bersisa 0 jika dibagi 2.",
+      "kode": [
+        "print(10 % 2)",
+        "print(11 % 2)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+      "kode": [
+        "print(2 ** 4)"
+      ],
+      "opsi": [
+        "16",
+        "8",
+        "6",
+        "Error"
+      ],
+      "jawaban": "16",
+      "penjelasan": "2 ** 4 berarti 2 pangkat 4."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan operator pangkat agar hasilnya 9.",
+      "kode": [
+        "print(3 ___ 2)  # hasil 9"
+      ],
+      "opsi": [
+        "**",
+        "*",
+        "^",
+        "//"
+      ],
+      "jawaban": "**",
+      "penjelasan": "** adalah pangkat."
+    },
+    {
+      "jenis": "study",
+      "judul": "/ dan //",
+      "isi": "/ selalu menghasilkan float. // menghasilkan hasil bagi yang dibulatkan ke bawah.",
+      "kode": [
+        "print(7 / 2)",
+        "print(7 // 2)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan a pangkat b.",
+      "potongan": [
+        "print",
+        "(",
+        "a",
+        "**",
+        "b",
+        ")",
+        "%"
+      ],
+      "jawaban": [
+        "print",
+        "(",
+        "a",
+        "**",
+        "b",
+        ")"
+      ],
+      "penjelasan": "% adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel basis dan pangkat sudah tersedia. Hitung basis pangkat pangkat dengan operator **, lalu tampilkan hasilnya dengan print().",
+      "tujuan": "Output yang diharapkan: 16",
+      "data": [
+        "basis = 2",
+        "pangkat = 4"
+      ],
+      "awal": [
+        "# Cetak basis ** pangkat"
+      ],
+      "kode_solusi": [
+        "print(basis ** pangkat)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Operator aritmetika",
-            "isi": "+ tambah, - kurang, * kali, / bagi (hasil float), // bagi bulat, % sisa bagi, ** pangkat.",
-            "kode": [
-                "print(7 // 2)",
-                "print(7 % 2)",
-                "print(2 ** 4)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "16"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Sisa bagi",
-            "isi": "% memberi sisa pembagian. Berguna untuk mengecek ganjil atau genap: bilangan genap bersisa 0 jika dibagi 2.",
-            "kode": [
-                "print(10 % 2)",
-                "print(11 % 2)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "basis": 3,
+            "pangkat": 2
+          },
+          "keluaran": [
+            "9"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
-            "kode": [
-                "print(2 ** 4)"
-            ],
-            "opsi": [
-                "16",
-                "8",
-                "6",
-                "Error"
-            ],
-            "jawaban": "16",
-            "penjelasan": "2 ** 4 berarti 2 pangkat 4."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan operator pangkat agar hasilnya 9.",
-            "kode": [
-                "print(3 ___ 2)  # hasil 9"
-            ],
-            "opsi": [
-                "**",
-                "*",
-                "^",
-                "//"
-            ],
-            "jawaban": "**",
-            "penjelasan": "** adalah pangkat."
-        },
-        {
-            "jenis": "study",
-            "judul": "/ dan //",
-            "isi": "/ selalu menghasilkan float. // menghasilkan hasil bagi yang dibulatkan ke bawah.",
-            "kode": [
-                "print(7 / 2)",
-                "print(7 // 2)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan a pangkat b.",
-            "potongan": [
-                "print",
-                "(",
-                "a",
-                "**",
-                "b",
-                ")",
-                "%"
-            ],
-            "jawaban": [
-                "print",
-                "(",
-                "a",
-                "**",
-                "b",
-                ")"
-            ],
-            "penjelasan": "% adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel basis dan pangkat sudah tersedia. Hitung basis pangkat pangkat dengan operator **, lalu tampilkan hasilnya dengan print().",
-            "tujuan": "Output yang diharapkan: 16",
-            "data": [
-                "basis = 2",
-                "pangkat = 4"
-            ],
-            "awal": [
-                "# Cetak basis ** pangkat"
-            ],
-            "kode_solusi": [
-                "print(basis ** pangkat)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "16"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "basis": 3,
-                        "pangkat": 2
-                    },
-                    "keluaran": [
-                        "9"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:print"
-                    ]
-                }
-            ],
-            "penjelasan": "Operator pangkat adalah **.",
-            "contoh": {
-                "data": [
-                    "basis = 3",
-                    "pangkat = 3"
-                ],
-                "keluaran": [
-                    "27"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:print"
+          ]
         }
-    ],
-    "id": "0302_aritmetika"
+      ],
+      "penjelasan": "Operator pangkat adalah **.",
+      "contoh": {
+        "data": [
+          "basis = 3",
+          "pangkat = 3"
+        ],
+        "keluaran": [
+          "27"
+        ]
+      }
+    }
+  ],
+  "id": "0302_aritmetika"
 }

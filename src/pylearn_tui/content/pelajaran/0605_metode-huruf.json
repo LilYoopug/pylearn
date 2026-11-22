@@ -1,70 +1,70 @@
 {
-    "jenis": "studio",
-    "judul": "Metode Huruf",
-    "paragraf_belajar": [
-        "Metode huruf mengubah besar kecil huruf: upper() jadi kapital semua, lower() jadi kecil semua, title() mengawali tiap kata dengan huruf besar, capitalize() hanya huruf pertama kalimat. Metode menghasilkan string baru."
-    ],
-    "poin": [
-        "nama.upper().",
-        "nama.title().",
-        "String asli tidak berubah."
-    ],
-    "teks_misi": "Variabel nama berisi nama lengkap dengan huruf kecil. Ubah supaya huruf awal tiap kata menjadi kapital dengan metode title(), lalu tampilkan hasilnya dengan print().",
-    "kode_contoh": [
-        "print(\"abc\".upper())"
-    ],
-    "catatan_misi": "Output yang diharapkan: Budi Santoso",
-    "data": [
-        "nama = \"budi santoso\""
-    ],
-    "awal": [
-        "# Cetak nama.title()",
-        ""
-    ],
-    "teks_petunjuk": "Panggil metodenya pada variabel: print(nama.title())",
-    "kode_solusi": [
-        "print(nama.title())"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "Budi Santoso"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "nama": "ANI"
-            },
-            "keluaran": [
-                "Ani"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "nama": "sari putri dewi"
-            },
-            "keluaran": [
-                "Sari Putri Dewi"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:.title"
-            ]
-        }
-    ],
-    "pesan_sukses": "Hurufnya sudah rapi!",
-    "id": "0605_metode-huruf",
-    "contoh": {
-        "data": [
-            "nama = \"siti nurhaliza\""
-        ],
-        "keluaran": [
-            "Siti Nurhaliza"
-        ]
+  "jenis": "studio",
+  "judul": "Metode Huruf",
+  "paragraf_belajar": [
+    "Metode huruf mengubah besar kecil huruf: upper() jadi kapital semua, lower() jadi kecil semua, title() mengawali tiap kata dengan huruf besar, capitalize() hanya huruf pertama kalimat. Metode menghasilkan string baru."
+  ],
+  "poin": [
+    "nama.upper().",
+    "nama.title().",
+    "String asli tidak berubah."
+  ],
+  "teks_misi": "Variabel nama berisi nama lengkap dengan huruf kecil. Ubah supaya huruf awal tiap kata menjadi kapital dengan metode title(), lalu tampilkan hasilnya dengan print().",
+  "kode_contoh": [
+    "print(\"abc\".upper())"
+  ],
+  "catatan_misi": "Output yang diharapkan: Budi Santoso",
+  "data": [
+    "nama = \"budi santoso\""
+  ],
+  "awal": [
+    "# Cetak nama.title()",
+    ""
+  ],
+  "teks_petunjuk": "Panggil metodenya pada variabel: print(nama.title())",
+  "kode_solusi": [
+    "print(nama.title())"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "Budi Santoso"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "nama": "ANI"
+      },
+      "keluaran": [
+        "Ani"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "nama": "sari putri dewi"
+      },
+      "keluaran": [
+        "Sari Putri Dewi"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:.title"
+      ]
     }
+  ],
+  "pesan_sukses": "Hurufnya sudah rapi!",
+  "id": "0605_metode-huruf",
+  "contoh": {
+    "data": [
+      "nama = \"siti nurhaliza\""
+    ],
+    "keluaran": [
+      "Siti Nurhaliza"
+    ]
+  }
 }

@@ -1,127 +1,127 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "str",
+      "isi": "Teks disebut string. + menyambung teks tanpa menambah spasi.",
+      "kode": [
+        "depan = \"Py\"",
+        "print(depan + \"thon\")"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "bool",
+      "isi": "Boolean hanya punya dua nilai: True dan False, diawali huruf kapital.",
+      "kode": [
+        "aktif = True",
+        "print(aktif)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa output dari perintah print(\"2\" + \"3\")?",
+      "opsi": [
+        "23",
+        "5",
+        "2 3",
+        "Error"
+      ],
+      "jawaban": "23",
+      "penjelasan": "Keduanya teks, jadi disambung."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan nilai boolean yang penulisannya sesuai aturan Python.",
+      "kode": [
+        "lulus = ___",
+        "print(lulus)"
+      ],
+      "opsi": [
+        "True",
+        "true",
+        "benar",
+        "ya"
+      ],
+      "jawaban": "True",
+      "penjelasan": "Huruf T harus kapital."
+    },
+    {
+      "jenis": "study",
+      "judul": "len()",
+      "isi": "len() menghitung jumlah karakter.",
+      "kode": [
+        "kata = \"kopi\"",
+        "print(len(kata))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu ekspresi yang menyambung teks di variabel a dengan teks di variabel b.",
+      "potongan": [
+        "a",
+        "+",
+        "b",
+        "-"
+      ],
+      "jawaban": [
+        "a",
+        "+",
+        "b"
+      ],
+      "penjelasan": "+ menyambung."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel kata berisi teks \"pisang\". Tampilkan jumlah karakternya dengan print() dan len().",
+      "tujuan": "Output yang diharapkan: 6",
+      "data": [
+        "kata = \"pisang\""
+      ],
+      "awal": [
+        "# Pakai len",
+        ""
+      ],
+      "kode_solusi": [
+        "print(len(kata))"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "str",
-            "isi": "Teks disebut string. + menyambung teks tanpa menambah spasi.",
-            "kode": [
-                "depan = \"Py\"",
-                "print(depan + \"thon\")"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "6"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "bool",
-            "isi": "Boolean hanya punya dua nilai: True dan False, diawali huruf kapital.",
-            "kode": [
-                "aktif = True",
-                "print(aktif)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "kata": "teh"
+          },
+          "keluaran": [
+            "3"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa output dari perintah print(\"2\" + \"3\")?",
-            "opsi": [
-                "23",
-                "5",
-                "2 3",
-                "Error"
-            ],
-            "jawaban": "23",
-            "penjelasan": "Keduanya teks, jadi disambung."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan nilai boolean yang penulisannya sesuai aturan Python.",
-            "kode": [
-                "lulus = ___",
-                "print(lulus)"
-            ],
-            "opsi": [
-                "True",
-                "true",
-                "benar",
-                "ya"
-            ],
-            "jawaban": "True",
-            "penjelasan": "Huruf T harus kapital."
-        },
-        {
-            "jenis": "study",
-            "judul": "len()",
-            "isi": "len() menghitung jumlah karakter.",
-            "kode": [
-                "kata = \"kopi\"",
-                "print(len(kata))"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu ekspresi yang menyambung teks di variabel a dengan teks di variabel b.",
-            "potongan": [
-                "a",
-                "+",
-                "b",
-                "-"
-            ],
-            "jawaban": [
-                "a",
-                "+",
-                "b"
-            ],
-            "penjelasan": "+ menyambung."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel kata berisi teks \"pisang\". Tampilkan jumlah karakternya dengan print() dan len().",
-            "tujuan": "Output yang diharapkan: 6",
-            "data": [
-                "kata = \"pisang\""
-            ],
-            "awal": [
-                "# Pakai len",
-                ""
-            ],
-            "kode_solusi": [
-                "print(len(kata))"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "6"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "kata": "teh"
-                    },
-                    "keluaran": [
-                        "3"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:len"
-                    ]
-                }
-            ],
-            "penjelasan": "len menghitung karakter.",
-            "contoh": {
-                "data": [
-                    "kata = \"semangka\""
-                ],
-                "keluaran": [
-                    "8"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:len"
+          ]
         }
-    ],
-    "id": "0202_teks-dan-boolean"
+      ],
+      "penjelasan": "len menghitung karakter.",
+      "contoh": {
+        "data": [
+          "kata = \"semangka\""
+        ],
+        "keluaran": [
+          "8"
+        ]
+      }
+    }
+  ],
+  "id": "0202_teks-dan-boolean"
 }

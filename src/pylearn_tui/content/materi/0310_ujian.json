@@ -1,90 +1,90 @@
 {
-    "id": "0310_ujian",
-    "ringkasan": "Rangkuman Unit 3: operator aritmetika, penugasan, perbandingan, logika, keanggotaan, identitas, dan prioritas.",
-    "tag": [
-        "rangkuman",
-        "ujian",
-        "unit 3"
-    ],
-    "daftar_bagian": [
+  "id": "0310_ujian",
+  "ringkasan": "Rangkuman Unit 3: operator aritmetika, penugasan, perbandingan, logika, keanggotaan, identitas, dan prioritas.",
+  "tag": [
+    "rangkuman",
+    "ujian",
+    "unit 3"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Aritmetika",
+      "isi": "+ - * menghitung biasa, / selalu float, // bagi bulat, % sisa bagi, ** pangkat. Pembagian dengan nol menghasilkan ZeroDivisionError.",
+      "kode": [
+        "print(17 // 5, 17 % 5, 17 / 5, 2 ** 5)"
+      ]
+    },
+    {
+      "judul": "2. Penugasan",
+      "isi": "= menyimpan; += -= *= memperbarui dari nilai sendiri. Variabel harus sudah punya nilai awal.",
+      "kode": [
+        "x = 10",
+        "x += 5",
+        "x *= 2",
+        "print(x)"
+      ]
+    },
+    {
+      "judul": "3. Perbandingan",
+      "isi": "== != > < >= <= menghasilkan bool. Ingat = menyimpan dan == membandingkan. Perbandingan berantai seperti 1 < x < 10 diperbolehkan.",
+      "kode": [
+        "x = 5",
+        "print(x == 5, 1 < x < 10)"
+      ]
+    },
+    {
+      "judul": "4. Logika",
+      "isi": "and butuh keduanya benar, or cukup satu, not membalik. Tulis kondisi lengkap di tiap sisi, bukan umur == 17 or 18.",
+      "kode": [
+        "print(True and False, True or False, not True)"
+      ]
+    },
+    {
+      "judul": "5. Keanggotaan dan identitas",
+      "isi": "in dan not in memeriksa isi string atau list. is dipakai terutama untuk memeriksa None; gunakan == untuk membandingkan nilai.",
+      "kode": [
+        "print(\"a\" in \"apel\", [1] == [1], None is None)"
+      ]
+    },
+    {
+      "judul": "6. Prioritas",
+      "isi": "Kurung, pangkat, kali-bagi, tambah-kurang, perbandingan, lalu not, and, or. Jika ragu, beri kurung.",
+      "kode": [
+        "print(2 + 3 * 4, (2 + 3) * 4)"
+      ]
+    },
+    {
+      "judul": "7. Kesalahan umum satu unit",
+      "isi": "Ingatkan dirimu sebelum debugging lama.",
+      "butir": [
         {
-            "judul": "1. Aritmetika",
-            "isi": "+ - * menghitung biasa, / selalu float, // bagi bulat, % sisa bagi, ** pangkat. Pembagian dengan nol menghasilkan ZeroDivisionError.",
-            "kode": [
-                "print(17 // 5, 17 % 5, 17 / 5, 2 ** 5)"
-            ]
+          "label": "if x = 5",
+          "contoh": "SyntaxError",
+          "deskripsi": "Gunakan =="
         },
         {
-            "judul": "2. Penugasan",
-            "isi": "= menyimpan; += -= *= memperbarui dari nilai sendiri. Variabel harus sudah punya nilai awal.",
-            "kode": [
-                "x = 10",
-                "x += 5",
-                "x *= 2",
-                "print(x)"
-            ]
+          "label": "x or 18",
+          "contoh": "salah paham",
+          "deskripsi": "Tulis x == 17 or x == 18."
         },
         {
-            "judul": "3. Perbandingan",
-            "isi": "== != > < >= <= menghasilkan bool. Ingat = menyimpan dan == membandingkan. Perbandingan berantai seperti 1 < x < 10 diperbolehkan.",
-            "kode": [
-                "x = 5",
-                "print(x == 5, 1 < x < 10)"
-            ]
+          "label": "total += 1",
+          "contoh": "NameError",
+          "deskripsi": "Beri nilai awal."
         },
         {
-            "judul": "4. Logika",
-            "isi": "and butuh keduanya benar, or cukup satu, not membalik. Tulis kondisi lengkap di tiap sisi, bukan umur == 17 or 18.",
-            "kode": [
-                "print(True and False, True or False, not True)"
-            ]
-        },
-        {
-            "judul": "5. Keanggotaan dan identitas",
-            "isi": "in dan not in memeriksa isi string atau list. is dipakai terutama untuk memeriksa None; gunakan == untuk membandingkan nilai.",
-            "kode": [
-                "print(\"a\" in \"apel\", [1] == [1], None is None)"
-            ]
-        },
-        {
-            "judul": "6. Prioritas",
-            "isi": "Kurung, pangkat, kali-bagi, tambah-kurang, perbandingan, lalu not, and, or. Jika ragu, beri kurung.",
-            "kode": [
-                "print(2 + 3 * 4, (2 + 3) * 4)"
-            ]
-        },
-        {
-            "judul": "7. Kesalahan umum satu unit",
-            "isi": "Ingatkan dirimu sebelum debugging lama.",
-            "butir": [
-                {
-                    "label": "if x = 5",
-                    "contoh": "SyntaxError",
-                    "deskripsi": "Gunakan =="
-                },
-                {
-                    "label": "x or 18",
-                    "contoh": "salah paham",
-                    "deskripsi": "Tulis x == 17 or x == 18."
-                },
-                {
-                    "label": "total += 1",
-                    "contoh": "NameError",
-                    "deskripsi": "Beri nilai awal."
-                },
-                {
-                    "label": "7 / 0",
-                    "contoh": "ZeroDivisionError",
-                    "deskripsi": "Periksa pembagi."
-                }
-            ],
-            "jebakan": "Hasil is untuk angka dan teks tidak dapat diandalkan. Bandingkan dengan ==."
+          "label": "7 / 0",
+          "contoh": "ZeroDivisionError",
+          "deskripsi": "Periksa pembagi."
         }
-    ],
-    "area_coba": [
-        "# Latihan rangkuman Unit 3",
-        "umur = 17",
-        "punya_ktp = True",
-        "print(umur >= 17 and punya_ktp)"
-    ]
+      ],
+      "jebakan": "Hasil is untuk angka dan teks tidak dapat diandalkan. Bandingkan dengan ==."
+    }
+  ],
+  "area_coba": [
+    "# Latihan rangkuman Unit 3",
+    "umur = 17",
+    "punya_ktp = True",
+    "print(umur >= 17 and punya_ktp)"
+  ]
 }

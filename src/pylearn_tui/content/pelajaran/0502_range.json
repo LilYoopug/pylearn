@@ -1,143 +1,143 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Awal dan akhir",
+      "isi": "range(a, b) mulai dari a dan berhenti sebelum b.",
+      "kode": [
+        "for i in range(2, 5):",
+        "    print(i)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Langkah",
+      "isi": "Argumen ketiga adalah langkah.",
+      "kode": [
+        "for i in range(0, 10, 3):",
+        "    print(i)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa angka terakhir yang dihasilkan oleh range(1, 6)?",
+      "opsi": [
+        "5",
+        "6",
+        "1",
+        "4"
+      ],
+      "jawaban": "5",
+      "penjelasan": "Batas akhir tidak ikut."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan nilai langkah agar angka ditampilkan menurun: 3, 2, 1.",
+      "kode": [
+        "for i in range(3, 0, ___):",
+        "    print(i)"
+      ],
+      "opsi": [
+        "-1",
+        "1",
+        "0",
+        "-3"
+      ],
+      "jawaban": "-1",
+      "penjelasan": "Langkah negatif menghitung mundur."
+    },
+    {
+      "jenis": "study",
+      "judul": "Memakai i",
+      "isi": "i bisa dipakai dalam hitungan.",
+      "kode": [
+        "for i in range(1, 4):",
+        "    print(i * i)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi range yang menghasilkan bilangan genap dari 2 sampai 8 (2, 4, 6, 8).",
+      "potongan": [
+        "range(",
+        "2",
+        ",",
+        "9",
+        ",",
+        "2",
+        ")",
+        "8"
+      ],
+      "jawaban": [
+        "range(",
+        "2",
+        ",",
+        "9",
+        ",",
+        "2",
+        ")"
+      ],
+      "penjelasan": "Batas 9 agar 8 ikut."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel n sudah berisi bilangan bulat. Gunakan for dengan range() untuk menampilkan angka 1 sampai n (n ikut tampil), satu angka per baris dengan print().",
+      "tujuan": "Contoh: jika n = 3, output yang diharapkan adalah 1, 2, 3 pada tiga baris.",
+      "data": [
+        "n = 3"
+      ],
+      "awal": [
+        "# Perhatikan batas akhir",
+        ""
+      ],
+      "kode_solusi": [
+        "for i in range(1, n + 1):",
+        "    print(i)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Awal dan akhir",
-            "isi": "range(a, b) mulai dari a dan berhenti sebelum b.",
-            "kode": [
-                "for i in range(2, 5):",
-                "    print(i)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "1",
+            "2",
+            "3"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Langkah",
-            "isi": "Argumen ketiga adalah langkah.",
-            "kode": [
-                "for i in range(0, 10, 3):",
-                "    print(i)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "n": 2
+          },
+          "keluaran": [
+            "1",
+            "2"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa angka terakhir yang dihasilkan oleh range(1, 6)?",
-            "opsi": [
-                "5",
-                "6",
-                "1",
-                "4"
-            ],
-            "jawaban": "5",
-            "penjelasan": "Batas akhir tidak ikut."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan nilai langkah agar angka ditampilkan menurun: 3, 2, 1.",
-            "kode": [
-                "for i in range(3, 0, ___):",
-                "    print(i)"
-            ],
-            "opsi": [
-                "-1",
-                "1",
-                "0",
-                "-3"
-            ],
-            "jawaban": "-1",
-            "penjelasan": "Langkah negatif menghitung mundur."
-        },
-        {
-            "jenis": "study",
-            "judul": "Memakai i",
-            "isi": "i bisa dipakai dalam hitungan.",
-            "kode": [
-                "for i in range(1, 4):",
-                "    print(i * i)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi range yang menghasilkan bilangan genap dari 2 sampai 8 (2, 4, 6, 8).",
-            "potongan": [
-                "range(",
-                "2",
-                ",",
-                "9",
-                ",",
-                "2",
-                ")",
-                "8"
-            ],
-            "jawaban": [
-                "range(",
-                "2",
-                ",",
-                "9",
-                ",",
-                "2",
-                ")"
-            ],
-            "penjelasan": "Batas 9 agar 8 ikut."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel n sudah berisi bilangan bulat. Gunakan for dengan range() untuk menampilkan angka 1 sampai n (n ikut tampil), satu angka per baris dengan print().",
-            "tujuan": "Contoh: jika n = 3, output yang diharapkan adalah 1, 2, 3 pada tiga baris.",
-            "data": [
-                "n = 3"
-            ],
-            "awal": [
-                "# Perhatikan batas akhir",
-                ""
-            ],
-            "kode_solusi": [
-                "for i in range(1, n + 1):",
-                "    print(i)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "1",
-                        "2",
-                        "3"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "n": 2
-                    },
-                    "keluaran": [
-                        "1",
-                        "2"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "for"
-                    ]
-                }
-            ],
-            "penjelasan": "Akhir range harus n + 1.",
-            "contoh": {
-                "data": [
-                    "n = 5"
-                ],
-                "keluaran": [
-                    "1",
-                    "2",
-                    "3",
-                    "4",
-                    "5"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "for"
+          ]
         }
-    ],
-    "id": "0502_range"
+      ],
+      "penjelasan": "Akhir range harus n + 1.",
+      "contoh": {
+        "data": [
+          "n = 5"
+        ],
+        "keluaran": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    }
+  ],
+  "id": "0502_range"
 }

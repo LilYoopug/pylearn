@@ -1,133 +1,133 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Menyambung",
+      "isi": "+ menyambung dua string; hasilnya string baru.",
+      "kode": [
+        "print(\"Hi\" + \"!\")",
+        "print(\"Ha\" + \"lo\")"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Mengulang",
+      "isi": "* mengulang string sebanyak angka yang diberikan.",
+      "kode": [
+        "print(\"ab\" * 3)",
+        "print(\"-\" * 5)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+      "kode": [
+        "print(\"ab\" * 3)"
+      ],
+      "opsi": [
+        "ababab",
+        "ab3",
+        "ab ab ab",
+        "Error"
+      ],
+      "jawaban": "ababab",
+      "penjelasan": "\"ab\" diulang tiga kali."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan operator yang mengulang tanda \"-\" sebanyak 5 kali.",
+      "kode": [
+        "print(\"-\" ___ 5)  # -----"
+      ],
+      "opsi": [
+        "*",
+        "+",
+        "-",
+        "/"
+      ],
+      "jawaban": "*",
+      "penjelasan": "* mengulang string."
+    },
+    {
+      "jenis": "study",
+      "judul": "Gabung keduanya",
+      "isi": "Perkalian dikerjakan lebih dulu daripada penjumlahan.",
+      "kode": [
+        "print(\"Hai\" + \"!\" * 3)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu perintah yang menyambung kata dengan tanda seru.",
+      "potongan": [
+        "print",
+        "(",
+        "kata",
+        "+",
+        "\"!\"",
+        ")",
+        "*"
+      ],
+      "jawaban": [
+        "print",
+        "(",
+        "kata",
+        "+",
+        "\"!\"",
+        ")"
+      ],
+      "penjelasan": "* adalah pengecoh."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel kata sudah berisi sebuah teks. Dengan print(), tampilkan kata itu diikuti tiga tanda seru, memakai operator + untuk menyambung dan * untuk mengulang.",
+      "tujuan": "Output yang diharapkan: Hai!!!",
+      "data": [
+        "kata = \"Hai\""
+      ],
+      "awal": [
+        "# Cetak kata + \"!\" * 3"
+      ],
+      "kode_solusi": [
+        "print(kata + \"!\" * 3)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Menyambung",
-            "isi": "+ menyambung dua string; hasilnya string baru.",
-            "kode": [
-                "print(\"Hi\" + \"!\")",
-                "print(\"Ha\" + \"lo\")"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "Hai!!!"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Mengulang",
-            "isi": "* mengulang string sebanyak angka yang diberikan.",
-            "kode": [
-                "print(\"ab\" * 3)",
-                "print(\"-\" * 5)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "kata": "Yo"
+          },
+          "keluaran": [
+            "Yo!!!"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
-            "kode": [
-                "print(\"ab\" * 3)"
-            ],
-            "opsi": [
-                "ababab",
-                "ab3",
-                "ab ab ab",
-                "Error"
-            ],
-            "jawaban": "ababab",
-            "penjelasan": "\"ab\" diulang tiga kali."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut dengan operator yang mengulang tanda \"-\" sebanyak 5 kali.",
-            "kode": [
-                "print(\"-\" ___ 5)  # -----"
-            ],
-            "opsi": [
-                "*",
-                "+",
-                "-",
-                "/"
-            ],
-            "jawaban": "*",
-            "penjelasan": "* mengulang string."
-        },
-        {
-            "jenis": "study",
-            "judul": "Gabung keduanya",
-            "isi": "Perkalian dikerjakan lebih dulu daripada penjumlahan.",
-            "kode": [
-                "print(\"Hai\" + \"!\" * 3)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu perintah yang menyambung kata dengan tanda seru.",
-            "potongan": [
-                "print",
-                "(",
-                "kata",
-                "+",
-                "\"!\"",
-                ")",
-                "*"
-            ],
-            "jawaban": [
-                "print",
-                "(",
-                "kata",
-                "+",
-                "\"!\"",
-                ")"
-            ],
-            "penjelasan": "* adalah pengecoh."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel kata sudah berisi sebuah teks. Dengan print(), tampilkan kata itu diikuti tiga tanda seru, memakai operator + untuk menyambung dan * untuk mengulang.",
-            "tujuan": "Output yang diharapkan: Hai!!!",
-            "data": [
-                "kata = \"Hai\""
-            ],
-            "awal": [
-                "# Cetak kata + \"!\" * 3"
-            ],
-            "kode_solusi": [
-                "print(kata + \"!\" * 3)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "Hai!!!"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "kata": "Yo"
-                    },
-                    "keluaran": [
-                        "Yo!!!"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:print"
-                    ]
-                }
-            ],
-            "penjelasan": "Perkalian dikerjakan dulu.",
-            "contoh": {
-                "data": [
-                    "kata = \"Halo\""
-                ],
-                "keluaran": [
-                    "Halo!!!"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:print"
+          ]
         }
-    ],
-    "id": "0604_penyambungan-dan-pengulangan"
+      ],
+      "penjelasan": "Perkalian dikerjakan dulu.",
+      "contoh": {
+        "data": [
+          "kata = \"Halo\""
+        ],
+        "keluaran": [
+          "Halo!!!"
+        ]
+      }
+    }
+  ],
+  "id": "0604_penyambungan-dan-pengulangan"
 }

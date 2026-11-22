@@ -1,84 +1,84 @@
 {
-    "id": "0301_pengantar-operator",
-    "ringkasan": "Operator adalah simbol yang melakukan sesuatu pada nilai (operan): menghitung, membandingkan, atau menggabungkan kondisi.",
-    "tag": [
-        "operator",
-        "operan",
-        "ekspresi"
-    ],
-    "daftar_bagian": [
+  "id": "0301_pengantar-operator",
+  "ringkasan": "Operator adalah simbol yang melakukan sesuatu pada nilai (operan): menghitung, membandingkan, atau menggabungkan kondisi.",
+  "tag": [
+    "operator",
+    "operan",
+    "ekspresi"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Simbol yang bekerja",
+      "isi": "Tanda + pada 3 + 4 adalah operator, sedangkan 3 dan 4 adalah operan. Gabungan keduanya disebut ekspresi, dan Python menghitung ekspresi menjadi satu nilai.",
+      "kode": [
+        "print(3 + 4)",
+        "print(10 > 3)"
+      ]
+    },
+    {
+      "judul": "2. Kelompok operator",
+      "isi": "Python mengelompokkan operator menurut tugasnya. Pelajaran di unit ini membahas satu kelompok per pelajaran.",
+      "butir": [
         {
-            "judul": "1. Simbol yang bekerja",
-            "isi": "Tanda + pada 3 + 4 adalah operator, sedangkan 3 dan 4 adalah operan. Gabungan keduanya disebut ekspresi, dan Python menghitung ekspresi menjadi satu nilai.",
-            "kode": [
-                "print(3 + 4)",
-                "print(10 > 3)"
-            ]
+          "label": "Aritmetika",
+          "contoh": "+ - * / // % **",
+          "deskripsi": "Menghitung angka."
         },
         {
-            "judul": "2. Kelompok operator",
-            "isi": "Python mengelompokkan operator menurut tugasnya. Pelajaran di unit ini membahas satu kelompok per pelajaran.",
-            "butir": [
-                {
-                    "label": "Aritmetika",
-                    "contoh": "+ - * / // % **",
-                    "deskripsi": "Menghitung angka."
-                },
-                {
-                    "label": "Penugasan",
-                    "contoh": "= += -=",
-                    "deskripsi": "Menyimpan atau memperbarui nilai."
-                },
-                {
-                    "label": "Perbandingan",
-                    "contoh": "== != > < >= <=",
-                    "deskripsi": "Menghasilkan True atau False."
-                },
-                {
-                    "label": "Logika",
-                    "contoh": "and or not",
-                    "deskripsi": "Menggabungkan kondisi."
-                },
-                {
-                    "label": "Keanggotaan",
-                    "contoh": "in, not in",
-                    "deskripsi": "Memeriksa isi."
-                },
-                {
-                    "label": "Identitas",
-                    "contoh": "is, is not",
-                    "deskripsi": "Memeriksa objek yang sama."
-                }
-            ]
+          "label": "Penugasan",
+          "contoh": "= += -=",
+          "deskripsi": "Menyimpan atau memperbarui nilai."
         },
         {
-            "judul": "3. Operator di aplikasi nyata",
-            "isi": "Kasir memakai operator aritmetika untuk total, operator perbandingan untuk cek stok, dan operator logika untuk menentukan apakah pelanggan berhak diskon.",
-            "kode": [
-                "harga = 50000",
-                "member = True",
-                "print(harga > 30000 and member)"
-            ]
+          "label": "Perbandingan",
+          "contoh": "== != > < >= <=",
+          "deskripsi": "Menghasilkan True atau False."
         },
         {
-            "judul": "4. Operan menentukan arti",
-            "isi": "Operator yang sama bekerja berbeda pada tipe berbeda. + menjumlah angka tetapi menyambung teks; * mengali angka tetapi mengulang teks.",
-            "kode": [
-                "print(2 + 3)",
-                "print(\"2\" + \"3\")",
-                "print(\"ha\" * 3)"
-            ]
+          "label": "Logika",
+          "contoh": "and or not",
+          "deskripsi": "Menggabungkan kondisi."
         },
         {
-            "judul": "5. Ekspresi bisa bertingkat",
-            "isi": "Beberapa operator bisa digabung dalam satu ekspresi. Urutan pengerjaannya diatur oleh prioritas, yang dibahas di pelajaran terakhir unit ini.",
-            "jebakan": "Jangan menulis ekspresi panjang tanpa kurung. Kurung membuat urutan pengerjaan jelas bagi kamu dan pembaca lain."
+          "label": "Keanggotaan",
+          "contoh": "in, not in",
+          "deskripsi": "Memeriksa isi."
+        },
+        {
+          "label": "Identitas",
+          "contoh": "is, is not",
+          "deskripsi": "Memeriksa objek yang sama."
         }
-    ],
-    "area_coba": [
-        "a = 12",
-        "b = 5",
-        "print(a + b)",
-        "print(a > b)"
-    ]
+      ]
+    },
+    {
+      "judul": "3. Operator di aplikasi nyata",
+      "isi": "Kasir memakai operator aritmetika untuk total, operator perbandingan untuk cek stok, dan operator logika untuk menentukan apakah pelanggan berhak diskon.",
+      "kode": [
+        "harga = 50000",
+        "member = True",
+        "print(harga > 30000 and member)"
+      ]
+    },
+    {
+      "judul": "4. Operan menentukan arti",
+      "isi": "Operator yang sama bekerja berbeda pada tipe berbeda. + menjumlah angka tetapi menyambung teks; * mengali angka tetapi mengulang teks.",
+      "kode": [
+        "print(2 + 3)",
+        "print(\"2\" + \"3\")",
+        "print(\"ha\" * 3)"
+      ]
+    },
+    {
+      "judul": "5. Ekspresi bisa bertingkat",
+      "isi": "Beberapa operator bisa digabung dalam satu ekspresi. Urutan pengerjaannya diatur oleh prioritas, yang dibahas di pelajaran terakhir unit ini.",
+      "jebakan": "Jangan menulis ekspresi panjang tanpa kurung. Kurung membuat urutan pengerjaan jelas bagi kamu dan pembaca lain."
+    }
+  ],
+  "area_coba": [
+    "a = 12",
+    "b = 5",
+    "print(a + b)",
+    "print(a > b)"
+  ]
 }

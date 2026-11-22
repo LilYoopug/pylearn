@@ -1,79 +1,79 @@
 {
-    "jenis": "studio",
-    "judul": "Logika AND dan OR",
-    "paragraf_belajar": [
-        "and bernilai True hanya jika kedua sisi True. or bernilai True jika salah satu sisi True."
-    ],
-    "poin": [
-        "True and False = False.",
-        "True or False = True.",
-        "Gabungkan dengan perbandingan."
-    ],
-    "teks_misi": "Seseorang dapat mendaftar jika umurnya minimal 17 tahun dan punya KTP. Variabel umur dan punya_ktp sudah tersedia. Dengan print(), tampilkan hasil pemeriksaan umur >= 17 digabung dengan punya_ktp memakai operator and.",
-    "kode_contoh": [
-        "print(True and False)",
-        "print(True or False)"
-    ],
-    "catatan_misi": "Output yang diharapkan: True",
-    "data": [
-        "umur = 20",
-        "punya_ktp = True"
-    ],
-    "awal": [
-        "# Cetak hasilnya",
-        ""
-    ],
-    "teks_petunjuk": "Gabungkan dua kondisi dengan and: print(umur >= 17 and punya_ktp)",
-    "kode_solusi": [
-        "print(umur >= 17 and punya_ktp)"
-    ],
-    "daftar_cek": [
-        {
-            "jenis": "testcase",
-            "keluaran": [
-                "True"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "umur": 15
-            },
-            "keluaran": [
-                "False"
-            ]
-        },
-        {
-            "jenis": "testcase",
-            "variabel": {
-                "punya_ktp": false
-            },
-            "keluaran": [
-                "False"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "call:print"
-            ]
-        },
-        {
-            "jenis": "sintaks",
-            "salah_satu": [
-                "and"
-            ]
-        }
-    ],
-    "pesan_sukses": "Syarat pendaftarannya terperiksa!",
-    "id": "0305_logika-and-dan-or",
-    "contoh": {
-        "data": [
-            "umur = 15",
-            "punya_ktp = True"
-        ],
-        "keluaran": [
-            "False"
-        ]
+  "jenis": "studio",
+  "judul": "Logika AND dan OR",
+  "paragraf_belajar": [
+    "and bernilai True hanya jika kedua sisi True. or bernilai True jika salah satu sisi True."
+  ],
+  "poin": [
+    "True and False = False.",
+    "True or False = True.",
+    "Gabungkan dengan perbandingan."
+  ],
+  "teks_misi": "Seseorang dapat mendaftar jika umurnya minimal 17 tahun dan punya KTP. Variabel umur dan punya_ktp sudah tersedia. Dengan print(), tampilkan hasil pemeriksaan umur >= 17 digabung dengan punya_ktp memakai operator and.",
+  "kode_contoh": [
+    "print(True and False)",
+    "print(True or False)"
+  ],
+  "catatan_misi": "Output yang diharapkan: True",
+  "data": [
+    "umur = 20",
+    "punya_ktp = True"
+  ],
+  "awal": [
+    "# Cetak hasilnya",
+    ""
+  ],
+  "teks_petunjuk": "Gabungkan dua kondisi dengan and: print(umur >= 17 and punya_ktp)",
+  "kode_solusi": [
+    "print(umur >= 17 and punya_ktp)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "True"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "umur": 15
+      },
+      "keluaran": [
+        "False"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "punya_ktp": false
+      },
+      "keluaran": [
+        "False"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:print"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "and"
+      ]
     }
+  ],
+  "pesan_sukses": "Syarat pendaftarannya terperiksa!",
+  "id": "0305_logika-and-dan-or",
+  "contoh": {
+    "data": [
+      "umur = 15",
+      "punya_ktp = True"
+    ],
+    "keluaran": [
+      "False"
+    ]
+  }
 }

@@ -1,40 +1,40 @@
 {
-    "id": "0507_continue",
-    "ringkasan": "continue melewati sisa blok pada putaran itu.",
-    "tag": [
-        "continue"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Fungsi",
-            "isi": "continue melewati sisa baris pada putaran ini lalu lanjut ke putaran berikutnya. Loop tidak berhenti.",
-            "kode": [
-                "for i in range(4):",
-                "    if i == 1:",
-                "        continue",
-                "    print(i)"
-            ]
-        },
-        {
-            "judul": "2. Saringan",
-            "isi": "Pakai continue untuk menyaring item yang tidak perlu diproses, sehingga kode utama tidak terlalu menjorok.",
-            "kode": [
-                "for h in \"a-b\":",
-                "    if h == \"-\":",
-                "        continue",
-                "    print(h)"
-            ]
-        },
-        {
-            "judul": "3. Di while",
-            "isi": "Pada while, perbarui penghitung sebelum continue. Jika terlewat, loop memeriksa nilai yang sama selamanya.",
-            "jebakan": "Kalau tidak, loop tidak berhenti."
-        }
-    ],
-    "area_coba": [
-        "for i in range(10):",
-        "    if i % 2 == 0:",
+  "id": "0507_continue",
+  "ringkasan": "continue melewati sisa blok pada putaran itu.",
+  "tag": [
+    "continue"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Fungsi",
+      "isi": "continue melewati sisa baris pada putaran ini lalu lanjut ke putaran berikutnya. Loop tidak berhenti.",
+      "kode": [
+        "for i in range(4):",
+        "    if i == 1:",
         "        continue",
         "    print(i)"
-    ]
+      ]
+    },
+    {
+      "judul": "2. Saringan",
+      "isi": "Pakai continue untuk menyaring item yang tidak perlu diproses, sehingga kode utama tidak terlalu menjorok.",
+      "kode": [
+        "for h in \"a-b\":",
+        "    if h == \"-\":",
+        "        continue",
+        "    print(h)"
+      ]
+    },
+    {
+      "judul": "3. Di while",
+      "isi": "Pada while, perbarui penghitung sebelum continue. Jika terlewat, loop memeriksa nilai yang sama selamanya.",
+      "jebakan": "Kalau tidak, loop tidak berhenti."
+    }
+  ],
+  "area_coba": [
+    "for i in range(10):",
+    "    if i % 2 == 0:",
+    "        continue",
+    "    print(i)"
+  ]
 }

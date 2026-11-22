@@ -1,127 +1,127 @@
 {
-    "jenis": "classic",
-    "daftar_slide": [
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Teks ke angka",
+      "isi": "int() dan float() mengubah teks berisi angka menjadi angka.",
+      "kode": [
+        "a = \"5\"",
+        "print(int(a) + 1)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Angka ke teks",
+      "isi": "str() mengubah angka menjadi teks agar bisa disambung.",
+      "kode": [
+        "print(\"Umur \" + str(17))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai dari int(\"4\") + int(\"6\")?",
+      "opsi": [
+        "10",
+        "46",
+        "Error",
+        "4 6"
+      ],
+      "jawaban": "10",
+      "penjelasan": "Keduanya sudah menjadi angka."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut agar teks \"2.5\" diubah menjadi bilangan desimal.",
+      "kode": [
+        "berat = ___(\"2.5\")",
+        "print(berat + 1)"
+      ],
+      "opsi": [
+        "float",
+        "int",
+        "str",
+        "bool"
+      ],
+      "jawaban": "float",
+      "penjelasan": "int tidak menerima teks desimal."
+    },
+    {
+      "jenis": "study",
+      "judul": "Konversi implisit",
+      "isi": "int + float otomatis menjadi float. Teks dan angka tidak digabung otomatis.",
+      "kode": [
+        "print(2 + 1.5)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu pemanggilan fungsi yang mengubah teks menjadi bilangan bulat.",
+      "potongan": [
+        "int",
+        "(",
+        "teks",
+        ")",
+        "str"
+      ],
+      "jawaban": [
+        "int",
+        "(",
+        "teks",
+        ")"
+      ],
+      "penjelasan": "int mengubah ke bilangan bulat."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel teks berisi \"25\" (berupa teks, bukan angka). Ubah menjadi bilangan bulat dengan int(), tambahkan 10, lalu tampilkan hasilnya dengan print().",
+      "tujuan": "Output yang diharapkan: 35",
+      "data": [
+        "teks = \"25\""
+      ],
+      "awal": [
+        "# Konversi dulu",
+        ""
+      ],
+      "kode_solusi": [
+        "print(int(teks) + 10)"
+      ],
+      "daftar_cek": [
         {
-            "jenis": "study",
-            "judul": "Teks ke angka",
-            "isi": "int() dan float() mengubah teks berisi angka menjadi angka.",
-            "kode": [
-                "a = \"5\"",
-                "print(int(a) + 1)"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "keluaran": [
+            "35"
+          ]
         },
         {
-            "jenis": "study",
-            "judul": "Angka ke teks",
-            "isi": "str() mengubah angka menjadi teks agar bisa disambung.",
-            "kode": [
-                "print(\"Umur \" + str(17))"
-            ],
-            "bisa_dijalankan": true
+          "jenis": "testcase",
+          "variabel": {
+            "teks": "1"
+          },
+          "keluaran": [
+            "11"
+          ]
         },
         {
-            "jenis": "choice",
-            "soal": "Berapa nilai dari int(\"4\") + int(\"6\")?",
-            "opsi": [
-                "10",
-                "46",
-                "Error",
-                "4 6"
-            ],
-            "jawaban": "10",
-            "penjelasan": "Keduanya sudah menjadi angka."
-        },
-        {
-            "jenis": "cloze",
-            "soal": "Lengkapi kode berikut agar teks \"2.5\" diubah menjadi bilangan desimal.",
-            "kode": [
-                "berat = ___(\"2.5\")",
-                "print(berat + 1)"
-            ],
-            "opsi": [
-                "float",
-                "int",
-                "str",
-                "bool"
-            ],
-            "jawaban": "float",
-            "penjelasan": "int tidak menerima teks desimal."
-        },
-        {
-            "jenis": "study",
-            "judul": "Konversi implisit",
-            "isi": "int + float otomatis menjadi float. Teks dan angka tidak digabung otomatis.",
-            "kode": [
-                "print(2 + 1.5)"
-            ],
-            "bisa_dijalankan": true
-        },
-        {
-            "jenis": "arrange",
-            "soal": "Susun potongan berikut menjadi satu pemanggilan fungsi yang mengubah teks menjadi bilangan bulat.",
-            "potongan": [
-                "int",
-                "(",
-                "teks",
-                ")",
-                "str"
-            ],
-            "jawaban": [
-                "int",
-                "(",
-                "teks",
-                ")"
-            ],
-            "penjelasan": "int mengubah ke bilangan bulat."
-        },
-        {
-            "jenis": "code",
-            "soal": "Variabel teks berisi \"25\" (berupa teks, bukan angka). Ubah menjadi bilangan bulat dengan int(), tambahkan 10, lalu tampilkan hasilnya dengan print().",
-            "tujuan": "Output yang diharapkan: 35",
-            "data": [
-                "teks = \"25\""
-            ],
-            "awal": [
-                "# Konversi dulu",
-                ""
-            ],
-            "kode_solusi": [
-                "print(int(teks) + 10)"
-            ],
-            "daftar_cek": [
-                {
-                    "jenis": "testcase",
-                    "keluaran": [
-                        "35"
-                    ]
-                },
-                {
-                    "jenis": "testcase",
-                    "variabel": {
-                        "teks": "1"
-                    },
-                    "keluaran": [
-                        "11"
-                    ]
-                },
-                {
-                    "jenis": "sintaks",
-                    "salah_satu": [
-                        "call:int"
-                    ]
-                }
-            ],
-            "penjelasan": "int(teks) menjadikannya angka.",
-            "contoh": {
-                "data": [
-                    "teks = \"40\""
-                ],
-                "keluaran": [
-                    "50"
-                ]
-            }
+          "jenis": "sintaks",
+          "salah_satu": [
+            "call:int"
+          ]
         }
-    ],
-    "id": "0204_konversi-tipe"
+      ],
+      "penjelasan": "int(teks) menjadikannya angka.",
+      "contoh": {
+        "data": [
+          "teks = \"40\""
+        ],
+        "keluaran": [
+          "50"
+        ]
+      }
+    }
+  ],
+  "id": "0204_konversi-tipe"
 }

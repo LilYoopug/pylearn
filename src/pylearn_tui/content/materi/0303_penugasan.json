@@ -1,82 +1,82 @@
 {
-    "id": "0303_penugasan",
-    "ringkasan": "Operator penugasan menyimpan nilai ke variabel; singkatan seperti += memperbarui nilai dari dirinya sendiri.",
-    "tag": [
-        "=",
-        "+=",
-        "assignment"
-    ],
-    "daftar_bagian": [
+  "id": "0303_penugasan",
+  "ringkasan": "Operator penugasan menyimpan nilai ke variabel; singkatan seperti += memperbarui nilai dari dirinya sendiri.",
+  "tag": [
+    "=",
+    "+=",
+    "assignment"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Tanda = menyimpan",
+      "isi": "Satu tanda sama dengan memasukkan nilai di kanan ke variabel di kiri. Ini penugasan, bukan perbandingan.",
+      "kode": [
+        "saldo = 100000",
+        "print(saldo)"
+      ]
+    },
+    {
+      "judul": "2. Operator gabungan",
+      "isi": "Untuk memperbarui variabel dari nilainya sendiri, Python menyediakan singkatan yang menggabungkan operator hitung dengan tanda =.",
+      "butir": [
         {
-            "judul": "1. Tanda = menyimpan",
-            "isi": "Satu tanda sama dengan memasukkan nilai di kanan ke variabel di kiri. Ini penugasan, bukan perbandingan.",
-            "kode": [
-                "saldo = 100000",
-                "print(saldo)"
-            ]
+          "label": "+=",
+          "contoh": "x += 5",
+          "deskripsi": "x = x + 5"
         },
         {
-            "judul": "2. Operator gabungan",
-            "isi": "Untuk memperbarui variabel dari nilainya sendiri, Python menyediakan singkatan yang menggabungkan operator hitung dengan tanda =.",
-            "butir": [
-                {
-                    "label": "+=",
-                    "contoh": "x += 5",
-                    "deskripsi": "x = x + 5"
-                },
-                {
-                    "label": "-=",
-                    "contoh": "x -= 5",
-                    "deskripsi": "x = x - 5"
-                },
-                {
-                    "label": "*=",
-                    "contoh": "x *= 2",
-                    "deskripsi": "x = x * 2"
-                },
-                {
-                    "label": "/=",
-                    "contoh": "x /= 2",
-                    "deskripsi": "x = x / 2"
-                },
-                {
-                    "label": "//=  %=  **=",
-                    "contoh": "x //= 2",
-                    "deskripsi": "Versi singkat dari operator lainnya."
-                }
-            ]
+          "label": "-=",
+          "contoh": "x -= 5",
+          "deskripsi": "x = x - 5"
         },
         {
-            "judul": "3. Contoh: saldo dompet digital",
-            "isi": "Satu variabel mencatat seluruh riwayat perubahan saldo.",
-            "kode": [
-                "saldo = 100000",
-                "saldo += 50000",
-                "saldo -= 35000",
-                "saldo *= 2",
-                "print(saldo)"
-            ]
+          "label": "*=",
+          "contoh": "x *= 2",
+          "deskripsi": "x = x * 2"
         },
         {
-            "judul": "4. Penugasan pada teks",
-            "isi": "+= juga bekerja pada string untuk menambah isinya. *= mengulang teks.",
-            "kode": [
-                "pesan = \"Halo\"",
-                "pesan += \" Dunia\"",
-                "print(pesan)"
-            ]
+          "label": "/=",
+          "contoh": "x /= 2",
+          "deskripsi": "x = x / 2"
         },
         {
-            "judul": "5. Jebakan klasik",
-            "isi": "Memakai += pada variabel yang belum dibuat menghasilkan NameError. Variabel harus punya nilai awal.",
-            "jebakan": "total += 10 error jika total belum pernah diisi. Mulai dengan total = 0."
+          "label": "//=  %=  **=",
+          "contoh": "x //= 2",
+          "deskripsi": "Versi singkat dari operator lainnya."
         }
-    ],
-    "area_coba": [
-        "poin = 0",
-        "poin += 20",
-        "poin += 15",
-        "poin -= 5",
-        "print(poin)"
-    ]
+      ]
+    },
+    {
+      "judul": "3. Contoh: saldo dompet digital",
+      "isi": "Satu variabel mencatat seluruh riwayat perubahan saldo.",
+      "kode": [
+        "saldo = 100000",
+        "saldo += 50000",
+        "saldo -= 35000",
+        "saldo *= 2",
+        "print(saldo)"
+      ]
+    },
+    {
+      "judul": "4. Penugasan pada teks",
+      "isi": "+= juga bekerja pada string untuk menambah isinya. *= mengulang teks.",
+      "kode": [
+        "pesan = \"Halo\"",
+        "pesan += \" Dunia\"",
+        "print(pesan)"
+      ]
+    },
+    {
+      "judul": "5. Jebakan klasik",
+      "isi": "Memakai += pada variabel yang belum dibuat menghasilkan NameError. Variabel harus punya nilai awal.",
+      "jebakan": "total += 10 error jika total belum pernah diisi. Mulai dengan total = 0."
+    }
+  ],
+  "area_coba": [
+    "poin = 0",
+    "poin += 20",
+    "poin += 15",
+    "poin -= 5",
+    "print(poin)"
+  ]
 }

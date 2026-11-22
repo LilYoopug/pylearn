@@ -1,73 +1,73 @@
 {
-    "id": "0404_else",
-    "ringkasan": "else adalah jalur cadangan yang berjalan ketika kondisi if bernilai False; tepat satu dari dua blok dijalankan.",
-    "tag": [
-        "else",
-        "dua jalur",
-        "if-else"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Dua jalur, satu pilihan",
-            "isi": "if saja hanya menangani kasus True. Dengan else, kamu juga menentukan apa yang terjadi saat False. Tepat satu dari kedua blok akan jalan, tidak pernah keduanya.",
-            "kode": [
-                "nilai = 60",
-                "if nilai >= 75:",
-                "    print(\"Lulus\")",
-                "else:",
-                "    print(\"Remedial\")"
-            ]
-        },
-        {
-            "judul": "2. Aturan penulisan",
-            "isi": "else tidak punya kondisi sendiri. Ia sejajar dengan if, diakhiri titik dua, dan isinya menjorok.",
-            "butir": [
-                {
-                    "label": "if kondisi:",
-                    "contoh": "blok jika True",
-                    "deskripsi": "Dijalankan bila kondisi benar."
-                },
-                {
-                    "label": "else:",
-                    "contoh": "blok jika False",
-                    "deskripsi": "Dijalankan bila kondisi salah."
-                }
-            ]
-        },
-        {
-            "judul": "3. Contoh: cek saldo",
-            "isi": "Pembayaran hanya berhasil kalau saldo cukup. Kalau tidak, tampilkan pesan lain.",
-            "kode": [
-                "saldo = 20000",
-                "harga = 35000",
-                "if saldo >= harga:",
-                "    print(\"Bayar berhasil\")",
-                "else:",
-                "    print(\"Saldo kurang\", harga - saldo)"
-            ]
-        },
-        {
-            "judul": "4. Genap atau ganjil",
-            "isi": "Pola if-else sangat cocok untuk pertanyaan dua jawaban seperti genap atau ganjil, buka atau tutup, lulus atau tidak.",
-            "kode": [
-                "angka = 7",
-                "if angka % 2 == 0:",
-                "    print(\"Genap\")",
-                "else:",
-                "    print(\"Ganjil\")"
-            ]
-        },
-        {
-            "judul": "5. else tanpa if",
-            "isi": "else harus mengikuti if. Menulisnya sendirian, atau memberi else kondisi, adalah SyntaxError.",
-            "jebakan": "else tidak menerima kondisi. else x > 5: tidak valid; kalau butuh syarat tambahan, pakai elif."
-        }
-    ],
-    "area_coba": [
-        "umur = 15",
-        "if umur >= 17:",
-        "    print(\"Boleh daftar\")",
+  "id": "0404_else",
+  "ringkasan": "else adalah jalur cadangan yang berjalan ketika kondisi if bernilai False; tepat satu dari dua blok dijalankan.",
+  "tag": [
+    "else",
+    "dua jalur",
+    "if-else"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dua jalur, satu pilihan",
+      "isi": "if saja hanya menangani kasus True. Dengan else, kamu juga menentukan apa yang terjadi saat False. Tepat satu dari kedua blok akan jalan, tidak pernah keduanya.",
+      "kode": [
+        "nilai = 60",
+        "if nilai >= 75:",
+        "    print(\"Lulus\")",
         "else:",
-        "    print(\"Belum cukup umur\")"
-    ]
+        "    print(\"Remedial\")"
+      ]
+    },
+    {
+      "judul": "2. Aturan penulisan",
+      "isi": "else tidak punya kondisi sendiri. Ia sejajar dengan if, diakhiri titik dua, dan isinya menjorok.",
+      "butir": [
+        {
+          "label": "if kondisi:",
+          "contoh": "blok jika True",
+          "deskripsi": "Dijalankan bila kondisi benar."
+        },
+        {
+          "label": "else:",
+          "contoh": "blok jika False",
+          "deskripsi": "Dijalankan bila kondisi salah."
+        }
+      ]
+    },
+    {
+      "judul": "3. Contoh: cek saldo",
+      "isi": "Pembayaran hanya berhasil kalau saldo cukup. Kalau tidak, tampilkan pesan lain.",
+      "kode": [
+        "saldo = 20000",
+        "harga = 35000",
+        "if saldo >= harga:",
+        "    print(\"Bayar berhasil\")",
+        "else:",
+        "    print(\"Saldo kurang\", harga - saldo)"
+      ]
+    },
+    {
+      "judul": "4. Genap atau ganjil",
+      "isi": "Pola if-else sangat cocok untuk pertanyaan dua jawaban seperti genap atau ganjil, buka atau tutup, lulus atau tidak.",
+      "kode": [
+        "angka = 7",
+        "if angka % 2 == 0:",
+        "    print(\"Genap\")",
+        "else:",
+        "    print(\"Ganjil\")"
+      ]
+    },
+    {
+      "judul": "5. else tanpa if",
+      "isi": "else harus mengikuti if. Menulisnya sendirian, atau memberi else kondisi, adalah SyntaxError.",
+      "jebakan": "else tidak menerima kondisi. else x > 5: tidak valid; kalau butuh syarat tambahan, pakai elif."
+    }
+  ],
+  "area_coba": [
+    "umur = 15",
+    "if umur >= 17:",
+    "    print(\"Boleh daftar\")",
+    "else:",
+    "    print(\"Belum cukup umur\")"
+  ]
 }

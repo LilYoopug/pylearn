@@ -1,35 +1,35 @@
 {
-    "id": "0205_hitung-umur",
-    "ringkasan": "Masukan angka harus dikonversi.",
-    "tag": [
-        "input",
-        "int"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Masalah",
-            "isi": "input() menghasilkan teks, sekalipun yang diketik angka. Teks tidak bisa dikurangi atau dijumlahkan dengan angka.",
-            "jebakan": "2026 - input() menyebabkan TypeError."
-        },
-        {
-            "judul": "2. Solusi",
-            "isi": "Bungkus input() dengan int() supaya ketikan langsung menjadi angka sebelum disimpan.",
-            "kode": [
-                "n = int(input())",
-                "print(n + 1)"
-            ]
-        },
-        {
-            "judul": "3. Hasil",
-            "isi": "Umur dihitung dari tahun sekarang dikurangi tahun lahir. Nama variabel seperti lahir membuat rumusnya mudah dibaca.",
-            "kode": [
-                "lahir = 2010",
-                "print(2026 - lahir)"
-            ]
-        }
-    ],
-    "area_coba": [
-        "lahir = \"2009\"",
-        "print(2026 - int(lahir))"
-    ]
+  "id": "0205_hitung-umur",
+  "ringkasan": "Masukan angka harus dikonversi.",
+  "tag": [
+    "input",
+    "int"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Masalah",
+      "isi": "input() menghasilkan teks, sekalipun yang diketik angka. Teks tidak bisa dikurangi atau dijumlahkan dengan angka.",
+      "jebakan": "2026 - input() menyebabkan TypeError."
+    },
+    {
+      "judul": "2. Solusi",
+      "isi": "Bungkus input() dengan int() supaya ketikan langsung menjadi angka sebelum disimpan.",
+      "kode": [
+        "n = int(input())",
+        "print(n + 1)"
+      ]
+    },
+    {
+      "judul": "3. Hasil",
+      "isi": "Umur dihitung dari tahun sekarang dikurangi tahun lahir. Nama variabel seperti lahir membuat rumusnya mudah dibaca.",
+      "kode": [
+        "lahir = 2010",
+        "print(2026 - lahir)"
+      ]
+    }
+  ],
+  "area_coba": [
+    "lahir = \"2009\"",
+    "print(2026 - int(lahir))"
+  ]
 }

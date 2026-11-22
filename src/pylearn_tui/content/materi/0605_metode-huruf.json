@@ -1,84 +1,84 @@
 {
-    "id": "0605_metode-huruf",
-    "ringkasan": "Method huruf besar-kecil seperti upper, lower, title, dan capitalize merapikan teks dari pengguna yang menulis seenaknya.",
-    "tag": [
-        "upper",
-        "lower",
-        "title"
-    ],
-    "daftar_bagian": [
+  "id": "0605_metode-huruf",
+  "ringkasan": "Method huruf besar-kecil seperti upper, lower, title, dan capitalize merapikan teks dari pengguna yang menulis seenaknya.",
+  "tag": [
+    "upper",
+    "lower",
+    "title"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Pengguna menulis seenaknya",
+      "isi": "Orang bisa mengetik \"JAKARTA\", \"jakarta\", atau \"jAkArTa\" untuk hal yang sama. Sebelum membandingkan atau menyimpan, kita biasanya menyeragamkan besar-kecilnya."
+    },
+    {
+      "judul": "2. Method pengubah huruf",
+      "isi": "Method dipanggil dengan titik setelah nama string. Hasilnya string baru; string asli tidak berubah.",
+      "butir": [
         {
-            "judul": "1. Pengguna menulis seenaknya",
-            "isi": "Orang bisa mengetik \"JAKARTA\", \"jakarta\", atau \"jAkArTa\" untuk hal yang sama. Sebelum membandingkan atau menyimpan, kita biasanya menyeragamkan besar-kecilnya."
+          "label": "upper()",
+          "contoh": "SEMUA BESAR",
+          "deskripsi": "\"halo\" menjadi \"HALO\"."
         },
         {
-            "judul": "2. Method pengubah huruf",
-            "isi": "Method dipanggil dengan titik setelah nama string. Hasilnya string baru; string asli tidak berubah.",
-            "butir": [
-                {
-                    "label": "upper()",
-                    "contoh": "SEMUA BESAR",
-                    "deskripsi": "\"halo\" menjadi \"HALO\"."
-                },
-                {
-                    "label": "lower()",
-                    "contoh": "semua kecil",
-                    "deskripsi": "\"HALO\" menjadi \"halo\"."
-                },
-                {
-                    "label": "title()",
-                    "contoh": "Awal Tiap Kata Besar",
-                    "deskripsi": "Cocok untuk nama orang."
-                },
-                {
-                    "label": "capitalize()",
-                    "contoh": "Hanya huruf pertama besar",
-                    "deskripsi": "Sisanya jadi kecil."
-                }
-            ],
-            "kode": [
-                "teks = \"belajar PYTHON hari ini\"",
-                "print(teks.upper())",
-                "print(teks.lower())",
-                "print(teks.title())",
-                "print(teks.capitalize())"
-            ]
+          "label": "lower()",
+          "contoh": "semua kecil",
+          "deskripsi": "\"HALO\" menjadi \"halo\"."
         },
         {
-            "judul": "3. Membandingkan tanpa peduli huruf",
-            "isi": "Kalau kamu ingin cek kata sandi pengguna \"ya\" atau \"YA\", ubah dulu ke huruf kecil lalu bandingkan.",
-            "kode": [
-                "jawab = \"YA\"",
-                "print(jawab.lower() == \"ya\")",
-                "print(jawab == \"ya\")"
-            ]
+          "label": "title()",
+          "contoh": "Awal Tiap Kata Besar",
+          "deskripsi": "Cocok untuk nama orang."
         },
         {
-            "judul": "4. Method tidak mengubah aslinya",
-            "isi": "Karena string tidak bisa diubah, hasil method harus ditangkap ke variabel kalau ingin dipakai nanti.",
-            "kode": [
-                "nama = \"rina putri\"",
-                "nama.title()",
-                "print(nama)",
-                "nama = nama.title()",
-                "print(nama)"
-            ],
-            "jebakan": "Menulis nama.title() saja tanpa menyimpannya tidak mengubah nama."
-        },
-        {
-            "judul": "5. Contoh: merapikan nama",
-            "isi": "Pendaftaran akun sering menormalkan nama sebelum disimpan.",
-            "kode": [
-                "mentah = \"bUDI sanToso\"",
-                "rapi = mentah.title()",
-                "print(f\"Sebelum: {mentah}\")",
-                "print(f\"Sesudah: {rapi}\")"
-            ]
+          "label": "capitalize()",
+          "contoh": "Hanya huruf pertama besar",
+          "deskripsi": "Sisanya jadi kecil."
         }
-    ],
-    "area_coba": [
-        "kota = \"bandung\"",
-        "print(kota.upper())",
-        "print(kota.capitalize())"
-    ]
+      ],
+      "kode": [
+        "teks = \"belajar PYTHON hari ini\"",
+        "print(teks.upper())",
+        "print(teks.lower())",
+        "print(teks.title())",
+        "print(teks.capitalize())"
+      ]
+    },
+    {
+      "judul": "3. Membandingkan tanpa peduli huruf",
+      "isi": "Kalau kamu ingin cek kata sandi pengguna \"ya\" atau \"YA\", ubah dulu ke huruf kecil lalu bandingkan.",
+      "kode": [
+        "jawab = \"YA\"",
+        "print(jawab.lower() == \"ya\")",
+        "print(jawab == \"ya\")"
+      ]
+    },
+    {
+      "judul": "4. Method tidak mengubah aslinya",
+      "isi": "Karena string tidak bisa diubah, hasil method harus ditangkap ke variabel kalau ingin dipakai nanti.",
+      "kode": [
+        "nama = \"rina putri\"",
+        "nama.title()",
+        "print(nama)",
+        "nama = nama.title()",
+        "print(nama)"
+      ],
+      "jebakan": "Menulis nama.title() saja tanpa menyimpannya tidak mengubah nama."
+    },
+    {
+      "judul": "5. Contoh: merapikan nama",
+      "isi": "Pendaftaran akun sering menormalkan nama sebelum disimpan.",
+      "kode": [
+        "mentah = \"bUDI sanToso\"",
+        "rapi = mentah.title()",
+        "print(f\"Sebelum: {mentah}\")",
+        "print(f\"Sesudah: {rapi}\")"
+      ]
+    }
+  ],
+  "area_coba": [
+    "kota = \"bandung\"",
+    "print(kota.upper())",
+    "print(kota.capitalize())"
+  ]
 }

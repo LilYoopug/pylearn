@@ -1,38 +1,38 @@
 {
-    "id": "0209_perbaiki-konversi",
-    "ringkasan": "Bug konversi sering tidak menampilkan error.",
-    "tag": [
-        "debug",
-        "konversi"
-    ],
-    "daftar_bagian": [
-        {
-            "judul": "1. Gejala",
-            "isi": "Jika 10 + 5 menghasilkan 105, berarti keduanya masih teks sehingga disambung, bukan dijumlahkan.",
-            "kode": [
-                "print(\"10\" + \"5\")"
-            ]
-        },
-        {
-            "judul": "2. Periksa",
-            "isi": "Cetak type() untuk memastikan dugaanmu sebelum mengubah kode.",
-            "kode": [
-                "a = \"10\"",
-                "print(type(a))"
-            ]
-        },
-        {
-            "judul": "3. Perbaiki",
-            "isi": "Konversikan tiap teks sebelum dijumlahkan: int(a) + int(b). int(a + b) menyambung dulu sehingga tetap salah.",
-            "kode": [
-                "print(int(\"10\") + int(\"5\"))"
-            ],
-            "jebakan": "int di luar penjumlahan teks sudah terlambat."
-        }
-    ],
-    "area_coba": [
-        "a = \"2\"",
-        "print(a * 3)",
-        "print(int(a) * 3)"
-    ]
+  "id": "0209_perbaiki-konversi",
+  "ringkasan": "Bug konversi sering tidak menampilkan error.",
+  "tag": [
+    "debug",
+    "konversi"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Gejala",
+      "isi": "Jika 10 + 5 menghasilkan 105, berarti keduanya masih teks sehingga disambung, bukan dijumlahkan.",
+      "kode": [
+        "print(\"10\" + \"5\")"
+      ]
+    },
+    {
+      "judul": "2. Periksa",
+      "isi": "Cetak type() untuk memastikan dugaanmu sebelum mengubah kode.",
+      "kode": [
+        "a = \"10\"",
+        "print(type(a))"
+      ]
+    },
+    {
+      "judul": "3. Perbaiki",
+      "isi": "Konversikan tiap teks sebelum dijumlahkan: int(a) + int(b). int(a + b) menyambung dulu sehingga tetap salah.",
+      "kode": [
+        "print(int(\"10\") + int(\"5\"))"
+      ],
+      "jebakan": "int di luar penjumlahan teks sudah terlambat."
+    }
+  ],
+  "area_coba": [
+    "a = \"2\"",
+    "print(a * 3)",
+    "print(int(a) * 3)"
+  ]
 }

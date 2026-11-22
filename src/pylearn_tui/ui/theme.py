@@ -24,6 +24,8 @@ AKSEN = {
     "blue": "#1b8fcd",
     "teal": "#14b8a6",
     "yellow": "#fece37",
+    "indigo": "#6366f1",
+    "purple": "#a855f7",
 }
 AKSEN_BAWAAN = "yellow"
 
