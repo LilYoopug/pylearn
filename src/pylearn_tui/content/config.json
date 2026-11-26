@@ -346,5 +346,63 @@
         "is_ujian": true
       }
     ]
+  },
+  {
+    "id": "u7",
+    "judul": "List",
+    "warna": "#5566c9",
+    "nuansa": "#42509d",
+    "daftar_pelajaran": [
+      {
+        "id": "0701_pengantar-list",
+        "judul": "Pengantar List",
+        "is_ujian": false
+      },
+      {
+        "id": "0702_membuat-list",
+        "judul": "Membuat List",
+        "is_ujian": false
+      },
+      {
+        "id": "0703_indeks-list",
+        "judul": "Indeks List",
+        "is_ujian": false
+      },
+      {
+        "id": "0704_slicing-list",
+        "judul": "Slicing List",
+        "is_ujian": false
+      },
+      {
+        "id": "0705_menambah-item",
+        "judul": "Misi: Menambah Item",
+        "is_ujian": false
+      },
+      {
+        "id": "0706_menghapus-item",
+        "judul": "Misi: Menghapus Item",
+        "is_ujian": false
+      },
+      {
+        "id": "0707_mengubah-item",
+        "judul": "Misi: Mengubah Item",
+        "is_ujian": false
+      },
+      {
+        "id": "0708_fungsi-list",
+        "judul": "Misi: Statistik List",
+        "is_ujian": false
+      },
+      {
+        "id": "0709_list-comprehension",
+        "judul": "Misi: List Comprehension",
+        "is_ujian": false
+      },
+      {
+        "id": "0710_ujian",
+        "judul": "Ujian Unit 7",
+        "is_ujian": true
+      }
+    ]
   }
 ]

@@ -1,0 +1,128 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Mulai dari 0",
+            "isi": "Item pertama punya indeks 0, item kedua indeks 1, dan seterusnya.",
+            "kode": [
+                "a = [\"x\", \"y\"]",
+                "print(a[0])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Negatif",
+            "isi": "Indeks -1 adalah item terakhir, -2 item kedua dari belakang.",
+            "kode": [
+                "a = [1, 2, 3]",
+                "print(a[-1])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Jika a = [5, 6, 7], berapa nilai a[1]?",
+            "opsi": [
+                "6",
+                "5",
+                "7"
+            ],
+            "jawaban": "6",
+            "penjelasan": "Indeks 1 item kedua."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi indeks pada kode berikut agar item terakhir dari list ditampilkan.",
+            "kode": [
+                "a = [1, 2]",
+                "print(a[___])"
+            ],
+            "opsi": [
+                "-1",
+                "2",
+                "0",
+                "-2"
+            ],
+            "jawaban": "-1",
+            "penjelasan": "-1 terakhir."
+        },
+        {
+            "jenis": "study",
+            "judul": "Di luar batas",
+            "isi": "Indeks yang tidak ada menimbulkan IndexError.",
+            "kode": [
+                "a = [1]",
+                "print(len(a) - 1)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi ekspresi yang mengambil item pertama dari list a.",
+            "potongan": [
+                "a",
+                "[",
+                "0",
+                "]",
+                "("
+            ],
+            "jawaban": [
+                "a",
+                "[",
+                "0",
+                "]"
+            ],
+            "penjelasan": "Pakai [ ]."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel data sudah berisi list angka. Tampilkan item pertama dengan print(), lalu item terakhir pada baris berikutnya (pakai indeks negatif).",
+            "tujuan": "Contoh: jika data = [10, 20, 30], output yang diharapkan adalah 10 lalu 30.",
+            "data": [
+                "data = [10, 20, 30]"
+            ],
+            "awal": [
+                "# Dua print"
+            ],
+            "kode_solusi": [
+                "print(data[0])",
+                "print(data[-1])"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "10",
+                        "30"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "data": [
+                            4,
+                            9
+                        ]
+                    },
+                    "keluaran": [
+                        "4",
+                        "9"
+                    ]
+                }
+            ],
+            "penjelasan": "data[0] adalah item pertama, data[-1] adalah item terakhir.",
+            "contoh": {
+                "data": [
+                    "data = [5, 15, 25, 35]"
+                ],
+                "keluaran": [
+                    "5",
+                    "35"
+                ]
+            }
+        }
+    ],
+    "id": "0703_indeks-list"
+}
