@@ -1,0 +1,128 @@
+{
+    "jenis": "exam",
+    "id_unit": "u9",
+    "judul": "Ujian Unit 9",
+    "judul_modul": "Unit 9 (Dictionary)",
+    "detik": 240,
+    "daftar_kuis": [
+        {
+            "jenis": "choice",
+            "soal": "Apa yang terjadi jika kunci yang tidak ada diakses dengan tanda []?",
+            "opsi": [
+                "KeyError",
+                "None",
+                "0"
+            ],
+            "jawaban": "KeyError"
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan metode yang mengakses kunci \"a\" secara aman.",
+            "kode": [
+                "d.___(\"a\")"
+            ],
+            "opsi": [
+                "get",
+                "add"
+            ],
+            "jawaban": "get"
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa nilai dari len({\"a\": 1, \"a\": 2})? (Kunci yang sama ditulis dua kali.)",
+            "opsi": [
+                "1",
+                "2",
+                "0"
+            ],
+            "jawaban": "1"
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi ekspresi yang mengambil nilai dari kunci \"a\" pada dictionary d.",
+            "potongan": [
+                "d",
+                "[",
+                "\"a\"",
+                "]"
+            ],
+            "jawaban": [
+                "d",
+                "[",
+                "\"a\"",
+                "]"
+            ]
+        }
+    ],
+    "judul_kasus": "Hitung Suara",
+    "skenario_kasus": "Variabel suara berisi list nama pilihan tiap siswa dalam pemilihan ketua kelas. (1) Buat dictionary kosong bernama hasil. (2) Hitung jumlah suara tiap nama dengan for, simpan di hasil (nama sebagai kunci, jumlah suara sebagai nilai). (3) Tampilkan hasil dengan print().",
+    "awal": [
+        "# Tulis programmu",
+        ""
+    ],
+    "kode_solusi": [
+        "hasil = {}",
+        "for s in suara:",
+        "    hasil[s] = hasil.get(s, 0) + 1",
+        "print(hasil)"
+    ],
+    "daftar_objektif": [
+        {
+            "label": "Dictionary hasil berisi jumlah suara",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "hasil",
+                    "harapan": {
+                        "a": 2,
+                        "b": 1
+                    }
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "suara": [
+                            "z"
+                        ]
+                    },
+                    "ekspresi": "hasil",
+                    "harapan": {
+                        "z": 1
+                    }
+                }
+            ]
+        },
+        {
+            "label": "Output: dictionary hasil",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "{'a': 2, 'b': 1}"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "suara": []
+                    },
+                    "keluaran": [
+                        "{}"
+                    ]
+                }
+            ]
+        }
+    ],
+    "data": [
+        "suara = [\"a\", \"b\", \"a\"]"
+    ],
+    "id": "0910_ujian",
+    "contoh": {
+        "data": [
+            "suara = [\"x\", \"y\", \"y\", \"z\", \"y\"]"
+        ],
+        "keluaran": [
+            "{'x': 1, 'y': 3, 'z': 1}"
+        ]
+    }
+}

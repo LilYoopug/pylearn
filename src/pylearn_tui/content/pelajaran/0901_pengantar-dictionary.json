@@ -1,0 +1,124 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Kunci dan nilai",
+            "isi": "Dictionary menyimpan pasangan kunci dan nilai: {\"nama\": \"Ani\"}. Data dicari lewat kuncinya.",
+            "kode": [
+                "d = {\"a\": 1}",
+                "print(d[\"a\"])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "len",
+            "isi": "len() menghitung jumlah pasangan di dalam dictionary.",
+            "kode": [
+                "print(len({\"a\": 1, \"b\": 2}))"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa nilai dari {\"x\": 5}[\"x\"]?",
+            "opsi": [
+                "5",
+                "x",
+                "0"
+            ],
+            "jawaban": "5",
+            "penjelasan": "Kunci x bernilai 5."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan tanda yang memisahkan kunci dan nilai pada dictionary.",
+            "kode": [
+                "d = {\"a\" ___ 1}",
+                "print(d)"
+            ],
+            "opsi": [
+                ":",
+                "=",
+                ",",
+                "-"
+            ],
+            "jawaban": ":",
+            "penjelasan": "Pakai titik dua."
+        },
+        {
+            "jenis": "study",
+            "judul": "Isi beragam",
+            "isi": "Nilai di dalam dictionary boleh berupa teks, angka, atau tipe lain.",
+            "kode": [
+                "d = {\"nama\": \"Ani\"}",
+                "print(d)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi dictionary dengan satu pasangan: kunci \"a\" dan nilai 1.",
+            "potongan": [
+                "{",
+                "\"a\"",
+                ":",
+                "1",
+                "}",
+                "["
+            ],
+            "jawaban": [
+                "{",
+                "\"a\"",
+                ":",
+                "1",
+                "}"
+            ],
+            "penjelasan": "Pakai { }."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel siswa sudah berisi sebuah dictionary. Ambil nilai dari kunci \"nama\" dengan siswa[\"nama\"], lalu tampilkan dengan print().",
+            "tujuan": "Contoh: jika siswa = {\"nama\": \"Ani\"}, output yang diharapkan adalah Ani.",
+            "data": [
+                "siswa = {\"nama\": \"Ani\"}"
+            ],
+            "awal": [
+                "# Akses kunci"
+            ],
+            "kode_solusi": [
+                "print(siswa[\"nama\"])"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "Ani"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "siswa": {
+                            "nama": "Edo"
+                        }
+                    },
+                    "keluaran": [
+                        "Edo"
+                    ]
+                }
+            ],
+            "penjelasan": "siswa[\"nama\"] mengambil nilai yang dipasangkan dengan kunci \"nama\".",
+            "contoh": {
+                "data": [
+                    "siswa = {\"nama\": \"Budi\"}"
+                ],
+                "keluaran": [
+                    "Budi"
+                ]
+            }
+        }
+    ],
+    "id": "0901_pengantar-dictionary"
+}

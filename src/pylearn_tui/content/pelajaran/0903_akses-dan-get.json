@@ -1,0 +1,131 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Kurung siku",
+            "isi": "d[kunci] mengambil nilai, tetapi kunci yang tidak ada menimbulkan KeyError.",
+            "kode": [
+                "d = {\"a\": 1}",
+                "print(d[\"a\"])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "get",
+            "isi": "d.get(kunci) mengembalikan None bila kunci tidak ada, tanpa error.",
+            "kode": [
+                "print({}.get(\"z\"))"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa nilai dari {}.get(\"a\", 7)? (Nilai kedua dipakai jika kunci tidak ditemukan.)",
+            "opsi": [
+                "7",
+                "None",
+                "KeyError"
+            ],
+            "jawaban": "7",
+            "penjelasan": "7 nilai cadangan."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan metode yang mengakses kunci secara aman, tanpa menimbulkan error jika kunci tidak ada.",
+            "kode": [
+                "d = {}",
+                "print(d.___(\"a\"))"
+            ],
+            "opsi": [
+                "get",
+                "pop",
+                "add",
+                "find"
+            ],
+            "jawaban": "get",
+            "penjelasan": "get tidak error."
+        },
+        {
+            "jenis": "study",
+            "judul": "Cadangan",
+            "isi": "Argumen kedua get dipakai bila kunci kosong.",
+            "kode": [
+                "print({}.get(\"z\", 0))"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi pemanggilan metode get untuk kunci \"a\" pada dictionary d.",
+            "potongan": [
+                "d",
+                ".",
+                "get",
+                "(",
+                "\"a\"",
+                ")",
+                "["
+            ],
+            "jawaban": [
+                "d",
+                ".",
+                "get",
+                "(",
+                "\"a\"",
+                ")"
+            ],
+            "penjelasan": "Panggil method get."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel stok berisi jumlah stok tiap barang, dan barang berisi nama barang yang dicari. Tampilkan stok barang itu dengan get(), atau 0 jika barang tidak ada di dictionary (dengan print()).",
+            "tujuan": "Contoh: jika barang = \"mangga\" dan tidak ada di stok, output yang diharapkan adalah 0.",
+            "data": [
+                "stok = {\"apel\": 3}",
+                "barang = \"mangga\""
+            ],
+            "awal": [
+                "# get"
+            ],
+            "kode_solusi": [
+                "print(stok.get(barang, 0))"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "0"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "barang": "apel"
+                    },
+                    "keluaran": [
+                        "3"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "call:.get"
+                    ]
+                }
+            ],
+            "penjelasan": "stok.get(barang, 0) mengembalikan 0 bila kunci barang tidak ditemukan.",
+            "contoh": {
+                "data": [
+                    "stok = {\"jeruk\": 7, \"pir\": 2}",
+                    "barang = \"jeruk\""
+                ],
+                "keluaran": [
+                    "7"
+                ]
+            }
+        }
+    ],
+    "id": "0903_akses-dan-get"
+}

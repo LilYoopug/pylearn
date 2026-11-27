@@ -1,0 +1,124 @@
+{
+    "jenis": "classic",
+    "daftar_slide": [
+        {
+            "jenis": "study",
+            "judul": "Indeks",
+            "isi": "Item tuple diambil dengan indeks seperti list: t[0] adalah item pertama.",
+            "kode": [
+                "t = (4, 5, 6)",
+                "print(t[0])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "study",
+            "judul": "Negatif",
+            "isi": "Indeks -1 adalah item terakhir.",
+            "kode": [
+                "t = (4, 5)",
+                "print(t[-1])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa nilai dari (1, 2, 3)[1:]?",
+            "opsi": [
+                "(2, 3)",
+                "[2, 3]",
+                "(1, 2)"
+            ],
+            "jawaban": "(2, 3)",
+            "penjelasan": "Tetap tuple."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi indeks pada kode berikut agar item pertama dari tuple ditampilkan.",
+            "kode": [
+                "t = (8, 9)",
+                "print(t[___])"
+            ],
+            "opsi": [
+                "0",
+                "1",
+                "-1",
+                "2"
+            ],
+            "jawaban": "0",
+            "penjelasan": "Mulai dari 0."
+        },
+        {
+            "jenis": "study",
+            "judul": "Slicing",
+            "isi": "Slicing tuple (t[1:]) menghasilkan tuple baru.",
+            "kode": [
+                "print((1, 2, 3)[1:])"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi ekspresi yang mengambil item di indeks 1 dari tuple t.",
+            "potongan": [
+                "t",
+                "[",
+                "1",
+                "]",
+                "{"
+            ],
+            "jawaban": [
+                "t",
+                "[",
+                "1",
+                "]"
+            ],
+            "penjelasan": "Pakai [ ]."
+        },
+        {
+            "jenis": "code",
+            "soal": "Variabel titik sudah berisi sebuah tuple. Ambil item terakhirnya dengan indeks negatif, lalu tampilkan dengan print().",
+            "tujuan": "Contoh: jika titik = (3, 7), output yang diharapkan adalah 7.",
+            "data": [
+                "titik = (3, 7)"
+            ],
+            "awal": [
+                "# Indeks"
+            ],
+            "kode_solusi": [
+                "print(titik[-1])"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "7"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "titik": [
+                            1,
+                            2,
+                            9
+                        ]
+                    },
+                    "keluaran": [
+                        "9"
+                    ]
+                }
+            ],
+            "penjelasan": "titik[-1] adalah item terakhir tuple.",
+            "contoh": {
+                "data": [
+                    "titik = (10, 20, 30)"
+                ],
+                "keluaran": [
+                    "30"
+                ]
+            }
+        }
+    ],
+    "id": "0803_akses-tuple"
+}
