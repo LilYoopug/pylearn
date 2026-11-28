@@ -13,3 +13,9 @@ def test_aksen_bawaan_kuning_dan_kunci_sesuai_warna() -> None:
     assert theme.AKSEN_BAWAAN == "yellow"
     assert theme.AKSEN["blue"] == theme.BLUE
     assert theme.AKSEN["yellow"] == theme.YELLOW
+
+
+def test_warna_kotak_statistik() -> None:
+    assert WARNA_STATISTIK["b"] == theme.BLUE
+    assert WARNA_STATISTIK["y"] == theme.YELLOW
+    assert WARNA_STATISTIK["g"] == theme.OK
