@@ -59,7 +59,7 @@ Button:focus { text-style: bold; background-tint: transparent; }
 .pad { margin-top: 1; }
 .grow { height: 1fr; }
 Input { width: 100%; height: 3; border: tall $panel; background: $surface; }
-Input:focus { border: heavy $primary; }
+Input:focus { border: tall $primary; }
 #name-save { height: 3; width: 14; min-width: 0; margin-right: 0; }
 #name-in { width: 1fr; }
 .tier { width: 100%; height: 5; text-align: left; content-align: left middle; padding: 0 1; margin-bottom: 1; background: $surface; }
@@ -185,12 +185,12 @@ PyLearn.-mob .pane.off { display: none; }
 .cardhead { height: 3; width: 100%; }
 .cardhead .grow { width: 1fr; height: 1; }
 .cardhead.pad { margin-top: 1; height: 1; }
-.fname { color: $primary; border: heavy $primary; padding: 0 1; width: auto; height: 3; content-align: left middle; }
+.fname { color: $primary; border: tall $primary; padding: 0 1; width: auto; height: 3; content-align: left middle; }
 .mini { width: auto; min-width: 0; height: 3; padding: 0 1; margin-left: 1; }
 .term { width: 100%; height: auto; background: $surface; padding: 0; margin-bottom: 1; }
 .term.err { background: $error 8%; }
 #area { height: 12; border: tall $panel; background: $surface; margin-bottom: 0; }
-#editor:focus, #sandbox:focus, #area:focus { border: heavy $primary; }
+#editor:focus, #sandbox:focus, #area:focus { border: tall $primary; }
 .obj { width: 100%; height: 3; border: tall $panel; padding: 0 1; margin-bottom: 0; }
 .obj.met { border: tall $success; color: $success; background: $success 12%; }
 #timer { width: 11; height: 3; border: tall $panel; content-align: center middle; margin-right: 1; }
@@ -233,7 +233,7 @@ PyLearn.-mob #dlg { width: 100%; border: none; border-top: tall $panel; }
 /* hasil */
 .stats { height: auto; margin-bottom: 1; }
 .stat { width: 1fr; height: 6; text-align: center; border: tall $panel; margin-right: 1; content-align: center middle; }
-.stat.g { border: tall #58cc02; } .stat.b { border: tall #1b8fcd; } .stat.p { border: heavy $primary; } .stat.r { border: tall $error; }
+.stat.g { border: tall #58cc02; } .stat.b { border: tall #1b8fcd; } .stat.p { border: tall $primary; } .stat.r { border: tall $error; }
 
 /* tombol netral kecil: tutup, salin, reset */
 .mini { height: 1; min-width: 0; width: 6; padding: 0; border: none; background: $panel; content-align: center middle; }
@@ -278,7 +278,7 @@ PyLearn.-mob #dlg { width: 100%; border: none; border-top: tall $panel; }
 
 /* panel kode + terminal: garis tepi tebal (mirip border 2px kartu web) */
 TextArea { border: tall $panel; background: $surface; padding: 0; }
-TextArea:focus { border: heavy $primary; background: $surface; }
+TextArea:focus { border: tall $primary; background: $surface; }
 TextArea > .text-area--cursor-line { background: $panel 40%; }
 .codebox, .codebox:focus { border: tall $panel; background: $surface; }
 .panel { border: tall $panel; }
@@ -287,7 +287,7 @@ TextArea > .text-area--cursor-line { background: $panel 40%; }
 .term { border: tall $panel; }
 .term.err { border: tall $error; }
 .edcard { border: none; padding: 0; background: transparent; }
-.mission.exam { border: heavy $primary; }
+.mission.exam { border: tall $primary; }
 #hint-card, #sol-card { border: tall $panel; }
 #posisi { margin: 1 0 1 0; height: 1; }
 .panel .codebox { padding: 0; }
@@ -301,7 +301,7 @@ TextArea > .text-area--cursor-line { background: $panel 40%; }
 .cardhead.hdr { border-top: hkey $panel; border-bottom: hkey $panel; height: 3; background: $background; }
 /* wadah bergaris tebal: kartu materi, kartu misi, kartu editor (script.py .. Jalankan) */
 .lesson { border: tall $panel; }
-.mission { border: heavy $primary; }
+.mission { border: tall $primary; }
 .edcard { border: tall $panel; background: $surface; padding: 0 1; }
 .rd-intro { border: tall $success; }
 #rbody .lesson { margin-bottom: 1; }
@@ -385,12 +385,33 @@ TextArea > .text-area--cursor-gutter { background: $background; color: $text; }
 .mod6 { color: #2f7d4f; }
 .divider.mod6 Rule { color: #2f7d4f; }
 #unit-6 { grid-rows: 3; }
+#unit-7 .tile.-success, #unit-7 .tile.-primary { background: #5566c9; border-top: tall #7a88d5; border-bottom: tall #42509d; color: #ffffff; }
+#unit-7 .tile.-success:hover, #unit-7 .tile.-primary:hover { background: #6675ce; border-top: tall #8894d9; }
+#unit-7 .tile.-success.-active, #unit-7 .tile.-primary.-active { background: #42509d; border-top: tall #42509d; border-bottom: tall #5566c9; }
+.mod7 { color: #5566c9; }
+.divider.mod7 Rule { color: #5566c9; }
+#unit-7 { grid-rows: 3; }
+#unit-8 .tile.-success, #unit-8 .tile.-primary { background: #8a6d1d; border-top: tall #a68d4a; border-bottom: tall #6b5416; color: #ffffff; }
+#unit-8 .tile.-success:hover, #unit-8 .tile.-primary:hover { background: #a68d4a; border-top: tall #a68d4a; }
+#unit-8 .tile.-success.-active, #unit-8 .tile.-primary.-active { background: #6b5416; border-top: tall #6b5416; border-bottom: tall #8a6d1d; }
+.mod8 { color: #8a6d1d; }
+.divider.mod8 Rule { color: #8a6d1d; }
+#unit-8 { grid-rows: 3 2 3 2 3 2 3; }
+#unit-8 .hlink.done, #unit-8 .vlink.done { color: #8a6d1d; }
+#unit-9 .tile.-success, #unit-9 .tile.-primary { background: #b0473c; border-top: tall #c06c63; border-bottom: tall #89372f; color: #ffffff; }
+#unit-9 .tile.-success:hover, #unit-9 .tile.-primary:hover { background: #c06c63; border-top: tall #c06c63; }
+#unit-9 .tile.-success.-active, #unit-9 .tile.-primary.-active { background: #89372f; border-top: tall #89372f; border-bottom: tall #b0473c; }
+.mod9 { color: #b0473c; }
+.divider.mod9 Rule { color: #b0473c; }
+#unit-9 { grid-rows: 3 2 3 2 3 2 3; }
+#unit-9 .hlink.done, #unit-9 .vlink.done { color: #b0473c; }
 .badge { background: #1b8fcd 20%; color: #1b8fcd; }
 .ttile.lock { background: $surface; }
 #unit-3 { grid-rows: 3 2 3 2 3 2 3; }
 #unit-4 { grid-rows: 3 2 3 2 3 2 3; }
 #unit-5 { grid-rows: 3 2 3 2 3 2 3; }
 #unit-6 { grid-rows: 3 2 3 2 3 2 3; }
+#unit-7 { grid-rows: 3 2 3 2 3 2 3; }
 #unit-two { grid-rows: 3 2 3 2 3 2 3; }
 /* garis yang sudah selesai mengikuti warna modul */
 #unit-two .hlink.done, #unit-two .vlink.done { color: #14a38b; }
@@ -398,6 +419,7 @@ TextArea > .text-area--cursor-gutter { background: $background; color: $text; }
 #unit-4 .hlink.done, #unit-4 .vlink.done { color: #d9641e; }
 #unit-5 .hlink.done, #unit-5 .vlink.done { color: #c43a6b; }
 #unit-6 .hlink.done, #unit-6 .vlink.done { color: #2f7d4f; }
+#unit-7 .hlink.done, #unit-7 .vlink.done { color: #5566c9; }
 /* tile terkunci: timbul (tidak seperti ditekan), sama dengan tile terkunci di jalur level */
 .ttile.lock { background: $surface; border-top: tall $surface-lighten-1; border-bottom: tall $surface-darken-1; }
 #banner-top SpandukLebar { margin-bottom: 0; }   /* garis modul menempel langsung pada banner */

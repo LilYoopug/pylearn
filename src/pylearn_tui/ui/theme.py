@@ -3,7 +3,7 @@ from textual.theme import Theme
 
 # ---- Warna umum ----
 GRAY = "#33506b"
-GRAY_LIGHT = "#8fa8bf"
+GRAY_LIGHT = "#7f96ab"
 WHITE = "#ffffff"
 NAVY = "#122333"
 KELUARAN = "#bcd9f2"  # warna teks keluaran program
@@ -26,6 +26,8 @@ AKSEN = {
     "yellow": "#fece37",
     "indigo": "#6366f1",
     "purple": "#a855f7",
+    "pink": "#f472b6",
+    "rose": "#f43f5e",
 }
 AKSEN_BAWAAN = "yellow"
 

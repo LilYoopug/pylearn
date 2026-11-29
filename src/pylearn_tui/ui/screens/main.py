@@ -25,7 +25,7 @@ class LayarUtama(Screen):
 
     # Daftar tab: (kode, nama ikon, judul)
     TAB = [
-        ("learn", "home", "Jalur"),
+        ("learn", "home", "Belajar"),
         ("materi", "book", "Materi"),
         ("settings", "gear", "Pengaturan"),
     ]

@@ -1,0 +1,133 @@
+{
+    "jenis": "exam",
+    "id_unit": "u7",
+    "judul": "Ujian Unit 7",
+    "judul_modul": "Unit 7 (List)",
+    "detik": 240,
+    "daftar_kuis": [
+        {
+            "jenis": "choice",
+            "soal": "Berapa indeks dari item pertama pada sebuah list?",
+            "opsi": [
+                "0",
+                "1",
+                "-1"
+            ],
+            "jawaban": "0"
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan metode yang menambahkan angka 4 ke bagian akhir list a.",
+            "kode": [
+                "a.___(4)"
+            ],
+            "opsi": [
+                "append",
+                "add"
+            ],
+            "jawaban": "append"
+        },
+        {
+            "jenis": "choice",
+            "soal": "Berapa nilai dari len([1, [2, 3]])?",
+            "opsi": [
+                "2",
+                "3",
+                "1"
+            ],
+            "jawaban": "2"
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi ekspresi yang mengambil item terakhir dari list a.",
+            "potongan": [
+                "a",
+                "[",
+                "-1",
+                "]"
+            ],
+            "jawaban": [
+                "a",
+                "[",
+                "-1",
+                "]"
+            ]
+        }
+    ],
+    "judul_kasus": "Nilai Lulus",
+    "skenario_kasus": "Variabel nilai berisi list nilai siswa. (1) Kumpulkan nilai yang minimal 75 ke list baru bernama lulus. (2) Tampilkan lulus dengan print(). (3) Pada baris berikutnya, tampilkan banyaknya nilai di lulus dengan len().",
+    "awal": [
+        "# Tulis programmu",
+        ""
+    ],
+    "kode_solusi": [
+        "lulus = [x for x in nilai if x >= 75]",
+        "print(lulus)",
+        "print(len(lulus))"
+    ],
+    "daftar_objektif": [
+        {
+            "label": "List lulus berisi nilai >= 75",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "lulus",
+                    "harapan": [
+                        80,
+                        90
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": [
+                            75,
+                            1
+                        ]
+                    },
+                    "ekspresi": "lulus",
+                    "harapan": [
+                        75
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Output: list lulus, lalu jumlahnya",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "[80, 90]",
+                        "2"
+                    ]
+                },
+                {
+                    "jenis": "testcase",
+                    "variabel": {
+                        "nilai": [
+                            1
+                        ]
+                    },
+                    "keluaran": [
+                        "[]",
+                        "0"
+                    ]
+                }
+            ]
+        }
+    ],
+    "data": [
+        "nilai = [80, 60, 90]"
+    ],
+    "id": "0710_ujian",
+    "contoh": {
+        "data": [
+            "nilai = [70, 85, 95, 60]"
+        ],
+        "keluaran": [
+            "[85, 95]",
+            "2"
+        ]
+    }
+}

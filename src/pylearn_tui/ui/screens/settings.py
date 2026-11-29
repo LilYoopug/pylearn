@@ -64,3 +64,8 @@ class TampilanPengaturan(VerticalScroll):
                 with Grid(id="swatches"):
                     for color in AKSEN.values():
                         yield buat_kotak_warna(color, color == pengaturan.accent)
+
+            # Kartu reset
+            with Vertical(classes="card"):
+                yield Label("Progres", classes="card-title")
+                yield Button("RESET PROGRES", id="reset", variant="error")
