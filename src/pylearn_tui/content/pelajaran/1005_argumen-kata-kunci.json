@@ -1,0 +1,50 @@
+{
+    "jenis": "studio",
+    "judul": "Kartu",
+    "paragraf_belajar": [
+        "Argumen bisa dikirim dengan menyebut nama parameternya (argumen kata kunci), sehingga urutannya boleh berbeda: kartu(kota=\"Solo\", nama=\"Ani\")."
+    ],
+    "poin": [
+        "Bentuk: kartu(kota=\"Solo\", nama=\"Ani\")",
+        "Gabungkan teks dengan \" - \" memakai +."
+    ],
+    "teks_misi": "Buat fungsi kartu(nama, kota) yang mengembalikan teks dengan format \"nama - kota\" (nama, spasi, tanda minus, spasi, kota). Pakai return, bukan print.",
+    "kode_contoh": [
+        "def f(a, b):",
+        "    return a - b",
+        "print(f(b=1, a=5))"
+    ],
+    "catatan_misi": "Contoh: kartu(kota=\"Solo\", nama=\"Ani\") menghasilkan 'Ani - Solo'.",
+    "awal": [
+        "def kartu(nama, kota):",
+        "    pass"
+    ],
+    "teks_petunjuk": "Gabungkan dengan +: return nama + \" - \" + kota",
+    "kode_solusi": [
+        "def kartu(nama, kota):",
+        "    return nama + \" - \" + kota"
+    ],
+    "daftar_cek": [
+        {
+            "jenis": "testcase",
+            "ekspresi": "kartu(kota=\"Solo\", nama=\"Ani\")",
+            "harapan": "Ani - Solo"
+        },
+        {
+            "jenis": "testcase",
+            "ekspresi": "kartu(\"B\", \"C\")",
+            "harapan": "B - C"
+        }
+    ],
+    "pesan_sukses": "Fungsi kartunya berjalan!",
+    "id": "1005_argumen-kata-kunci",
+    "contoh": {
+        "data": [
+            "print(kartu(kota=\"Medan\", nama=\"Rina\"))"
+        ],
+        "keluaran": [
+            "Rina - Medan"
+        ],
+        "panggil": true
+    }
+}

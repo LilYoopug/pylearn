@@ -1,0 +1,107 @@
+{
+    "jenis": "exam",
+    "id_unit": "u10",
+    "judul": "Ujian Unit 10",
+    "judul_modul": "Unit 10 (Fungsi)",
+    "detik": 240,
+    "daftar_kuis": [
+        {
+            "jenis": "choice",
+            "soal": "Perintah apa yang dipakai untuk mengirim hasil dari dalam fungsi ke pemanggilnya?",
+            "opsi": [
+                "return",
+                "print",
+                "break"
+            ],
+            "jawaban": "return"
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut dengan kata kunci untuk mendefinisikan fungsi.",
+            "kode": [
+                "___ f():",
+                "    pass"
+            ],
+            "opsi": [
+                "def",
+                "for"
+            ],
+            "jawaban": "def"
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa yang dihasilkan oleh fungsi yang tidak memiliki perintah return?",
+            "opsi": [
+                "None",
+                "0",
+                "False"
+            ],
+            "jawaban": "None"
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi perintah yang mengembalikan hasil penjumlahan a dan b.",
+            "potongan": [
+                "return",
+                "a",
+                "+",
+                "b"
+            ],
+            "jawaban": [
+                "return",
+                "a",
+                "+",
+                "b"
+            ]
+        }
+    ],
+    "judul_kasus": "Kasir",
+    "skenario_kasus": "Sebuah kasir menghitung total pembayaran. Buat fungsi total(harga, jumlah=1) yang mengembalikan harga dikali jumlah (pakai return). Jika jumlah tidak diisi saat dipanggil, anggap pembelian 1 barang.",
+    "awal": [
+        "def total(harga, jumlah=1):\n    pass",
+        ""
+    ],
+    "kode_solusi": [
+        "def total(harga, jumlah=1):",
+        "    return harga * jumlah"
+    ],
+    "daftar_objektif": [
+        {
+            "label": "total(harga, jumlah) = harga x jumlah",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "total(5, 3)",
+                    "harapan": 15
+                },
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "total(2, 4)",
+                    "harapan": 8
+                }
+            ]
+        },
+        {
+            "label": "Tanpa jumlah, dianggap 1 barang",
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "ekspresi": "total(7)",
+                    "harapan": 7
+                }
+            ]
+        }
+    ],
+    "id": "1010_ujian",
+    "contoh": {
+        "data": [
+            "print(total(5000, 3))",
+            "print(total(5000))"
+        ],
+        "keluaran": [
+            "15000",
+            "5000"
+        ],
+        "panggil": true
+    }
+}
