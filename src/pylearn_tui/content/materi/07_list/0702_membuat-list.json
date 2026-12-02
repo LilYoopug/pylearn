@@ -1,0 +1,83 @@
+{
+  "id": "0702_membuat-list",
+  "ringkasan": "List dibuat dengan kurung siku, list(), range(), atau dengan mengulang; tiap cara cocok untuk kebutuhan berbeda.",
+  "tag": [
+    "membuat list",
+    "list()",
+    "range"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Beberapa cara membuat list",
+      "isi": "Cara paling umum adalah menulis isinya langsung. Tetapi ada cara lain yang lebih cepat bila datanya berpola."
+    },
+    {
+      "judul": "2. Menulis isi langsung",
+      "isi": "Cocok saat datanya sedikit dan sudah diketahui.",
+      "kode": [
+        "hari = [\"Senin\", \"Selasa\", \"Rabu\"]",
+        "suhu = [29.5, 30.1, 28.7]",
+        "print(hari)",
+        "print(suhu)"
+      ]
+    },
+    {
+      "judul": "3. list() dan range()",
+      "isi": "list() mengubah sesuatu yang bisa diulang menjadi list. Dengan range(), kamu mendapat deretan angka tanpa mengetik satu per satu.",
+      "butir": [
+        {
+          "label": "list(\"abc\")",
+          "contoh": "[\"a\", \"b\", \"c\"]",
+          "deskripsi": "String dipecah per karakter."
+        },
+        {
+          "label": "list(range(5))",
+          "contoh": "[0, 1, 2, 3, 4]",
+          "deskripsi": "Mulai 0, akhir tidak ikut."
+        },
+        {
+          "label": "list(range(1, 6))",
+          "contoh": "[1, 2, 3, 4, 5]",
+          "deskripsi": "Mulai dari 1."
+        },
+        {
+          "label": "list(range(0, 10, 2))",
+          "contoh": "[0, 2, 4, 6, 8]",
+          "deskripsi": "Langkah 2."
+        }
+      ],
+      "kode": [
+        "print(list(\"abc\"))",
+        "print(list(range(5)))",
+        "print(list(range(1, 6)))",
+        "print(list(range(0, 10, 2)))"
+      ]
+    },
+    {
+      "judul": "4. Mengulang dan menggabung",
+      "isi": "Operator * mengulang isi list, dan + menggabung dua list menjadi satu.",
+      "kode": [
+        "nol = [0] * 5",
+        "a = [1, 2]",
+        "b = [3, 4]",
+        "print(nol)",
+        "print(a + b)"
+      ]
+    },
+    {
+      "judul": "5. Contoh: papan skor awal",
+      "isi": "Sebuah game 4 pemain mulai dengan skor 0 untuk semua.",
+      "kode": [
+        "skor = [0] * 4",
+        "print(skor)"
+      ],
+      "jebakan": "list(5) menghasilkan TypeError. Untuk deretan angka tulis list(range(5))."
+    }
+  ],
+  "area_coba": [
+    "genap = list(range(0, 11, 2))",
+    "print(genap)",
+    "print([1, 2] + [3])",
+    "print([\"-\"] * 3)"
+  ]
+}

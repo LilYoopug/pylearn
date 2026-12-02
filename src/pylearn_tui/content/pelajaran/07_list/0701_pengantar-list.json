@@ -1,0 +1,135 @@
+{
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Apa itu list?",
+      "isi": "List menyimpan banyak nilai berurutan dalam satu variabel, ditulis di dalam kurung siku, misalnya [1, 2, 3].",
+      "kode": [
+        "buah = [\"apel\", \"jeruk\"]",
+        "print(buah)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "len()",
+      "isi": "len() menghitung jumlah item di dalam list.",
+      "kode": [
+        "a = [4, 5, 6]",
+        "print(len(a))"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai dari len([7, 8, 9])?",
+      "opsi": [
+        "3",
+        "24",
+        "2"
+      ],
+      "jawaban": "3",
+      "penjelasan": "Ada tiga item."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi tanda kurung pembuka agar kode berikut membuat sebuah list.",
+      "kode": [
+        "n = ___1, 2]",
+        "print(n)"
+      ],
+      "opsi": [
+        "[",
+        "(",
+        "{",
+        "<"
+      ],
+      "jawaban": "[",
+      "penjelasan": "List memakai kurung siku."
+    },
+    {
+      "jenis": "study",
+      "judul": "Loop list",
+      "isi": "for mengambil item list satu per satu: for b in barang:",
+      "kode": [
+        "for x in [1, 2]:",
+        "    print(x)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi satu baris yang membuat list x berisi angka 1.",
+      "potongan": [
+        "x",
+        "=",
+        "[",
+        "1",
+        "]",
+        "("
+      ],
+      "jawaban": [
+        "x",
+        "=",
+        "[",
+        "1",
+        "]"
+      ],
+      "penjelasan": "List memakai [ ]."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel barang sudah berisi list nama barang. Gunakan for untuk menampilkan setiap item di dalamnya dengan print(), satu item per baris.",
+      "tujuan": "Contoh: jika barang = [\"buku\", \"pena\"], output yang diharapkan adalah buku lalu pena.",
+      "data": [
+        "barang = [\"buku\", \"pena\"]"
+      ],
+      "awal": [
+        "# Pakai for"
+      ],
+      "kode_solusi": [
+        "for b in barang:",
+        "    print(b)"
+      ],
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "keluaran": [
+            "buku",
+            "pena"
+          ]
+        },
+        {
+          "jenis": "testcase",
+          "variabel": {
+            "barang": [
+              "tas"
+            ]
+          },
+          "keluaran": [
+            "tas"
+          ]
+        },
+        {
+          "jenis": "sintaks",
+          "salah_satu": [
+            "for"
+          ]
+        }
+      ],
+      "penjelasan": "for b in barang: mengambil tiap item ke variabel b, lalu print(b) menampilkannya.",
+      "contoh": {
+        "data": [
+          "barang = [\"sapu\", \"kain\", \"ember\"]"
+        ],
+        "keluaran": [
+          "sapu",
+          "kain",
+          "ember"
+        ]
+      }
+    }
+  ],
+  "id": "0701_pengantar-list"
+}

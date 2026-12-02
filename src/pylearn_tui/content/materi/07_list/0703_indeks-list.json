@@ -1,0 +1,75 @@
+{
+  "id": "0703_indeks-list",
+  "ringkasan": "Elemen list diakses dengan indeks mulai dari 0, indeks negatif dari belakang; indeks di luar batas menimbulkan IndexError.",
+  "tag": [
+    "indeks list",
+    "akses",
+    "IndexError"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Sama seperti string",
+      "isi": "Kalau kamu sudah paham indeks pada string, kamu sudah hampir paham indeks pada list. Bedanya, yang diambil adalah satu item utuh, bukan satu karakter."
+    },
+    {
+      "judul": "2. Mengambil satu item",
+      "isi": "Tulis nama list lalu nomor indeks dalam kurung siku.",
+      "kode": [
+        "antrean = [\"Rina\", \"Budi\", \"Dina\", \"Eko\"]",
+        "print(antrean[0])",
+        "print(antrean[2])",
+        "print(antrean[-1])",
+        "print(antrean[-2])"
+      ]
+    },
+    {
+      "judul": "3. Rumus indeks terakhir",
+      "isi": "Item terakhir ada di indeks len(list) - 1. Cara singkatnya adalah indeks -1.",
+      "butir": [
+        {
+          "label": "list[0]",
+          "contoh": "pertama",
+          "deskripsi": "Selalu ada kalau list tidak kosong."
+        },
+        {
+          "label": "list[-1]",
+          "contoh": "terakhir",
+          "deskripsi": "Tanpa menghitung panjang."
+        },
+        {
+          "label": "list[len(list) - 1]",
+          "contoh": "terakhir",
+          "deskripsi": "Cara panjang yang setara."
+        }
+      ]
+    },
+    {
+      "judul": "4. Item dalam kalkulasi",
+      "isi": "Hasil akses adalah nilai biasa, jadi bisa langsung dipakai menghitung.",
+      "kode": [
+        "nilai = [80, 70, 90]",
+        "rata = (nilai[0] + nilai[1] + nilai[2]) / 3",
+        "print(round(rata, 1))",
+        "print(nilai[-1] - nilai[0])"
+      ]
+    },
+    {
+      "judul": "5. Di luar batas",
+      "isi": "Mengambil indeks yang tidak ada menghentikan program dengan IndexError. Cek panjang dulu kalau isi list tidak pasti.",
+      "kode": [
+        "data = [10, 20]",
+        "if len(data) > 2:",
+        "    print(data[2])",
+        "else:",
+        "    print(\"Item ketiga tidak ada\")"
+      ],
+      "jebakan": "list kosong tidak punya item pertama: [][0] menghasilkan IndexError."
+    }
+  ],
+  "area_coba": [
+    "hari = [\"Sen\", \"Sel\", \"Rab\", \"Kam\"]",
+    "print(hari[0])",
+    "print(hari[-1])",
+    "print(hari[len(hari) - 2])"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "1003_memanggil",
+  "ringkasan": "Fungsi dipanggil dengan nama dan kurung; kamu bisa memanggilnya berkali-kali, dari mana saja setelah didefinisikan.",
+  "tag": [
+    "memanggil fungsi",
+    "alur eksekusi",
+    "call"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Memanggil = menjalankan",
+      "isi": "Tulis nama fungsi diikuti kurung. Tanpa kurung, fungsi hanya disebut, tidak dijalankan.",
+      "kode": [
+        "def halo():",
+        "    print(\"Halo!\")",
+        "",
+        "halo()",
+        "halo"
+      ]
+    },
+    {
+      "judul": "2. Alur eksekusi",
+      "isi": "Saat fungsi dipanggil, Python melompat ke badan fungsi, menjalankannya sampai selesai, lalu kembali ke baris setelah pemanggilan.",
+      "kode": [
+        "def langkah():",
+        "    print(\"  di dalam fungsi\")",
+        "",
+        "print(\"mulai\")",
+        "langkah()",
+        "print(\"selesai\")"
+      ]
+    },
+    {
+      "judul": "3. Dipanggil berulang",
+      "isi": "Itulah gunanya fungsi: satu definisi, banyak pemanggilan, termasuk dari dalam loop.",
+      "kode": [
+        "def bunyi():",
+        "    print(\"ting!\")",
+        "",
+        "for _ in range(3):",
+        "    bunyi()"
+      ]
+    },
+    {
+      "judul": "4. Fungsi memanggil fungsi",
+      "isi": "Fungsi boleh memanggil fungsi lain, sehingga pekerjaan besar dipecah menjadi tugas kecil.",
+      "kode": [
+        "def buka():",
+        "    print(\"Selamat datang\")",
+        "",
+        "def tutup():",
+        "    print(\"Sampai jumpa\")",
+        "",
+        "def sesi():",
+        "    buka()",
+        "    tutup()",
+        "",
+        "sesi()"
+      ]
+    },
+    {
+      "judul": "5. Urutan penting",
+      "isi": "Fungsi harus sudah didefinisikan saat dipanggil, tetapi fungsi A boleh memanggil fungsi B yang didefinisikan sesudahnya, selama B sudah ada saat A dijalankan.",
+      "butir": [
+        {
+          "label": "halo()",
+          "contoh": "menjalankan",
+          "deskripsi": "Dengan kurung."
+        },
+        {
+          "label": "halo",
+          "contoh": "hanya menyebut fungsi",
+          "deskripsi": "Tanpa kurung, tidak berjalan."
+        }
+      ],
+      "jebakan": "Menulis halo tanpa kurung tidak menjalankan fungsi dan tidak error, sehingga mudah terlewat."
+    }
+  ],
+  "area_coba": [
+    "def ping():",
+    "    print(\"ping\")",
+    "",
+    "ping()",
+    "ping()",
+    "print(\"selesai\")"
+  ]
+}

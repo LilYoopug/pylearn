@@ -1,0 +1,67 @@
+{
+  "jenis": "studio",
+  "judul": "Statistik",
+  "paragraf_belajar": [
+    "sum() menjumlahkan item, max() mencari yang terbesar, len() menghitung banyaknya. Rata-rata = sum(data) / len(data)."
+  ],
+  "poin": [
+    "max(data) = nilai tertinggi",
+    "sum(data) / len(data) = rata-rata"
+  ],
+  "teks_misi": "Variabel data berisi list nilai siswa. Dengan print(), tampilkan nilai tertinggi (max) pada baris pertama, lalu nilai rata-rata (jumlah dibagi banyaknya) pada baris kedua.",
+  "kode_contoh": [
+    "a = [2, 4]",
+    "print(sum(a))"
+  ],
+  "catatan_misi": "Contoh: jika data = [60, 90, 75], output yang diharapkan adalah 90 lalu 75.0.",
+  "data": [
+    "data = [60, 90, 75]"
+  ],
+  "awal": [
+    "# max, lalu rata-rata"
+  ],
+  "teks_petunjuk": "Baris 1: max(data). Baris 2: sum(data) / len(data).",
+  "kode_solusi": [
+    "print(max(data))",
+    "print(sum(data) / len(data))"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "90",
+        "75.0"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "data": [
+          2,
+          4
+        ]
+      },
+      "keluaran": [
+        "4",
+        "3.0"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:max"
+      ]
+    }
+  ],
+  "pesan_sukses": "Statistiknya tepat!",
+  "id": "0708_fungsi-list",
+  "contoh": {
+    "data": [
+      "data = [50, 70, 100, 80]"
+    ],
+    "keluaran": [
+      "100",
+      "75.0"
+    ]
+  }
+}

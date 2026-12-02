@@ -1,0 +1,89 @@
+{
+  "id": "1008_scope",
+  "ringkasan": "Variabel lokal hanya hidup di dalam fungsi, variabel global hidup di seluruh program; aturan pencarian nama disebut LEGB.",
+  "tag": [
+    "scope",
+    "lokal",
+    "global"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Ruang lingkup variabel",
+      "isi": "Variabel punya wilayah berlaku. Variabel yang dibuat di dalam fungsi disebut lokal dan lenyap saat fungsi selesai."
+    },
+    {
+      "judul": "2. Lokal tidak terlihat dari luar",
+      "isi": "Mengakses variabel lokal di luar fungsinya menghasilkan NameError.",
+      "kode": [
+        "def f():",
+        "    sementara = 1",
+        "    return sementara",
+        "",
+        "print(f())"
+      ]
+    },
+    {
+      "judul": "3. Global bisa dibaca di dalam",
+      "isi": "Variabel yang dibuat di luar fungsi boleh dibaca dari dalam fungsi.",
+      "kode": [
+        "pajak = 10",
+        "",
+        "def harga_akhir(harga):",
+        "    return harga + harga * pajak // 100",
+        "",
+        "print(harga_akhir(50000))"
+      ]
+    },
+    {
+      "judul": "4. Menetapkan membuat variabel lokal baru",
+      "isi": "Menetapkan nilai ke nama yang sama di dalam fungsi membuat variabel lokal baru, bukan mengubah yang global.",
+      "kode": [
+        "skor = 0",
+        "",
+        "def ubah():",
+        "    skor = 99",
+        "    return skor",
+        "",
+        "print(ubah())",
+        "print(skor)"
+      ]
+    },
+    {
+      "judul": "5. global dan alternatifnya",
+      "isi": "Kata kunci global memaksa fungsi mengubah variabel global. Cara lebih sehat: terima lewat parameter, kembalikan lewat return.",
+      "butir": [
+        {
+          "label": "global x",
+          "contoh": "ubah x di luar",
+          "deskripsi": "Sebaiknya dihindari."
+        },
+        {
+          "label": "parameter + return",
+          "contoh": "aliran data jelas",
+          "deskripsi": "Lebih mudah dilacak."
+        }
+      ],
+      "kode": [
+        "hitung = 0",
+        "",
+        "def tambah():",
+        "    global hitung",
+        "    hitung += 1",
+        "",
+        "tambah()",
+        "tambah()",
+        "print(hitung)"
+      ],
+      "jebakan": "Membaca lalu menetapkan variabel global dalam fungsi tanpa kata global menghasilkan UnboundLocalError."
+    }
+  ],
+  "area_coba": [
+    "x = 5",
+    "",
+    "def f():",
+    "    x = 10",
+    "    return x",
+    "",
+    "print(f(), x)"
+  ]
+}

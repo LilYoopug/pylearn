@@ -1,0 +1,78 @@
+{
+  "id": "0909_dictionary-bersarang",
+  "ringkasan": "Dictionary bersarang menyimpan dictionary di dalam dictionary; dictionary comprehension membangun dictionary dalam satu baris.",
+  "tag": [
+    "bersarang",
+    "comprehension",
+    "struktur data"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Data berlapis",
+      "isi": "Data dunia nyata jarang datar. Satu kelas punya banyak siswa, tiap siswa punya beberapa nilai. Dictionary bisa berada di dalam dictionary."
+    },
+    {
+      "judul": "2. Mengakses berlapis",
+      "isi": "Gunakan kurung siku berturut-turut, dari lapisan luar ke dalam.",
+      "kode": [
+        "kelas = {",
+        "    \"Rina\": {\"umur\": 17, \"nilai\": 90},",
+        "    \"Budi\": {\"umur\": 18, \"nilai\": 80},",
+        "}",
+        "print(kelas[\"Rina\"][\"nilai\"])",
+        "print(kelas[\"Budi\"][\"umur\"])"
+      ]
+    },
+    {
+      "judul": "3. Mengubah dan menambah di dalam",
+      "isi": "Perlakukan lapisan dalam seperti dictionary biasa.",
+      "kode": [
+        "siswa = {\"Rina\": {\"nilai\": 90}}",
+        "siswa[\"Rina\"][\"nilai\"] += 5",
+        "siswa[\"Budi\"] = {\"nilai\": 70}",
+        "print(siswa)"
+      ]
+    },
+    {
+      "judul": "4. Dictionary comprehension",
+      "isi": "Bentuk singkat: {kunci: nilai for item in sumber}. Bisa diberi if untuk menyaring.",
+      "butir": [
+        {
+          "label": "{n: n * n for n in data}",
+          "contoh": "kunci dan kuadratnya",
+          "deskripsi": "Satu baris."
+        },
+        {
+          "label": "{k: v for k, v in d.items() if v > 5}",
+          "contoh": "saring",
+          "deskripsi": "Hanya yang lolos."
+        },
+        {
+          "label": "{v: k for k, v in d.items()}",
+          "contoh": "balik kunci dan nilai",
+          "deskripsi": "Pastikan nilainya unik."
+        }
+      ],
+      "kode": [
+        "print({n: n * n for n in range(1, 5)})",
+        "harga = {\"a\": 3, \"b\": 9}",
+        "print({k: v for k, v in harga.items() if v > 5})"
+      ]
+    },
+    {
+      "judul": "5. Ringkasan lewat nilai bersarang",
+      "isi": "Hitung rata-rata nilai dari dictionary bersarang.",
+      "kode": [
+        "kelas = {\"Rina\": {\"nilai\": 90}, \"Budi\": {\"nilai\": 70}}",
+        "total = sum(s[\"nilai\"] for s in kelas.values())",
+        "print(total / len(kelas))"
+      ],
+      "jebakan": "Salinan dangkal dengan copy() tidak menyalin lapisan dalam; mengubah lapisan dalam terlihat di dua dictionary."
+    }
+  ],
+  "area_coba": [
+    "d = {\"a\": {\"x\": 1}, \"b\": {\"x\": 2}}",
+    "print(d[\"b\"][\"x\"])",
+    "print({k: v[\"x\"] * 10 for k, v in d.items()})"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "0903_akses-dan-get",
+  "ringkasan": "Nilai dalam dictionary diambil dengan d[kunci] atau d.get(kunci); get aman bila kunci mungkin tidak ada.",
+  "tag": [
+    "akses",
+    "get",
+    "KeyError"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Mengambil dengan kunci",
+      "isi": "Tulis kunci dalam kurung siku. Hasilnya nilai yang tersimpan.",
+      "kode": [
+        "hp = {\"merek\": \"Zeta\", \"ram\": 8, \"baterai\": 5000}",
+        "print(hp[\"merek\"])",
+        "print(hp[\"ram\"] * 2)"
+      ]
+    },
+    {
+      "judul": "2. KeyError",
+      "isi": "Kunci yang tidak ada menghentikan program. Kunci bersifat sensitif huruf besar-kecil, jadi \"Ram\" berbeda dari \"ram\".",
+      "kode": [
+        "hp = {\"ram\": 8}",
+        "try:",
+        "    print(hp[\"Ram\"])",
+        "except KeyError:",
+        "    print(\"Kunci tidak ada\")"
+      ]
+    },
+    {
+      "judul": "3. get: akses yang aman",
+      "isi": "get mengembalikan None bila kunci tidak ada, atau nilai default yang kamu beri.",
+      "butir": [
+        {
+          "label": "d[k]",
+          "contoh": "nilai k",
+          "deskripsi": "KeyError bila tidak ada."
+        },
+        {
+          "label": "d.get(k)",
+          "contoh": "nilai k atau None",
+          "deskripsi": "Tidak error."
+        },
+        {
+          "label": "d.get(k, x)",
+          "contoh": "nilai k atau x",
+          "deskripsi": "Nilai cadangan."
+        }
+      ],
+      "kode": [
+        "profil = {\"nama\": \"Rina\"}",
+        "print(profil.get(\"nama\"))",
+        "print(profil.get(\"umur\"))",
+        "print(profil.get(\"umur\", 0))"
+      ]
+    },
+    {
+      "judul": "4. Mengecek kunci dengan in",
+      "isi": "in memeriksa kunci, bukan nilai.",
+      "kode": [
+        "stok = {\"apel\": 5}",
+        "print(\"apel\" in stok)",
+        "print(5 in stok)"
+      ]
+    },
+    {
+      "judul": "5. Contoh: harga dengan cadangan",
+      "isi": "Menu yang tidak terdaftar tidak membuat aplikasi mogok.",
+      "kode": [
+        "menu = {\"kopi\": 12000, \"teh\": 8000}",
+        "pesan = \"jus\"",
+        "harga = menu.get(pesan, 0)",
+        "print(f\"Harga {pesan}: {harga}\")"
+      ],
+      "jebakan": "5 in stok memeriksa kunci. Untuk memeriksa nilai pakai 5 in stok.values()."
+    }
+  ],
+  "area_coba": [
+    "d = {\"a\": 1, \"b\": 2}",
+    "print(d[\"a\"])",
+    "print(d.get(\"z\", \"tidak ada\"))",
+    "print(\"b\" in d)"
+  ]
+}

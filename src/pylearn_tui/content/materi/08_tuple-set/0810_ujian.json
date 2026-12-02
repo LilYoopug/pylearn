@@ -1,0 +1,99 @@
+{
+  "id": "0810_ujian",
+  "ringkasan": "Rangkuman Unit 8: tuple untuk data tetap berurutan, set untuk nilai unik, serta operasi himpunan.",
+  "tag": [
+    "rangkuman",
+    "ujian",
+    "unit 8"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Tuple",
+      "isi": "Berurutan dan tetap. Satu elemen perlu koma: (5,).",
+      "kode": [
+        "t = (1, 2, 3)",
+        "print(t[0], t[-1], t[1:])"
+      ]
+    },
+    {
+      "judul": "2. Unpacking",
+      "isi": "Dituang ke variabel dengan jumlah sama; * menampung sisa. Menukar: a, b = b, a.",
+      "kode": [
+        "a, *b = (1, 2, 3)",
+        "print(a, b)"
+      ]
+    },
+    {
+      "judul": "3. Set",
+      "isi": "Unik, tanpa urutan, tanpa indeks. Set kosong: set().",
+      "kode": [
+        "print(len(set([1, 1, 2])))"
+      ]
+    },
+    {
+      "judul": "4. Mengubah set",
+      "isi": "add, update, remove (error bila tidak ada), discard (aman).",
+      "kode": [
+        "s = {1}",
+        "s.add(2)",
+        "s.discard(9)",
+        "print(sorted(s))"
+      ]
+    },
+    {
+      "judul": "5. Operasi himpunan",
+      "isi": "| gabungan, & irisan, - selisih, ^ salah satu saja.",
+      "kode": [
+        "a, b = {1, 2}, {2, 3}",
+        "print(sorted(a | b), a & b, a - b, sorted(a ^ b))"
+      ]
+    },
+    {
+      "judul": "6. Frozenset",
+      "isi": "Set yang tidak bisa diubah; boleh menjadi elemen set lain.",
+      "kode": [
+        "print(frozenset([1]) in {frozenset([1])})"
+      ]
+    },
+    {
+      "judul": "7. Kesalahan umum satu unit",
+      "isi": "Cek daftar ini bila tuple atau set tidak berperilaku seperti dugaanmu.",
+      "butir": [
+        {
+          "label": "(5)",
+          "contoh": "bukan tuple",
+          "deskripsi": "Tulis (5,)."
+        },
+        {
+          "label": "t[0] = 1",
+          "contoh": "TypeError",
+          "deskripsi": "Tuple tidak bisa diubah."
+        },
+        {
+          "label": "{}",
+          "contoh": "dictionary",
+          "deskripsi": "Set kosong: set()."
+        },
+        {
+          "label": "s[0]",
+          "contoh": "TypeError",
+          "deskripsi": "Set tidak punya indeks."
+        },
+        {
+          "label": "s.remove(x)",
+          "contoh": "KeyError",
+          "deskripsi": "Pakai discard bila ragu."
+        }
+      ],
+      "jebakan": "Mengira urutan elemen set selalu sama dengan urutan saat dibuat."
+    }
+  ],
+  "area_coba": [
+    "# Latihan rangkuman Unit 8",
+    "a = {1, 2, 3}",
+    "b = {3, 4}",
+    "print(sorted(a | b))",
+    "x, y = (10, 20)",
+    "print(x + y)"
+  ]
+}

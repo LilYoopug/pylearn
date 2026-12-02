@@ -1,0 +1,83 @@
+{
+  "id": "0705_menambah-item",
+  "ringkasan": "append, insert, dan extend menambah item ke list; masing-masing menaruhnya di posisi berbeda.",
+  "tag": [
+    "append",
+    "insert",
+    "extend"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. List tumbuh seiring waktu",
+      "isi": "Keranjang belanja bertambah setiap kali kamu menekan tombol tambah. List mendukung ini karena isinya boleh diubah."
+    },
+    {
+      "judul": "2. append: tambah di ujung",
+      "isi": "append menambahkan satu item di akhir. Method ini mengubah list langsung dan tidak mengembalikan apa-apa.",
+      "kode": [
+        "keranjang = [\"buku\"]",
+        "keranjang.append(\"pensil\")",
+        "keranjang.append(\"penghapus\")",
+        "print(keranjang)"
+      ]
+    },
+    {
+      "judul": "3. insert: tambah di posisi tertentu",
+      "isi": "insert(indeks, nilai) menyelipkan item di posisi yang diminta, dan item lain bergeser ke belakang.",
+      "kode": [
+        "antrean = [\"Rina\", \"Budi\"]",
+        "antrean.insert(0, \"Dina\")",
+        "print(antrean)",
+        "antrean.insert(2, \"Eko\")",
+        "print(antrean)"
+      ]
+    },
+    {
+      "judul": "4. extend: tambah banyak sekaligus",
+      "isi": "extend menambahkan semua isi list lain satu per satu. Hasilnya mirip +, tetapi mengubah list yang sama.",
+      "butir": [
+        {
+          "label": "append(x)",
+          "contoh": "tambah satu item",
+          "deskripsi": "Jika x list, jadi item bersarang."
+        },
+        {
+          "label": "extend(xs)",
+          "contoh": "tambah semua isi xs",
+          "deskripsi": "Isi ikut menyebar."
+        },
+        {
+          "label": "insert(i, x)",
+          "contoh": "sisip di indeks i",
+          "deskripsi": "Item lain bergeser."
+        }
+      ],
+      "kode": [
+        "a = [1, 2]",
+        "a.append([3, 4])",
+        "print(a)",
+        "b = [1, 2]",
+        "b.extend([3, 4])",
+        "print(b)"
+      ]
+    },
+    {
+      "judul": "5. Mengumpulkan hasil",
+      "isi": "Pola paling sering: mulai dari list kosong lalu append di dalam loop.",
+      "kode": [
+        "kuadrat = []",
+        "for n in range(1, 6):",
+        "    kuadrat.append(n * n)",
+        "print(kuadrat)"
+      ],
+      "jebakan": "hasil = daftar.append(5) membuat hasil bernilai None, karena append tidak mengembalikan list."
+    }
+  ],
+  "area_coba": [
+    "tugas = [\"cuci baju\"]",
+    "tugas.append(\"masak\")",
+    "tugas.insert(0, \"bangun\")",
+    "tugas.extend([\"tidur\", \"mimpi\"])",
+    "print(tugas)"
+  ]
+}

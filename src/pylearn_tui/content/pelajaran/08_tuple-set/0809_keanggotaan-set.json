@@ -1,0 +1,64 @@
+{
+  "jenis": "studio",
+  "judul": "Cek Akses",
+  "paragraf_belajar": [
+    "Operator in pada set memeriksa apakah sebuah nilai ada di dalamnya, dengan cepat."
+  ],
+  "poin": [
+    "Bentuk: if nama in blokir:",
+    "Hasil in adalah True atau False."
+  ],
+  "teks_misi": "Variabel blokir berisi set nama yang dilarang masuk, dan nama berisi nama pengunjung. Gunakan if dengan operator in: jika nama ada di dalam blokir, tampilkan Ditolak; jika tidak, tampilkan Masuk (dengan print()).",
+  "kode_contoh": [
+    "print(2 in {1, 2})"
+  ],
+  "catatan_misi": "Contoh: jika blokir = {\"x\", \"y\"} dan nama = \"x\", output yang diharapkan adalah Ditolak.",
+  "data": [
+    "blokir = {\"x\", \"y\"}",
+    "nama = \"x\""
+  ],
+  "awal": [
+    "# if dan in"
+  ],
+  "teks_petunjuk": "if nama in blokir: print(\"Ditolak\"), lalu else: print(\"Masuk\").",
+  "kode_solusi": [
+    "if nama in blokir:",
+    "    print(\"Ditolak\")",
+    "else:",
+    "    print(\"Masuk\")"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "Ditolak"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "nama": "ani"
+      },
+      "keluaran": [
+        "Masuk"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "if"
+      ]
+    }
+  ],
+  "pesan_sukses": "Pemeriksaan aksesnya benar!",
+  "id": "0809_keanggotaan-set",
+  "contoh": {
+    "data": [
+      "blokir = {\"spam\", \"bot\"}",
+      "nama = \"rina\""
+    ],
+    "keluaran": [
+      "Masuk"
+    ]
+  }
+}

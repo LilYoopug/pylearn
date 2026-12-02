@@ -1,0 +1,88 @@
+{
+  "id": "0808_operasi-himpunan",
+  "ringkasan": "Operasi himpunan union, intersection, difference, dan symmetric difference membandingkan dua set dengan cepat.",
+  "tag": [
+    "union",
+    "intersection",
+    "difference"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Membandingkan dua kelompok",
+      "isi": "Siapa saja yang ikut dua ekskul sekaligus? Siapa yang hanya ikut satu? Set menjawab pertanyaan seperti ini dengan satu operator."
+    },
+    {
+      "judul": "2. Empat operasi utama",
+      "isi": "Masing-masing punya operator simbol dan nama method.",
+      "butir": [
+        {
+          "label": "a | b",
+          "contoh": "union",
+          "deskripsi": "Gabungan keduanya."
+        },
+        {
+          "label": "a & b",
+          "contoh": "intersection",
+          "deskripsi": "Yang ada di keduanya."
+        },
+        {
+          "label": "a - b",
+          "contoh": "difference",
+          "deskripsi": "Ada di a, tidak di b."
+        },
+        {
+          "label": "a ^ b",
+          "contoh": "symmetric difference",
+          "deskripsi": "Ada di salah satu, bukan keduanya."
+        }
+      ],
+      "kode": [
+        "a = {\"Rina\", \"Budi\", \"Dina\"}",
+        "b = {\"Budi\", \"Eko\"}",
+        "print(sorted(a | b))",
+        "print(sorted(a & b))",
+        "print(sorted(a - b))",
+        "print(sorted(a ^ b))"
+      ]
+    },
+    {
+      "judul": "3. Contoh: dua ekskul",
+      "isi": "Pertanyaan nyata dijawab langsung.",
+      "kode": [
+        "futsal = {\"Rina\", \"Budi\", \"Dina\"}",
+        "musik = {\"Budi\", \"Eko\", \"Dina\"}",
+        "print(\"Ikut keduanya:\", sorted(futsal & musik))",
+        "print(\"Hanya futsal:\", sorted(futsal - musik))"
+      ]
+    },
+    {
+      "judul": "4. Subset dan superset",
+      "isi": "issubset memeriksa apakah semua anggota ada di set lain. isdisjoint memeriksa apakah dua set tidak punya irisan.",
+      "kode": [
+        "kecil = {1, 2}",
+        "besar = {1, 2, 3}",
+        "print(kecil.issubset(besar))",
+        "print(besar.issuperset(kecil))",
+        "print({1}.isdisjoint({2}))"
+      ]
+    },
+    {
+      "judul": "5. Operator tidak mengubah aslinya",
+      "isi": "a | b membuat set baru. Untuk mengubah a langsung, pakai a |= b atau method update.",
+      "kode": [
+        "a = {1}",
+        "b = {2}",
+        "c = a | b",
+        "print(a, c)"
+      ],
+      "jebakan": "a + b tidak berlaku untuk set dan menghasilkan TypeError. Pakai a | b."
+    }
+  ],
+  "area_coba": [
+    "a = {1, 2, 3}",
+    "b = {3, 4}",
+    "print(sorted(a | b))",
+    "print(a & b)",
+    "print(sorted(a - b))"
+  ]
+}

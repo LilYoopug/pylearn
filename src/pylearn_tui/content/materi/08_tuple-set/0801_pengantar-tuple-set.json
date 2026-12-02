@@ -1,0 +1,65 @@
+{
+  "id": "0801_pengantar-tuple-set",
+  "ringkasan": "Tuple adalah kumpulan data berurutan yang tidak bisa diubah, sedangkan set adalah kumpulan nilai unik tanpa urutan; keduanya melengkapi list.",
+  "tag": [
+    "tuple",
+    "set",
+    "koleksi"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dua koleksi baru",
+      "isi": "Kamu sudah kenal list. Python punya dua koleksi lain untuk kebutuhan khusus: tuple untuk data tetap, dan set untuk kumpulan nilai yang tidak boleh kembar."
+    },
+    {
+      "judul": "2. Tuple: data yang dikunci",
+      "isi": "Tuple ditulis dengan kurung biasa. Cocok untuk data yang tidak seharusnya berubah, seperti koordinat atau tanggal lahir.",
+      "kode": [
+        "koordinat = (-6.2, 106.8)",
+        "tanggal = (13, 12, 2026)",
+        "print(koordinat)",
+        "print(tanggal[2])"
+      ]
+    },
+    {
+      "judul": "3. Set: nilai unik",
+      "isi": "Set ditulis dengan kurung kurawal. Nilai yang sama otomatis hanya disimpan sekali, dan urutannya tidak dijamin.",
+      "kode": [
+        "hadir = {\"Rina\", \"Budi\", \"Rina\", \"Dina\"}",
+        "print(len(hadir))",
+        "print(\"Budi\" in hadir)"
+      ]
+    },
+    {
+      "judul": "4. Perbandingan cepat",
+      "isi": "Pilih koleksi sesuai sifat datanya.",
+      "butir": [
+        {
+          "label": "list",
+          "contoh": "berurutan, bisa diubah",
+          "deskripsi": "Daftar belanja."
+        },
+        {
+          "label": "tuple",
+          "contoh": "berurutan, tetap",
+          "deskripsi": "Koordinat, tanggal."
+        },
+        {
+          "label": "set",
+          "contoh": "unik, tanpa urutan",
+          "deskripsi": "Daftar peserta unik."
+        }
+      ]
+    },
+    {
+      "judul": "5. Kapan memilih yang mana",
+      "isi": "Tanya dirimu: apakah urutan penting? Apakah isinya akan berubah? Apakah duplikat harus dibuang? Jawabannya menuntunmu ke list, tuple, atau set.",
+      "jebakan": "{} kosong membuat dictionary, bukan set. Untuk set kosong tulis set()."
+    }
+  ],
+  "area_coba": [
+    "titik = (3, 4)",
+    "warna = {\"merah\", \"biru\", \"merah\"}",
+    "print(titik, len(warna))"
+  ]
+}

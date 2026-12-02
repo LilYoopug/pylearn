@@ -1,0 +1,56 @@
+{
+  "jenis": "studio",
+  "judul": "Kontak",
+  "paragraf_belajar": [
+    "Nilai dictionary bisa berupa dictionary lain. Ambil bertahap: data[\"ani\"][\"kota\"]."
+  ],
+  "poin": [
+    "Bentuk: data[siapa][\"kota\"]",
+    "Kunci pertama memilih orang, kunci kedua memilih datanya."
+  ],
+  "teks_misi": "Dictionary data menyimpan informasi tiap orang, dan setiap orang punya dictionary berisi kota. Variabel siapa berisi nama orang yang dicari. Tampilkan kota milik orang itu dengan print().",
+  "kode_contoh": [
+    "d = {\"a\": {\"b\": 1}}",
+    "print(d[\"a\"][\"b\"])"
+  ],
+  "catatan_misi": "Contoh: jika siapa = \"ani\", output yang diharapkan adalah Banjar.",
+  "data": [
+    "data = {\"ani\": {\"kota\": \"Banjar\"}, \"edo\": {\"kota\": \"Solo\"}}",
+    "siapa = \"ani\""
+  ],
+  "awal": [
+    "# Dua kunci"
+  ],
+  "teks_petunjuk": "Ambil bertahap: data[siapa][\"kota\"].",
+  "kode_solusi": [
+    "print(data[siapa][\"kota\"])"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "Banjar"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "siapa": "edo"
+      },
+      "keluaran": [
+        "Solo"
+      ]
+    }
+  ],
+  "pesan_sukses": "Kotanya ketemu!",
+  "id": "0909_dictionary-bersarang",
+  "contoh": {
+    "data": [
+      "data = {\"rina\": {\"kota\": \"Medan\"}, \"tono\": {\"kota\": \"Bali\"}}",
+      "siapa = \"tono\""
+    ],
+    "keluaran": [
+      "Bali"
+    ]
+  }
+}

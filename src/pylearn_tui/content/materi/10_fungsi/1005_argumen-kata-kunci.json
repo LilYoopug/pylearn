@@ -1,0 +1,81 @@
+{
+  "id": "1005_argumen-kata-kunci",
+  "ringkasan": "Argumen posisi dikirim sesuai urutan, argumen kata kunci dikirim dengan nama; keduanya bisa digabung dengan aturan tertentu.",
+  "tag": [
+    "argumen posisi",
+    "keyword argument",
+    "urutan"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dua cara mengirim",
+      "isi": "Saat memanggil, kamu bisa mengandalkan urutan, atau menyebut nama parameter secara jelas."
+    },
+    {
+      "judul": "2. Argumen posisi",
+      "isi": "Nilai pertama masuk parameter pertama, dan seterusnya. Tertukar urutan berarti tertukar makna.",
+      "kode": [
+        "def info(nama, umur):",
+        "    print(f\"{nama}, {umur} tahun\")",
+        "",
+        "info(\"Rina\", 17)",
+        "info(17, \"Rina\")"
+      ]
+    },
+    {
+      "judul": "3. Argumen kata kunci",
+      "isi": "Tulis nama=nilai. Urutan jadi bebas dan pemanggilan lebih mudah dibaca.",
+      "kode": [
+        "def info(nama, umur):",
+        "    print(f\"{nama}, {umur} tahun\")",
+        "",
+        "info(umur=17, nama=\"Rina\")"
+      ]
+    },
+    {
+      "judul": "4. Menggabungkan keduanya",
+      "isi": "Argumen posisi harus lebih dulu, baru argumen kata kunci.",
+      "butir": [
+        {
+          "label": "f(1, b=2)",
+          "contoh": "valid",
+          "deskripsi": "Posisi dulu."
+        },
+        {
+          "label": "f(a=1, 2)",
+          "contoh": "SyntaxError",
+          "deskripsi": "Kata kunci tidak boleh mendahului posisi."
+        },
+        {
+          "label": "f(1, a=1)",
+          "contoh": "TypeError",
+          "deskripsi": "Parameter a diberi dua kali."
+        }
+      ],
+      "kode": [
+        "def pesan(nama, isi):",
+        "    print(f\"Untuk {nama}: {isi}\")",
+        "",
+        "pesan(\"Rina\", isi=\"Selamat ulang tahun\")"
+      ]
+    },
+    {
+      "judul": "5. Kapan memakai kata kunci",
+      "isi": "Pakai bila fungsi punya banyak parameter atau nilainya tidak jelas dibaca, misalnya True dan False.",
+      "kode": [
+        "def kirim(tujuan, rahasia):",
+        "    print(tujuan, rahasia)",
+        "",
+        "kirim(\"Rina\", rahasia=True)"
+      ],
+      "jebakan": "Mengandalkan urutan tanpa melihat definisi mudah salah. Argumen kata kunci mengurangi risikonya."
+    }
+  ],
+  "area_coba": [
+    "def diskon(harga, persen):",
+    "    print(harga - harga * persen // 100)",
+    "",
+    "diskon(50000, 10)",
+    "diskon(persen=20, harga=100000)"
+  ]
+}

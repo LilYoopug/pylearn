@@ -1,0 +1,77 @@
+{
+  "id": "0905_mengubah-nilai",
+  "ringkasan": "Nilai diperbarui dengan menetapkan kunci yang sama; operator seperti += bekerja pada nilai di dalamnya.",
+  "tag": [
+    "update",
+    "mengubah nilai",
+    "+="
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Mengganti nilai",
+      "isi": "Menetapkan ke kunci yang sudah ada menimpa nilai lamanya.",
+      "kode": [
+        "stok = {\"apel\": 5, \"jeruk\": 3}",
+        "stok[\"apel\"] = 10",
+        "print(stok)"
+      ]
+    },
+    {
+      "judul": "2. Memperbarui berdasarkan nilai lama",
+      "isi": "+=, -=, dan operator lain bekerja langsung pada nilai di kunci itu.",
+      "kode": [
+        "saldo = {\"rina\": 50000}",
+        "saldo[\"rina\"] += 25000",
+        "saldo[\"rina\"] -= 10000",
+        "print(saldo)"
+      ]
+    },
+    {
+      "judul": "3. Mengubah semua nilai",
+      "isi": "Loop atas kunci, lalu tulis kembali ke kunci yang sama.",
+      "kode": [
+        "harga = {\"kopi\": 10000, \"teh\": 8000}",
+        "for k in harga:",
+        "    harga[k] = harga[k] * 11 // 10",
+        "print(harga)"
+      ]
+    },
+    {
+      "judul": "4. Nilai berupa list",
+      "isi": "Nilai boleh berupa list, jadi kamu bisa menambah item ke dalamnya.",
+      "kode": [
+        "kelas = {\"XI\": [\"Rina\"]}",
+        "kelas[\"XI\"].append(\"Budi\")",
+        "print(kelas)"
+      ]
+    },
+    {
+      "judul": "5. Perhatikan salah ketik",
+      "isi": "Salah ketik kunci tidak mengubah apa-apa; ia membuat pasangan baru.",
+      "butir": [
+        {
+          "label": "d[\"nama\"] = x",
+          "contoh": "mengubah",
+          "deskripsi": "Kunci sudah ada."
+        },
+        {
+          "label": "d[\"Nama\"] = x",
+          "contoh": "menambah baru",
+          "deskripsi": "Huruf besar berbeda."
+        }
+      ],
+      "kode": [
+        "d = {\"nama\": \"Rina\"}",
+        "d[\"Nama\"] = \"Budi\"",
+        "print(d)"
+      ],
+      "jebakan": "Menukar nilai dalam loop atas kunci lewat salinan bisa membingungkan. Ubah nilai lewat d[kunci], bukan lewat variabel loop."
+    }
+  ],
+  "area_coba": [
+    "skor = {\"a\": 10, \"b\": 20}",
+    "skor[\"a\"] += 5",
+    "skor[\"b\"] = 0",
+    "print(skor)"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "1010_ujian",
+  "ringkasan": "Rangkuman Unit 10: definisi, pemanggilan, parameter, return, default, scope, dan desain fungsi.",
+  "tag": [
+    "rangkuman",
+    "ujian",
+    "unit 10"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Definisi dan pemanggilan",
+      "isi": "def nama(parameter): lalu badan menjorok. Fungsi hanya berjalan saat dipanggil dengan kurung.",
+      "kode": [
+        "def halo(nama):",
+        "    print(\"Halo\", nama)",
+        "",
+        "halo(\"Rina\")"
+      ]
+    },
+    {
+      "judul": "2. Argumen",
+      "isi": "Posisi mengikuti urutan, kata kunci memakai nama. Posisi dulu baru kata kunci.",
+      "kode": [
+        "def f(a, b):",
+        "    return a - b",
+        "",
+        "print(f(5, 2), f(b=2, a=5))"
+      ]
+    },
+    {
+      "judul": "3. return",
+      "isi": "Mengirim nilai balik dan menghentikan fungsi. Tanpa return hasilnya None.",
+      "kode": [
+        "def f(x):",
+        "    if x > 0:",
+        "        return \"plus\"",
+        "    return \"bukan plus\"",
+        "",
+        "print(f(1), f(-1))"
+      ]
+    },
+    {
+      "judul": "4. Parameter default",
+      "isi": "Nilai cadangan di belakang parameter biasa. Hindari default berupa list.",
+      "kode": [
+        "def f(a, b=10):",
+        "    return a + b",
+        "",
+        "print(f(1), f(1, 2))"
+      ]
+    },
+    {
+      "judul": "5. Scope",
+      "isi": "Lokal hanya di dalam fungsi. Menetapkan nama membuat variabel lokal baru.",
+      "kode": [
+        "x = 1",
+        "",
+        "def f():",
+        "    x = 2",
+        "",
+        "f()",
+        "print(x)"
+      ]
+    },
+    {
+      "judul": "6. Desain",
+      "isi": "Satu tugas, nama kata kerja, docstring singkat. Kembalikan hasil, jangan hanya print.",
+      "kode": [
+        "def total(a, b):",
+        "    \"\"\"Jumlah dua angka.\"\"\"",
+        "    return a + b",
+        "",
+        "print(total(2, 3))"
+      ]
+    },
+    {
+      "judul": "7. Kesalahan umum satu unit",
+      "isi": "Cek daftar ini saat fungsimu aneh.",
+      "butir": [
+        {
+          "label": "lupa kurung",
+          "contoh": "fungsi tidak jalan",
+          "deskripsi": "Tulis f()."
+        },
+        {
+          "label": "print vs return",
+          "contoh": "hasil None",
+          "deskripsi": "Kembalikan nilai."
+        },
+        {
+          "label": "argumen kurang",
+          "contoh": "TypeError",
+          "deskripsi": "Samakan dengan parameter."
+        },
+        {
+          "label": "default list",
+          "contoh": "terbagi antar pemanggilan",
+          "deskripsi": "Pakai None."
+        },
+        {
+          "label": "var lokal di luar",
+          "contoh": "NameError",
+          "deskripsi": "Kembalikan lewat return."
+        }
+      ],
+      "jebakan": "Mengira variabel di dalam fungsi masih ada setelah fungsi selesai."
+    }
+  ],
+  "area_coba": [
+    "# Latihan rangkuman Unit 10",
+    "def total_belanja(harga, jumlah=1):",
+    "    return harga * jumlah",
+    "",
+    "print(total_belanja(15000))",
+    "print(total_belanja(15000, 3))"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "0908_loop-dictionary",
+  "ringkasan": "Loop atas dictionary memakai kunci secara bawaan; items() memberi kunci dan nilai sekaligus.",
+  "tag": [
+    "loop dictionary",
+    "items",
+    "enumerate"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Bawaan: kunci",
+      "isi": "for k in d mengambil kunci satu per satu. Dari kunci kamu bisa mengambil nilainya.",
+      "kode": [
+        "harga = {\"kopi\": 12000, \"teh\": 8000}",
+        "for menu in harga:",
+        "    print(menu, harga[menu])"
+      ]
+    },
+    {
+      "judul": "2. Loop dengan items",
+      "isi": "items memberi pasangan, dan kamu dapat membukanya langsung ke dua variabel. Ini cara paling rapi.",
+      "kode": [
+        "harga = {\"kopi\": 12000, \"teh\": 8000}",
+        "for menu, nilai in harga.items():",
+        "    print(f\"{menu}: Rp{nilai:,}\")"
+      ]
+    },
+    {
+      "judul": "3. Mengakumulasi",
+      "isi": "Loop dipakai untuk menjumlah, menghitung, atau menyaring.",
+      "kode": [
+        "stok = {\"apel\": 5, \"jeruk\": 0, \"mangga\": 3}",
+        "total = 0",
+        "for jumlah in stok.values():",
+        "    total += jumlah",
+        "print(total)"
+      ]
+    },
+    {
+      "judul": "4. Menyaring",
+      "isi": "Bangun dictionary baru berisi pasangan yang lolos syarat.",
+      "kode": [
+        "nilai = {\"Rina\": 90, \"Budi\": 55, \"Dina\": 72}",
+        "lulus = {}",
+        "for nama, n in nilai.items():",
+        "    if n >= 60:",
+        "        lulus[nama] = n",
+        "print(lulus)"
+      ]
+    },
+    {
+      "judul": "5. Nomor urut dengan enumerate",
+      "isi": "Gabungkan enumerate dan items untuk daftar bernomor.",
+      "kode": [
+        "menu = {\"nasi\": 10000, \"mie\": 8000}",
+        "for i, (nama, harga) in enumerate(menu.items(), 1):",
+        "    print(i, nama, harga)"
+      ],
+      "jebakan": "for a, b in d: hanya menerima dictionary yang kuncinya berisi dua elemen. Pakai d.items()."
+    }
+  ],
+  "area_coba": [
+    "nilai = {\"a\": 3, \"b\": 5}",
+    "for k, v in nilai.items():",
+    "    print(k, v * 2)"
+  ]
+}

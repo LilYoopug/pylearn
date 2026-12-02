@@ -1,0 +1,80 @@
+{
+  "id": "0802_membuat-tuple",
+  "ringkasan": "Tuple dibuat dengan kurung, atau tanpa kurung; tuple satu elemen butuh koma di belakang.",
+  "tag": [
+    "membuat tuple",
+    "tuple()",
+    "koma"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Bentuk dasar",
+      "isi": "Tulis nilai dipisah koma di dalam kurung. Isinya boleh campuran tipe.",
+      "kode": [
+        "siswa = (\"Rina\", 17, \"XI IPA\")",
+        "print(siswa)",
+        "print(type(siswa))"
+      ]
+    },
+    {
+      "judul": "2. Kurung boleh dilepas",
+      "isi": "Yang membentuk tuple sebenarnya adalah komanya. Kurung hanya memperjelas.",
+      "kode": [
+        "a = 1, 2, 3",
+        "print(a)",
+        "print(type(a))"
+      ]
+    },
+    {
+      "judul": "3. Tuple satu elemen",
+      "isi": "Satu nilai dalam kurung tanpa koma hanyalah nilai biasa. Tambahkan koma untuk membuat tuple.",
+      "butir": [
+        {
+          "label": "(5)",
+          "contoh": "bilangan 5",
+          "deskripsi": "Kurung hanya pengelompok."
+        },
+        {
+          "label": "(5,)",
+          "contoh": "tuple satu elemen",
+          "deskripsi": "Koma yang penting."
+        },
+        {
+          "label": "()",
+          "contoh": "tuple kosong",
+          "deskripsi": "Boleh dibuat."
+        }
+      ],
+      "kode": [
+        "print(type((5)))",
+        "print(type((5,)))",
+        "print(len(()))"
+      ]
+    },
+    {
+      "judul": "4. tuple() mengubah koleksi lain",
+      "isi": "tuple() membuat tuple dari list, string, atau range.",
+      "kode": [
+        "print(tuple([1, 2, 3]))",
+        "print(tuple(\"abc\"))",
+        "print(tuple(range(3)))"
+      ]
+    },
+    {
+      "judul": "5. Tuple di dalam tuple",
+      "isi": "Tuple boleh bersarang, misalnya daftar titik pada peta.",
+      "kode": [
+        "rute = ((0, 0), (3, 4), (6, 8))",
+        "print(rute[1])",
+        "print(rute[2][0])"
+      ],
+      "jebakan": "x = (7) bukan tuple. Tulis x = (7,) kalau memang ingin tuple."
+    }
+  ],
+  "area_coba": [
+    "harga = (10000, 15000)",
+    "print(harga)",
+    "print(tuple([\"a\", \"b\"]))",
+    "print(type((1,)))"
+  ]
+}

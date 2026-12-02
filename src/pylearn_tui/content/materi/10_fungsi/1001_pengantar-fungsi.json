@@ -1,0 +1,93 @@
+{
+  "id": "1001_pengantar-fungsi",
+  "ringkasan": "Fungsi adalah potongan kode bernama yang bisa dipakai berulang; ia membuat program lebih rapi, singkat, dan mudah diperbaiki.",
+  "tag": [
+    "fungsi",
+    "reuse",
+    "DRY"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Menulis sekali, memakai berkali-kali",
+      "isi": "Bayangkan resep: kamu menulis langkahnya sekali, lalu tinggal menyebut namanya setiap kali ingin memasak. Fungsi bekerja begitu. Kamu sebenarnya sudah memakai fungsi sejak awal: print, len, dan range."
+    },
+    {
+      "judul": "2. Fungsi bawaan yang sudah kamu kenal",
+      "isi": "Fungsi bawaan menerima masukan lalu menghasilkan sesuatu atau melakukan sesuatu.",
+      "butir": [
+        {
+          "label": "len(teks)",
+          "contoh": "mengembalikan panjang",
+          "deskripsi": "Masukan: teks. Keluaran: angka."
+        },
+        {
+          "label": "max(daftar)",
+          "contoh": "mengembalikan terbesar",
+          "deskripsi": "Masukan: daftar."
+        },
+        {
+          "label": "print(x)",
+          "contoh": "menampilkan x",
+          "deskripsi": "Tidak mengembalikan nilai berguna."
+        }
+      ],
+      "kode": [
+        "print(len(\"Python\"))",
+        "print(max([3, 9, 4]))"
+      ]
+    },
+    {
+      "judul": "3. Masalah kode berulang",
+      "isi": "Tanpa fungsi, logika yang sama harus ditulis ulang. Kalau ada kesalahan, kamu harus memperbaikinya di banyak tempat.",
+      "kode": [
+        "print(\"Halo, Rina!\")",
+        "print(\"Selamat belajar.\")",
+        "print(\"Halo, Budi!\")",
+        "print(\"Selamat belajar.\")",
+        "print(\"Halo, Dina!\")",
+        "print(\"Selamat belajar.\")"
+      ]
+    },
+    {
+      "judul": "4. Fungsi menyelesaikan masalah itu",
+      "isi": "Satu fungsi menampung logika, lalu dipanggil dengan data berbeda. Cara menulisnya dibahas di pelajaran berikutnya, tetapi lihat bentuknya dulu.",
+      "kode": [
+        "def sapa(nama):",
+        "    print(f\"Halo, {nama}!\")",
+        "    print(\"Selamat belajar.\")",
+        "",
+        "sapa(\"Rina\")",
+        "sapa(\"Budi\")"
+      ]
+    },
+    {
+      "judul": "5. Manfaat fungsi",
+      "isi": "Ingat tiga manfaat ini saat kamu merasa perlu menyalin-tempel kode.",
+      "butir": [
+        {
+          "label": "Hemat",
+          "contoh": "tulis sekali",
+          "deskripsi": "Tidak menyalin-tempel."
+        },
+        {
+          "label": "Rapi",
+          "contoh": "beri nama jelas",
+          "deskripsi": "Kode terbaca seperti kalimat."
+        },
+        {
+          "label": "Mudah diperbaiki",
+          "contoh": "ubah satu tempat",
+          "deskripsi": "Semua pemanggil ikut."
+        }
+      ],
+      "jebakan": "Fungsi yang sudah ditulis tidak berjalan sampai kamu memanggilnya."
+    }
+  ],
+  "area_coba": [
+    "def halo():",
+    "    print(\"Halo dunia\")",
+    "",
+    "halo()",
+    "halo()"
+  ]
+}

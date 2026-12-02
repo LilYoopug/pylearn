@@ -1,0 +1,85 @@
+{
+  "id": "0904_menambah-pasangan",
+  "ringkasan": "Pasangan baru ditambahkan dengan d[kunci] = nilai; kunci baru membuat pasangan baru, kunci lama menimpa.",
+  "tag": [
+    "menambah",
+    "setdefault",
+    "update"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Menambah pasangan",
+      "isi": "Tetapkan nilai ke kunci yang belum ada, maka pasangan baru terbentuk.",
+      "kode": [
+        "profil = {\"nama\": \"Rina\"}",
+        "profil[\"umur\"] = 17",
+        "profil[\"kota\"] = \"Bandung\"",
+        "print(profil)"
+      ]
+    },
+    {
+      "judul": "2. Menambah banyak sekaligus",
+      "isi": "update menambah semua pasangan dari dictionary lain. Kunci yang sudah ada diperbarui.",
+      "kode": [
+        "a = {\"x\": 1}",
+        "a.update({\"y\": 2, \"z\": 3})",
+        "print(a)"
+      ]
+    },
+    {
+      "judul": "3. setdefault: tambah bila belum ada",
+      "isi": "setdefault menambah kunci hanya bila belum ada, lalu mengembalikan nilainya. Cocok untuk mengisi nilai awal.",
+      "butir": [
+        {
+          "label": "d[k] = v",
+          "contoh": "selalu menetapkan",
+          "deskripsi": "Menimpa nilai lama."
+        },
+        {
+          "label": "d.update(e)",
+          "contoh": "gabung dari e",
+          "deskripsi": "Banyak sekaligus."
+        },
+        {
+          "label": "d.setdefault(k, v)",
+          "contoh": "tambah hanya bila belum ada",
+          "deskripsi": "Nilai lama aman."
+        }
+      ],
+      "kode": [
+        "pengaturan = {\"tema\": \"gelap\"}",
+        "pengaturan.setdefault(\"bahasa\", \"id\")",
+        "pengaturan.setdefault(\"tema\", \"terang\")",
+        "print(pengaturan)"
+      ]
+    },
+    {
+      "judul": "4. Mengisi dari loop",
+      "isi": "Mulai dari dictionary kosong lalu isi dalam loop. Contoh: panjang tiap kata.",
+      "kode": [
+        "panjang = {}",
+        "for kata in [\"kopi\", \"teh\", \"susu\"]:",
+        "    panjang[kata] = len(kata)",
+        "print(panjang)"
+      ]
+    },
+    {
+      "judul": "5. Pola menghitung",
+      "isi": "Menghitung kemunculan memakai get dengan nilai awal 0.",
+      "kode": [
+        "hitung = {}",
+        "for huruf in \"banana\":",
+        "    hitung[huruf] = hitung.get(huruf, 0) + 1",
+        "print(hitung)"
+      ],
+      "jebakan": "hitung[huruf] += 1 pada kunci yang belum ada menghasilkan KeyError. Pakai get atau setdefault."
+    }
+  ],
+  "area_coba": [
+    "d = {}",
+    "d[\"a\"] = 1",
+    "d.update({\"b\": 2})",
+    "d.setdefault(\"c\", 3)",
+    "print(d)"
+  ]
+}

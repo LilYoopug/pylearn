@@ -1,0 +1,128 @@
+{
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Parameter",
+      "isi": "Parameter adalah nama variabel di dalam kurung saat membuat fungsi: def f(x):",
+      "kode": [
+        "def f(x):",
+        "    print(x)",
+        "f(5)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Argumen",
+      "isi": "Argumen adalah nilai yang dikirim saat memanggil fungsi: f(5).",
+      "kode": [
+        "def f(n):",
+        "    print(\"Hai\", n)",
+        "f(\"Ani\")"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Pada pemanggilan f(5), angka 5 disebut apa?",
+      "opsi": [
+        "argumen",
+        "parameter",
+        "return"
+      ],
+      "jawaban": "argumen",
+      "penjelasan": "Nilai yang dikirim."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi nama parameter pada kode berikut agar fungsi dapat menampilkan nilai yang dikirim.",
+      "kode": [
+        "def f(___):",
+        "    print(x)",
+        "f(1)"
+      ],
+      "opsi": [
+        "x",
+        "y",
+        "def",
+        "1"
+      ],
+      "jawaban": "x",
+      "penjelasan": "Nama harus cocok."
+    },
+    {
+      "jenis": "study",
+      "judul": "Lebih dari satu",
+      "isi": "Fungsi boleh punya banyak parameter, dipisah koma: def f(a, b):",
+      "kode": [
+        "def t(a, b):",
+        "    print(a + b)",
+        "t(1, 2)"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi baris pembuka fungsi f yang memiliki dua parameter, a dan b.",
+      "potongan": [
+        "def",
+        "f",
+        "(",
+        "a",
+        ",",
+        "b",
+        ")",
+        ":",
+        "="
+      ],
+      "jawaban": [
+        "def",
+        "f",
+        "(",
+        "a",
+        ",",
+        "b",
+        ")",
+        ":"
+      ],
+      "penjelasan": "Dua parameter."
+    },
+    {
+      "jenis": "code",
+      "soal": "Buat fungsi luas(p, l) yang mengembalikan luas persegi panjang, yaitu p dikali l (pakai return).",
+      "tujuan": "Contoh: luas(3, 4) menghasilkan 12.",
+      "awal": [
+        "def luas(p, l):",
+        "    pass"
+      ],
+      "kode_solusi": [
+        "def luas(p, l):",
+        "    return p * l"
+      ],
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "ekspresi": "luas(3, 4)",
+          "harapan": 12
+        },
+        {
+          "jenis": "testcase",
+          "ekspresi": "luas(5, 5)",
+          "harapan": 25
+        }
+      ],
+      "penjelasan": "return p * l mengirim hasil perkalian dua parameter.",
+      "contoh": {
+        "data": [
+          "print(luas(5, 6))"
+        ],
+        "keluaran": [
+          "30"
+        ],
+        "panggil": true
+      }
+    }
+  ],
+  "id": "1004_parameter"
+}
