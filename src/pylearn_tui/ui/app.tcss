@@ -405,6 +405,13 @@ TextArea > .text-area--cursor-gutter { background: $background; color: $text; }
 .divider.mod9 Rule { color: #b0473c; }
 #unit-9 { grid-rows: 3 2 3 2 3 2 3; }
 #unit-9 .hlink.done, #unit-9 .vlink.done { color: #b0473c; }
+#unit-10 .tile.-success, #unit-10 .tile.-primary { background: #3d7580; border-top: tall #649199; border-bottom: tall #305b64; color: #ffffff; }
+#unit-10 .tile.-success:hover, #unit-10 .tile.-primary:hover { background: #649199; border-top: tall #649199; }
+#unit-10 .tile.-success.-active, #unit-10 .tile.-primary.-active { background: #305b64; border-top: tall #305b64; border-bottom: tall #3d7580; }
+.mod10 { color: #3d7580; }
+.divider.mod10 Rule { color: #3d7580; }
+#unit-10 { grid-rows: 3 2 3 2 3 2 3; }
+#unit-10 .hlink.done, #unit-10 .vlink.done { color: #3d7580; }
 .badge { background: #1b8fcd 20%; color: #1b8fcd; }
 .ttile.lock { background: $surface; }
 #unit-3 { grid-rows: 3 2 3 2 3 2 3; }
