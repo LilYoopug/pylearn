@@ -118,3 +118,63 @@ Logika dipisahkan dari tampilan supaya bisa diuji tanpa Textual.
 
 ```text
 src/pylearn_tui/
+├── __main__.py          titik masuk program (perintah `pylearn`)
+├── app.py               kelas aplikasi, pengaturan, dan navigasi layar
+├── core/                logika murni (tanpa tampilan)
+│   ├── models.py          model data pelajaran, soal, dan materi (Pydantic)
+│   ├── progress.py        status selesai / saat ini / terkunci, dan pelajaran berikutnya
+│   ├── steps.py           mengubah slide menjadi objek langkah bertipe + acak pilihan
+│   └── sessions.py        nyawa, skor, dan langkah di tiap sesi belajar
+├── services/            interaksi dengan dunia luar
+│   ├── runner.py          menjalankan dan menilai kode pelajar
+│   └── store.py           menyimpan progres dan pengaturan ke JSON
+├── content/             isi pelajaran
+│   ├── loader.py          membaca file JSON
+│   ├── config.json        daftar unit dan pelajaran
+│   ├── pelajaran/         soal, per unit
+│   └── materi/            bahan bacaan, per unit
+└── ui/                  tampilan (Textual)
+    ├── app.tcss           gaya tampilan
+    ├── theme.py           warna dan tema
+    ├── icons.py           ikon
+    ├── widgets.py         widget dasar yang dipakai bersama
+    ├── components.py      kartu, dialog, dan LayarEditor (dasar layar studio & studi kasus)
+    └── screens/           layar aplikasi (utama, belajar, pelajaran, ujian, pengaturan, dll.)
+```
+
+## Pengembangan
+
+```bash
+pip install -e ".[dev]"
+pytest                          # seluruh test
+pytest tests/content            # validasi isi soal (jalankan setiap menambah soal)
+python tests/smoke_ui.py        # uji asap UI: memainkan pelajaran dari awal sampai akhir
+```
+
+### Menulis soal baru
+
+Soal coding (`code`, studio, ujian) dinilai lewat `daftar_cek` di file pelajaran:
+
+```json
+{"jenis": "testcase", "ekspresi": "grade(75)", "harapan": "Pass"}
+{"jenis": "testcase", "variabel": {"score": 40}, "keluaran": ["Retry"], "tersembunyi": true}
+{"jenis": "sintaks", "salah_satu": ["for", "while"]}
+{"jenis": "salah_satu", "daftar": [ ... cek lain ... ]}
+```
+
+Semua cek di `daftar_cek` harus lolos. Pakai `salah_satu` / `semua` (boleh bersarang) untuk
+kondisi lain, dan `"dilarang": true` pada `sintaks` untuk melarang sesuatu. Isi `data` pada soal
+adalah blok terkunci yang dijalankan sebelum kode pelajar.
+
+| Field | Arti |
+|---|---|
+| `variabel` | mengganti nilai variabel dari blok `data` |
+| `ekspresi` | dievaluasi setelah kode jalan |
+| `harapan` | nilai hasil `ekspresi`, tipenya harus sama (`38` bukan `38.0`) |
+| `keluaran` | daftar baris yang harus dicetak |
+| `tersembunyi` | input dan harapan tidak ditampilkan di aplikasi |
+
+`pytest tests/content` memastikan solusi tiap soal lolos dan kode awalnya gagal.
+
+## Catatan keamanan
+
