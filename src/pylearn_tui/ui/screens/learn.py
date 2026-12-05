@@ -68,7 +68,7 @@ def buat_ubin(daftar_unit, no_unit, no_pelajaran, status):
         elif is_ujian:
             button_text = "MULAI UJIAN"
         else:
-            button_text = "MULAI SEKARANG"
+            button_text = "MULAI"
 
         kartu = (pelajaran.judul, f"Pelajaran {no_pelajaran + 1} dari {len(unit.daftar_pelajaran)}", button_text, MODUL_WARNA[no_unit]["base"])
         ubin = Ubin(icon_name, pelajaran.judul, WHITE, "success", lebar, kartu=kartu)
