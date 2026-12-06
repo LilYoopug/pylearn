@@ -1,110 +1,110 @@
 {
-  "jenis": "classic",
-  "daftar_slide": [
-    {
-      "jenis": "study",
-      "judul": "Program itu instruksi",
-      "isi": "Program adalah urutan instruksi yang dikerjakan dari atas ke bawah. print() menampilkan sesuatu di layar.",
-      "kode": [
-        "print(\"Bangun\")",
-        "print(\"Belajar\")"
-      ],
-      "bisa_dijalankan": true
-    },
-    {
-      "jenis": "study",
-      "judul": "Teks dan angka",
-      "isi": "Teks diapit tanda kutip. Angka ditulis tanpa kutip dan bisa langsung dihitung.",
-      "kode": [
-        "print(\"2 + 3\")",
-        "print(2 + 3)"
-      ],
-      "bisa_dijalankan": true
-    },
-    {
-      "jenis": "choice",
-      "soal": "Apa output (yang tampil di layar) dari kode berikut?",
-      "kode": [
-        "print(3 + 4)"
-      ],
-      "opsi": [
-        "7",
-        "3 + 4",
-        "34",
-        "Error"
-      ],
-      "jawaban": "7",
-      "penjelasan": "Tanpa kutip, Python menghitung dulu."
-    },
-    {
-      "jenis": "cloze",
-      "soal": "Lengkapi kode berikut agar program menampilkan teks Halo di layar.",
-      "kode": [
-        "___(\"Halo\")"
-      ],
-      "opsi": [
-        "print",
-        "tampil",
-        "cetak",
-        "show"
-      ],
-      "jawaban": "print",
-      "penjelasan": "Python memakai print."
-    },
-    {
-      "jenis": "study",
-      "judul": "Komentar",
-      "isi": "Baris yang diawali # diabaikan Python. Gunakan untuk catatan.",
-      "kode": [
-        "# ini catatan",
-        "print(\"Jalan\")"
-      ],
-      "bisa_dijalankan": true
-    },
-    {
-      "jenis": "arrange",
-      "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan teks \"Halo\" di layar.",
-      "potongan": [
-        "(",
-        "print",
-        "\"Halo\"",
-        ")",
-        "#"
-      ],
-      "jawaban": [
-        "print",
-        "(",
-        "\"Halo\"",
-        ")"
-      ],
-      "penjelasan": "# membuat komentar, tidak dipakai di sini."
-    },
-    {
-      "jenis": "code",
-      "soal": "Tulis program yang menampilkan teks Halo Python di layar dengan print(). Kali ini teks ditulis langsung; pada latihan berikutnya teks akan disimpan di dalam variabel.",
-      "tujuan": "Output yang diharapkan: Halo Python",
-      "awal": [
-        "# Tulis di sini"
-      ],
-      "kode_solusi": [
-        "print(\"Halo Python\")"
-      ],
-      "daftar_cek": [
+    "jenis": "classic",
+    "daftar_slide": [
         {
-          "jenis": "testcase",
-          "keluaran": [
-            "Halo Python"
-          ]
+            "jenis": "study",
+            "judul": "Program itu intruksi",
+            "isi": "Program adalah urutan intruksi yang dikerjakan dari atas ke bawah. print() menampilkan sesuatu di layar.",
+            "kode": [
+                "print(\"Bangun\")",
+                "print(\"Belajar\")"
+            ],
+            "bisa_dijalankan": true
         },
         {
-          "jenis": "sintaks",
-          "salah_satu": [
-            "call:print"
-          ]
+            "jenis": "study",
+            "judul": "Teks dan angka",
+            "isi": "Teks diapit tanda kutip. Angka ditulis tanpa kutip dan bisa langsung dihitung.",
+            "kode": [
+                "print(\"2 + 3\")",
+                "print(2 + 3)"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "choice",
+            "soal": "Apa output (yang tampil di layar) dari kode berikut?",
+            "kode": [
+                "print(3 + 4)"
+            ],
+            "opsi": [
+                "7",
+                "3 + 4",
+                "34",
+                "Error"
+            ],
+            "jawaban": "7",
+            "penjelasan": "Tanpa kutip, Python menghitung dulu."
+        },
+        {
+            "jenis": "cloze",
+            "soal": "Lengkapi kode berikut agar program menampilkan teks Halo di layar.",
+            "kode": [
+                "___(\"Halo\")"
+            ],
+            "opsi": [
+                "print",
+                "tampil",
+                "cetak",
+                "show"
+            ],
+            "jawaban": "print",
+            "penjelasan": "Python memakai print."
+        },
+        {
+            "jenis": "study",
+            "judul": "Komentar",
+            "isi": "Baris yang diawali # diabaikan Python. Gunakan untuk catatan.",
+            "kode": [
+                "# ini catatan",
+                "print(\"Jalan\")"
+            ],
+            "bisa_dijalankan": true
+        },
+        {
+            "jenis": "arrange",
+            "soal": "Susun potongan berikut menjadi satu perintah yang menampilkan teks \"Halo\" di layar.",
+            "potongan": [
+                "(",
+                "print",
+                "\"Halo\"",
+                ")",
+                "#"
+            ],
+            "jawaban": [
+                "print",
+                "(",
+                "\"Halo\"",
+                ")"
+            ],
+            "penjelasan": "# membuat komentar, tidak dipakai di sini."
+        },
+        {
+            "jenis": "code",
+            "soal": "Tulis program yang menampilkan teks Halo Python di layar dengan print(). Kali ini teks ditulis langsung; pada latihan berikutnya teks akan disimpan di dalam variabel.",
+            "tujuan": "Output yang diharapkan: Halo Python",
+            "awal": [
+                "# Tulis di sini"
+            ],
+            "kode_solusi": [
+                "print(\"Halo Python\")"
+            ],
+            "daftar_cek": [
+                {
+                    "jenis": "testcase",
+                    "keluaran": [
+                        "Halo Python"
+                    ]
+                },
+                {
+                    "jenis": "sintaks",
+                    "salah_satu": [
+                        "call:print"
+                    ]
+                }
+            ],
+            "penjelasan": "Teks harus berada di dalam tanda kutip: print(\"Halo Python\")."
         }
-      ],
-      "penjelasan": "Teks harus berada di dalam tanda kutip: print(\"Halo Python\")."
-    }
-  ],
-  "id": "0101_program-pertama"
+    ],
+    "id": "0101_program-pertama"
 }
