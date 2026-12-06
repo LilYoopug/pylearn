@@ -1,0 +1,97 @@
+{
+  "id": "0809_keanggotaan-set",
+  "ringkasan": "Set sangat cepat untuk mengecek keanggotaan; frozenset adalah set yang tidak bisa diubah.",
+  "tag": [
+    "keanggotaan",
+    "frozenset",
+    "hash"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Cek keanggotaan",
+      "isi": "Operator in pada set bekerja sangat cepat, bahkan bila isinya jutaan. Pada list, Python harus memeriksa satu per satu.",
+      "kode": [
+        "terlarang = {\"spam\", \"iklan\", \"judi\"}",
+        "kata = \"iklan\"",
+        "print(kata in terlarang)",
+        "print(\"halo\" in terlarang)"
+      ]
+    },
+    {
+      "judul": "2. Menyaring dengan set",
+      "isi": "Membuang item yang masuk daftar hitam jadi mudah.",
+      "kode": [
+        "daftar = [\"halo\", \"spam\", \"kopi\", \"judi\"]",
+        "hitam = {\"spam\", \"judi\"}",
+        "bersih = [k for k in daftar if k not in hitam]",
+        "print(bersih)"
+      ]
+    },
+    {
+      "judul": "3. frozenset: set yang dikunci",
+      "isi": "frozenset dibuat dengan frozenset(). Ia tidak punya add atau remove, tetapi tetap mendukung operasi himpunan.",
+      "butir": [
+        {
+          "label": "frozenset(x)",
+          "contoh": "set yang tidak bisa diubah",
+          "deskripsi": "Seperti tuple untuk set."
+        },
+        {
+          "label": "add / remove",
+          "contoh": "tidak ada",
+          "deskripsi": "AttributeError."
+        },
+        {
+          "label": "a | b",
+          "contoh": "tetap bisa",
+          "deskripsi": "Menghasilkan frozenset baru."
+        }
+      ],
+      "kode": [
+        "tetap = frozenset([1, 2, 3])",
+        "print(2 in tetap)",
+        "print(sorted(tetap | frozenset([4])))"
+      ]
+    },
+    {
+      "judul": "4. Kapan frozenset berguna",
+      "isi": "Karena tidak bisa diubah, frozenset bisa menjadi elemen set lain.",
+      "kode": [
+        "kelompok = {frozenset({1, 2}), frozenset({3})}",
+        "print(len(kelompok))"
+      ]
+    },
+    {
+      "judul": "5. Ringkasan sifat",
+      "isi": "Ingat perbandingan ini saat memilih koleksi.",
+      "butir": [
+        {
+          "label": "list",
+          "contoh": "urut, bisa diubah",
+          "deskripsi": "Cek in lambat untuk data besar."
+        },
+        {
+          "label": "tuple",
+          "contoh": "urut, tetap",
+          "deskripsi": "Aman sebagai data tetap."
+        },
+        {
+          "label": "set",
+          "contoh": "unik, bisa diubah",
+          "deskripsi": "Cek in cepat."
+        },
+        {
+          "label": "frozenset",
+          "contoh": "unik, tetap",
+          "deskripsi": "Boleh jadi elemen set."
+        }
+      ],
+      "jebakan": "Mengira set mempertahankan urutan. Set tidak berurutan; urutkan dengan sorted bila perlu."
+    }
+  ],
+  "area_coba": [
+    "hitam = {\"x\", \"y\"}",
+    "print(\"x\" in hitam)",
+    "print(frozenset([1, 1, 2]) == frozenset({1, 2}))"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "0804_immutable",
+  "ringkasan": "Tuple tidak bisa diubah setelah dibuat; ini membuatnya aman sebagai data tetap, tetapi untuk 'mengubah' kamu harus membuat tuple baru.",
+  "tag": [
+    "immutable",
+    "tuple",
+    "TypeError"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Tidak bisa diubah",
+      "isi": "Mencoba mengganti elemen tuple menghasilkan TypeError. Tidak ada append, remove, atau sort pada tuple."
+    },
+    {
+      "judul": "2. Mengapa itu berguna",
+      "isi": "Data yang tidak boleh berubah, seperti koordinat toko atau tanggal kejadian, lebih aman disimpan sebagai tuple. Tidak ada bagian program yang bisa mengubahnya secara tidak sengaja.",
+      "kode": [
+        "lokasi = (-6.9, 107.6)",
+        "try:",
+        "    lokasi[0] = 0",
+        "except TypeError:",
+        "    print(\"Tuple tidak bisa diubah\")"
+      ]
+    },
+    {
+      "judul": "3. Cara 'mengubah': buat tuple baru",
+      "isi": "Gabungkan atau potong tuple lama menjadi tuple baru, lalu simpan ke variabel.",
+      "kode": [
+        "t = (1, 2, 3)",
+        "t = t + (4,)",
+        "print(t)",
+        "t = t[1:]",
+        "print(t)"
+      ]
+    },
+    {
+      "judul": "4. Lewat list bila perlu",
+      "isi": "Ubah ke list, edit, lalu ubah balik. Cara ini membuat tuple baru, bukan mengubah yang lama.",
+      "butir": [
+        {
+          "label": "list(t)",
+          "contoh": "tuple jadi list",
+          "deskripsi": "Sekarang bisa diubah."
+        },
+        {
+          "label": "tuple(l)",
+          "contoh": "list jadi tuple",
+          "deskripsi": "Dikunci kembali."
+        }
+      ],
+      "kode": [
+        "t = (\"a\", \"b\", \"c\")",
+        "l = list(t)",
+        "l[1] = \"X\"",
+        "t = tuple(l)",
+        "print(t)"
+      ]
+    },
+    {
+      "judul": "5. Hati-hati isi yang bisa diubah",
+      "isi": "Kalau tuple berisi list, list itu tetap bisa diubah. Tuple hanya mengunci posisi item, bukan isi dalam item.",
+      "kode": [
+        "t = (1, [2, 3])",
+        "t[1].append(4)",
+        "print(t)"
+      ],
+      "jebakan": "t[0] = 9 pada tuple menghasilkan TypeError, tetapi t[1].append(4) pada list di dalam tuple tetap berhasil."
+    }
+  ],
+  "area_coba": [
+    "a = (1, 2)",
+    "a = a + (3,)",
+    "print(a)",
+    "print(len(a))"
+  ]
+}

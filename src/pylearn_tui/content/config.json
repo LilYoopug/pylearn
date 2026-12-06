@@ -520,5 +520,63 @@
         "is_ujian": true
       }
     ]
+  },
+  {
+    "id": "u10",
+    "judul": "Fungsi",
+    "warna": "#3d7580",
+    "nuansa": "#305b64",
+    "daftar_pelajaran": [
+      {
+        "id": "1001_pengantar-fungsi",
+        "judul": "Pengantar Fungsi",
+        "is_ujian": false
+      },
+      {
+        "id": "1002_mendefinisikan",
+        "judul": "Mendefinisikan Fungsi",
+        "is_ujian": false
+      },
+      {
+        "id": "1003_memanggil",
+        "judul": "Memanggil Fungsi",
+        "is_ujian": false
+      },
+      {
+        "id": "1004_parameter",
+        "judul": "Parameter dan Argumen",
+        "is_ujian": false
+      },
+      {
+        "id": "1005_argumen-kata-kunci",
+        "judul": "Misi: Argumen",
+        "is_ujian": false
+      },
+      {
+        "id": "1006_return",
+        "judul": "Misi: return",
+        "is_ujian": false
+      },
+      {
+        "id": "1007_parameter-default",
+        "judul": "Misi: Nilai Default",
+        "is_ujian": false
+      },
+      {
+        "id": "1008_scope",
+        "judul": "Misi: Scope",
+        "is_ujian": false
+      },
+      {
+        "id": "1009_desain-fungsi",
+        "judul": "Misi: Desain Fungsi",
+        "is_ujian": false
+      },
+      {
+        "id": "1010_ujian",
+        "judul": "Ujian Unit 10",
+        "is_ujian": true
+      }
+    ]
   }
 ]

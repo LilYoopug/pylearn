@@ -1,0 +1,50 @@
+{
+  "jenis": "studio",
+  "judul": "Genap",
+  "paragraf_belajar": [
+    "return mengirim hasil keluar dari fungsi ke pemanggilnya. Hasil perbandingan juga bisa langsung di-return."
+  ],
+  "poin": [
+    "Genap jika sisa bagi 2 sama dengan 0: x % 2 == 0",
+    "Hasilnya True atau False."
+  ],
+  "teks_misi": "Buat fungsi genap(x) yang mengembalikan True jika x bilangan genap, dan False jika bukan (pakai return).",
+  "kode_contoh": [
+    "def f(x):",
+    "    return x > 0",
+    "print(f(2))"
+  ],
+  "catatan_misi": "Contoh: genap(4) menghasilkan True.",
+  "awal": [
+    "def genap(x):",
+    "    pass"
+  ],
+  "teks_petunjuk": "return x % 2 == 0 langsung menghasilkan True atau False.",
+  "kode_solusi": [
+    "def genap(x):",
+    "    return x % 2 == 0"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "ekspresi": "genap(4)",
+      "harapan": true
+    },
+    {
+      "jenis": "testcase",
+      "ekspresi": "genap(5)",
+      "harapan": false
+    }
+  ],
+  "pesan_sukses": "Fungsi genapnya tepat!",
+  "id": "1006_return",
+  "contoh": {
+    "data": [
+      "print(genap(7))"
+    ],
+    "keluaran": [
+      "False"
+    ],
+    "panggil": true
+  }
+}

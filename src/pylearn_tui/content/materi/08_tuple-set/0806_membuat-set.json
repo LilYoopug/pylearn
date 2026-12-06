@@ -1,0 +1,75 @@
+{
+  "id": "0806_membuat-set",
+  "ringkasan": "Set dibuat dengan {} atau set(), membuang duplikat otomatis, dan tidak punya indeks.",
+  "tag": [
+    "membuat set",
+    "set()",
+    "unik"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dua cara membuat set",
+      "isi": "Tulis nilai dalam kurung kurawal, atau panggil set() pada koleksi lain. Set kosong harus memakai set().",
+      "kode": [
+        "warna = {\"merah\", \"hijau\", \"biru\"}",
+        "kosong = set()",
+        "print(len(warna), len(kosong))"
+      ]
+    },
+    {
+      "judul": "2. Duplikat hilang sendiri",
+      "isi": "Mengubah list menjadi set adalah cara cepat membuang nilai kembar.",
+      "kode": [
+        "pesan = [\"ya\", \"tidak\", \"ya\", \"ya\", \"tidak\"]",
+        "unik = set(pesan)",
+        "print(len(unik))",
+        "print(len(pesan))"
+      ]
+    },
+    {
+      "judul": "3. Tidak ada indeks",
+      "isi": "Set tidak berurutan, jadi s[0] tidak ada. Kalau butuh daftar urut, ubah ke list lalu urutkan.",
+      "kode": [
+        "angka = {3, 1, 2}",
+        "print(sorted(angka))",
+        "print(list(angka) != [])"
+      ]
+    },
+    {
+      "judul": "4. Isi set harus tetap",
+      "isi": "Elemen set harus bisa di-hash: angka, string, dan tuple boleh; list dan set tidak boleh.",
+      "butir": [
+        {
+          "label": "{1, \"a\", (2, 3)}",
+          "contoh": "valid",
+          "deskripsi": "Angka, string, tuple."
+        },
+        {
+          "label": "{[1, 2]}",
+          "contoh": "TypeError",
+          "deskripsi": "List tidak boleh."
+        },
+        {
+          "label": "{{1}}",
+          "contoh": "TypeError",
+          "deskripsi": "Set tidak boleh di dalam set."
+        }
+      ]
+    },
+    {
+      "judul": "5. Contoh: pengunjung unik",
+      "isi": "Berapa orang berbeda yang berkunjung hari ini, bukan berapa kali kunjungan.",
+      "kode": [
+        "kunjungan = [\"u1\", \"u2\", \"u1\", \"u3\", \"u2\"]",
+        "print(f\"Kunjungan: {len(kunjungan)}\")",
+        "print(f\"Pengunjung unik: {len(set(kunjungan))}\")"
+      ],
+      "jebakan": "Urutan hasil print(set) bisa berbeda dari urutan penulisan. Jangan mengandalkan urutan set."
+    }
+  ],
+  "area_coba": [
+    "data = [1, 2, 2, 3, 3, 3]",
+    "print(set(data))",
+    "print(len(set(data)))"
+  ]
+}

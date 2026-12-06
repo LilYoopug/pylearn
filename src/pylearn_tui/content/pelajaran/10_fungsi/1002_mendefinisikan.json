@@ -1,0 +1,122 @@
+{
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Bentuk",
+      "isi": "Bentuknya: def nama(): lalu isi fungsi (badan) yang menjorok 4 spasi di bawahnya.",
+      "kode": [
+        "def a():",
+        "    print(1)",
+        "a()"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Badan",
+      "isi": "Semua baris yang menjorok di bawah def termasuk badan fungsi.",
+      "kode": [
+        "def b():",
+        "    print(1)",
+        "    print(2)",
+        "b()"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Apa yang menandai bagian isi (badan) sebuah fungsi di Python?",
+      "opsi": [
+        "Indentasi",
+        "Kurung kurawal",
+        "end"
+      ],
+      "jawaban": "Indentasi",
+      "penjelasan": "Python memakai indentasi."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan tanda yang harus ada di akhir baris definisi fungsi.",
+      "kode": [
+        "def f()___",
+        "    print(1)"
+      ],
+      "opsi": [
+        ":",
+        ";",
+        ".",
+        ","
+      ],
+      "jawaban": ":",
+      "penjelasan": "Titik dua wajib."
+    },
+    {
+      "jenis": "study",
+      "judul": "Nama",
+      "isi": "Beri nama yang menjelaskan tugasnya, sebaiknya diawali kata kerja (hitung, tampil, buat).",
+      "kode": [
+        "def cetak_judul():",
+        "    print(\"Judul\")",
+        "cetak_judul()"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi baris pembuka fungsi bernama garis yang tidak memiliki parameter.",
+      "potongan": [
+        "def",
+        "garis",
+        "(",
+        ")",
+        ":",
+        "{"
+      ],
+      "jawaban": [
+        "def",
+        "garis",
+        "(",
+        ")",
+        ":"
+      ],
+      "penjelasan": "Tanpa kurawal."
+    },
+    {
+      "jenis": "code",
+      "soal": "Buat fungsi dua(x) yang mengembalikan x dikali 2 (pakai return).",
+      "tujuan": "Contoh: dua(4) menghasilkan 8.",
+      "awal": [
+        "def dua(x):",
+        "    pass"
+      ],
+      "kode_solusi": [
+        "def dua(x):",
+        "    return x * 2"
+      ],
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "ekspresi": "dua(4)",
+          "harapan": 8
+        },
+        {
+          "jenis": "testcase",
+          "ekspresi": "dua(7)",
+          "harapan": 14
+        }
+      ],
+      "penjelasan": "return x * 2 mengirim hasil perkalian ke pemanggil.",
+      "contoh": {
+        "data": [
+          "print(dua(7))"
+        ],
+        "keluaran": [
+          "14"
+        ],
+        "panggil": true
+      }
+    }
+  ],
+  "id": "1002_mendefinisikan"
+}

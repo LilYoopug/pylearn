@@ -1,0 +1,80 @@
+{
+  "id": "0902_membuat-dictionary",
+  "ringkasan": "Dictionary dibuat dengan kurung kurawal, dict(), atau dari pasangan; kunci harus tetap dan unik.",
+  "tag": [
+    "membuat dictionary",
+    "dict()",
+    "zip"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Menulis langsung",
+      "isi": "Cara paling umum, cocok bila data sudah diketahui.",
+      "kode": [
+        "harga = {\"kopi\": 12000, \"teh\": 8000, \"susu\": 10000}",
+        "print(harga)"
+      ]
+    },
+    {
+      "judul": "2. Memakai dict()",
+      "isi": "dict() dengan argumen bernama membuat kunci berupa string. Ia juga menerima daftar pasangan.",
+      "kode": [
+        "a = dict(nama=\"Budi\", umur=18)",
+        "print(a)",
+        "b = dict([(\"x\", 1), (\"y\", 2)])",
+        "print(b)"
+      ]
+    },
+    {
+      "judul": "3. Dari dua list dengan zip",
+      "isi": "zip memasangkan item list pertama dengan list kedua. Kombinasikan dengan dict() untuk membuat dictionary dari dua daftar.",
+      "kode": [
+        "nama = [\"Rina\", \"Budi\"]",
+        "nilai = [90, 80]",
+        "rapor = dict(zip(nama, nilai))",
+        "print(rapor)"
+      ]
+    },
+    {
+      "judul": "4. Kunci duplikat",
+      "isi": "Kalau kunci sama ditulis dua kali, nilai terakhir yang berlaku.",
+      "kode": [
+        "d = {\"a\": 1, \"a\": 2}",
+        "print(d)",
+        "print(len(d))"
+      ]
+    },
+    {
+      "judul": "5. Syarat kunci",
+      "isi": "Kunci harus tidak bisa berubah. String, angka, dan tuple boleh; list tidak.",
+      "butir": [
+        {
+          "label": "{\"a\": 1}",
+          "contoh": "valid",
+          "deskripsi": "String."
+        },
+        {
+          "label": "{1: \"satu\"}",
+          "contoh": "valid",
+          "deskripsi": "Angka."
+        },
+        {
+          "label": "{(1, 2): \"titik\"}",
+          "contoh": "valid",
+          "deskripsi": "Tuple."
+        },
+        {
+          "label": "{[1]: \"x\"}",
+          "contoh": "TypeError",
+          "deskripsi": "List tidak boleh."
+        }
+      ],
+      "jebakan": "{\"a\": 1, \"a\": 2} tidak error, tetapi hanya menyisakan satu pasangan."
+    }
+  ],
+  "area_coba": [
+    "d = dict(zip([\"a\", \"b\"], [1, 2]))",
+    "print(d)",
+    "print(dict(x=5))"
+  ]
+}

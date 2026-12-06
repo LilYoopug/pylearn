@@ -1,0 +1,80 @@
+{
+  "id": "0805_unpacking",
+  "ringkasan": "count dan index adalah method tuple; unpacking memecah tuple ke beberapa variabel sekaligus dan memudahkan menukar nilai.",
+  "tag": [
+    "unpacking",
+    "count",
+    "index"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dua method saja",
+      "isi": "Karena tuple tidak bisa diubah, ia hanya punya dua method: count dan index.",
+      "butir": [
+        {
+          "label": "count(x)",
+          "contoh": "berapa kali x muncul",
+          "deskripsi": "Bilangan bulat."
+        },
+        {
+          "label": "index(x)",
+          "contoh": "posisi pertama x",
+          "deskripsi": "ValueError bila tidak ada."
+        }
+      ],
+      "kode": [
+        "hasil = (\"A\", \"B\", \"A\", \"C\")",
+        "print(hasil.count(\"A\"))",
+        "print(hasil.index(\"C\"))"
+      ]
+    },
+    {
+      "judul": "2. Unpacking",
+      "isi": "Isi tuple bisa dituang ke variabel dalam satu baris. Jumlah variabel harus sama dengan jumlah elemen.",
+      "kode": [
+        "titik = (3, 4)",
+        "x, y = titik",
+        "print(x)",
+        "print(y)",
+        "nama, umur, kota = (\"Rina\", 17, \"Bandung\")",
+        "print(f\"{nama} {umur} {kota}\")"
+      ]
+    },
+    {
+      "judul": "3. Menukar dua nilai",
+      "isi": "Tanpa variabel bantu, pertukaran cukup satu baris.",
+      "kode": [
+        "a = 1",
+        "b = 2",
+        "a, b = b, a",
+        "print(a, b)"
+      ]
+    },
+    {
+      "judul": "4. Mengembalikan banyak nilai",
+      "isi": "Kombinasi unpacking dan tuple adalah cara fungsi mengembalikan lebih dari satu nilai. Detailnya ada di unit Fungsi.",
+      "kode": [
+        "data = [5, 8, 2]",
+        "hasil = (min(data), max(data))",
+        "terkecil, terbesar = hasil",
+        "print(terkecil, terbesar)"
+      ]
+    },
+    {
+      "judul": "5. Ambil sisanya dengan *",
+      "isi": "Satu variabel dengan bintang menampung semua sisa elemen sebagai list.",
+      "kode": [
+        "pertama, *sisa = (10, 20, 30, 40)",
+        "print(pertama)",
+        "print(sisa)"
+      ],
+      "jebakan": "a, b = (1, 2, 3) menghasilkan ValueError karena jumlah variabel tidak sama dengan jumlah elemen."
+    }
+  ],
+  "area_coba": [
+    "x, y, z = (1, 2, 3)",
+    "print(x + y + z)",
+    "x, z = z, x",
+    "print(x, z)"
+  ]
+}

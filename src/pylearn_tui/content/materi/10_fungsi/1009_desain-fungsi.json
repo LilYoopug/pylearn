@@ -1,0 +1,77 @@
+{
+  "id": "1009_desain-fungsi",
+  "ringkasan": "Fungsi yang baik punya satu tugas, nama jelas, dan docstring yang menjelaskan masukan serta keluarannya.",
+  "tag": [
+    "desain fungsi",
+    "docstring",
+    "type hint"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Satu fungsi, satu tugas",
+      "isi": "Fungsi yang melakukan terlalu banyak hal sulit diuji dan sulit dipakai ulang. Kalau namamu memakai kata dan, kemungkinan ia perlu dipecah."
+    },
+    {
+      "judul": "2. Nama yang jujur",
+      "isi": "Nama fungsi sebaiknya menjelaskan apa yang dikerjakannya. hitung_total jelas, proses tidak.",
+      "butir": [
+        {
+          "label": "hitung_total",
+          "contoh": "jelas",
+          "deskripsi": "Kata kerja plus objek."
+        },
+        {
+          "label": "cek_umur",
+          "contoh": "jelas",
+          "deskripsi": "Menjawab pertanyaan."
+        },
+        {
+          "label": "proses",
+          "contoh": "kabur",
+          "deskripsi": "Memproses apa?"
+        }
+      ]
+    },
+    {
+      "judul": "3. Docstring",
+      "isi": "String tiga kutip di baris pertama badan fungsi adalah dokumentasi. Ia bisa dibaca lewat help atau __doc__.",
+      "kode": [
+        "def luas_persegi(sisi):",
+        "    \"\"\"Mengembalikan luas persegi dengan panjang sisi tertentu.\"\"\"",
+        "    return sisi * sisi",
+        "",
+        "print(luas_persegi(4))",
+        "print(luas_persegi.__doc__)"
+      ]
+    },
+    {
+      "judul": "4. Petunjuk tipe",
+      "isi": "Type hint menulis tipe yang diharapkan. Python tidak memaksanya, tetapi pembaca dan editor terbantu.",
+      "kode": [
+        "def sapa(nama: str, ulang: int = 1) -> str:",
+        "    return (\"Halo \" + nama + \"! \") * ulang",
+        "",
+        "print(sapa(\"Rina\", 2))"
+      ]
+    },
+    {
+      "judul": "5. Pisahkan hitung dan tampil",
+      "isi": "Fungsi yang mengembalikan hasil lebih fleksibel daripada yang langsung print.",
+      "kode": [
+        "def hitung_diskon(harga, persen):",
+        "    return harga * persen // 100",
+        "",
+        "potongan = hitung_diskon(80000, 25)",
+        "print(f\"Potongan: Rp{potongan:,}\")"
+      ],
+      "jebakan": "Type hint tidak mencegah argumen bertipe salah dijalankan; ia hanya petunjuk."
+    }
+  ],
+  "area_coba": [
+    "def rata(daftar):",
+    "    \"\"\"Mengembalikan rata-rata angka dalam daftar.\"\"\"",
+    "    return sum(daftar) / len(daftar)",
+    "",
+    "print(rata([80, 90, 70]))"
+  ]
+}

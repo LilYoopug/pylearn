@@ -1,0 +1,77 @@
+{
+  "id": "0803_akses-tuple",
+  "ringkasan": "Elemen tuple diakses dengan indeks dan slicing persis seperti list, tetapi hasilnya tetap tuple.",
+  "tag": [
+    "indeks tuple",
+    "slicing",
+    "len"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Aturan yang sama",
+      "isi": "Cara membaca tuple sama dengan list: indeks dari 0, indeks negatif dari belakang, dan slicing dengan titik dua."
+    },
+    {
+      "judul": "2. Mengambil satu elemen",
+      "isi": "Gunakan kurung siku. Indeks di luar batas tetap menghasilkan IndexError.",
+      "kode": [
+        "biodata = (\"Budi\", 18, \"Bandung\", \"XII\")",
+        "print(biodata[0])",
+        "print(biodata[-1])",
+        "print(biodata[2])"
+      ]
+    },
+    {
+      "judul": "3. Slicing tuple",
+      "isi": "Slice mengembalikan tuple baru. Aturan awal ikut, akhir tidak, berlaku sama.",
+      "kode": [
+        "angka = (10, 20, 30, 40, 50)",
+        "print(angka[1:3])",
+        "print(angka[:2])",
+        "print(angka[::-1])"
+      ]
+    },
+    {
+      "judul": "4. Fungsi yang bisa dipakai",
+      "isi": "len, min, max, sum, dan in bekerja pada tuple.",
+      "butir": [
+        {
+          "label": "len(t)",
+          "contoh": "jumlah elemen",
+          "deskripsi": "Sama seperti list."
+        },
+        {
+          "label": "max(t)",
+          "contoh": "nilai terbesar",
+          "deskripsi": "Untuk elemen yang bisa dibandingkan."
+        },
+        {
+          "label": "x in t",
+          "contoh": "keanggotaan",
+          "deskripsi": "Hasilnya True atau False."
+        }
+      ],
+      "kode": [
+        "nilai = (80, 90, 70)",
+        "print(len(nilai), max(nilai), sum(nilai))",
+        "print(90 in nilai)"
+      ]
+    },
+    {
+      "judul": "5. Menelusuri tuple",
+      "isi": "for bekerja seperti pada list.",
+      "kode": [
+        "hari = (\"Sen\", \"Sel\", \"Rab\")",
+        "for h in hari:",
+        "    print(h)"
+      ],
+      "jebakan": "Hasil slice dari tuple satu elemen tetap tuple, misalnya (5,)[0:1] menghasilkan (5,)."
+    }
+  ],
+  "area_coba": [
+    "t = (\"a\", \"b\", \"c\", \"d\")",
+    "print(t[1])",
+    "print(t[-2:])",
+    "print(len(t))"
+  ]
+}

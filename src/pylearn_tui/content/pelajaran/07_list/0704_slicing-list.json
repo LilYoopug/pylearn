@@ -1,0 +1,133 @@
+{
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Potongan",
+      "isi": "a[awal:akhir] mengambil item dari indeks awal sampai sebelum akhir (akhir tidak ikut).",
+      "kode": [
+        "a = [1, 2, 3, 4]",
+        "print(a[1:3])"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Singkat",
+      "isi": "Awal atau akhir boleh dikosongkan: a[:3] mengambil dari awal, a[2:] sampai akhir.",
+      "kode": [
+        "a = [1, 2, 3]",
+        "print(a[:2])"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Berapa nilai dari [1, 2, 3, 4][1:3]?",
+      "opsi": [
+        "[2, 3]",
+        "[1, 2, 3]",
+        "[2, 3, 4]"
+      ],
+      "jawaban": "[2, 3]",
+      "penjelasan": "Indeks 3 tidak ikut."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan tanda yang tepat agar dua item pertama list ditampilkan.",
+      "kode": [
+        "a = [1, 2, 3]",
+        "print(a[___2])"
+      ],
+      "opsi": [
+        ":",
+        ",",
+        ".",
+        "-"
+      ],
+      "jawaban": ":",
+      "penjelasan": "Titik dua untuk slicing."
+    },
+    {
+      "jenis": "study",
+      "judul": "Langkah",
+      "isi": "a[::-1] membalik urutan list.",
+      "kode": [
+        "print([1, 2, 3][::-1])"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi ekspresi yang membalik urutan list a.",
+      "potongan": [
+        "a",
+        "[",
+        "::",
+        "-1",
+        "]",
+        ":1"
+      ],
+      "jawaban": [
+        "a",
+        "[",
+        "::",
+        "-1",
+        "]"
+      ],
+      "penjelasan": "Langkah -1."
+    },
+    {
+      "jenis": "code",
+      "soal": "Variabel nilai sudah berisi list angka. Ambil tiga item pertamanya dengan slicing (nilai[:3]), lalu tampilkan dengan print().",
+      "tujuan": "Contoh: jika nilai = [9, 8, 7, 6, 5], output yang diharapkan adalah [9, 8, 7].",
+      "data": [
+        "nilai = [9, 8, 7, 6, 5]"
+      ],
+      "awal": [
+        "# Slicing"
+      ],
+      "kode_solusi": [
+        "print(nilai[:3])"
+      ],
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "keluaran": [
+            "[9, 8, 7]"
+          ]
+        },
+        {
+          "jenis": "testcase",
+          "variabel": {
+            "nilai": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "keluaran": [
+            "[1, 2, 3]"
+          ]
+        },
+        {
+          "jenis": "sintaks",
+          "salah_satu": [
+            "slice"
+          ]
+        }
+      ],
+      "penjelasan": "nilai[:3] mengambil indeks 0, 1, dan 2.",
+      "contoh": {
+        "data": [
+          "nilai = [10, 20, 30, 40, 50, 60]"
+        ],
+        "keluaran": [
+          "[10, 20, 30]"
+        ]
+      }
+    }
+  ],
+  "id": "0704_slicing-list"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "1002_mendefinisikan",
+  "ringkasan": "Fungsi didefinisikan dengan def, nama, kurung, titik dua, dan badan yang menjorok.",
+  "tag": [
+    "def",
+    "definisi",
+    "badan fungsi"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Anatomi fungsi",
+      "isi": "Definisi terdiri dari kata def, nama fungsi, kurung, titik dua, lalu badan yang dijorokkan empat spasi.",
+      "butir": [
+        {
+          "label": "def",
+          "contoh": "kata kunci",
+          "deskripsi": "Menandai awal definisi."
+        },
+        {
+          "label": "nama_fungsi",
+          "contoh": "label",
+          "deskripsi": "snake_case dan berupa kata kerja."
+        },
+        {
+          "label": "()",
+          "contoh": "kurung",
+          "deskripsi": "Tempat parameter, boleh kosong."
+        },
+        {
+          "label": ":",
+          "contoh": "titik dua",
+          "deskripsi": "Wajib."
+        },
+        {
+          "label": "badan",
+          "contoh": "isi menjorok",
+          "deskripsi": "Dijalankan saat dipanggil."
+        }
+      ]
+    },
+    {
+      "judul": "2. Contoh pertama",
+      "isi": "Definisi saja tidak menjalankan apa-apa. Kamu harus memanggilnya.",
+      "kode": [
+        "def salam():",
+        "    print(\"Selamat pagi!\")",
+        "",
+        "salam()"
+      ]
+    },
+    {
+      "judul": "3. Memberi nama yang baik",
+      "isi": "Nama fungsi sebaiknya berupa kata kerja yang menjelaskan tugasnya: hitung_total, cetak_struk, cek_umur.",
+      "kode": [
+        "def cetak_garis():",
+        "    print(\"-\" * 15)",
+        "",
+        "cetak_garis()",
+        "print(\"MENU\")",
+        "cetak_garis()"
+      ]
+    },
+    {
+      "judul": "4. Badan fungsi bisa berisi apa saja",
+      "isi": "Variabel, if, loop, bahkan memanggil fungsi lain.",
+      "kode": [
+        "def hitung_sampai_tiga():",
+        "    for i in range(1, 4):",
+        "        print(i)",
+        "",
+        "hitung_sampai_tiga()"
+      ]
+    },
+    {
+      "judul": "5. Definisikan sebelum dipanggil",
+      "isi": "Python membaca dari atas ke bawah. Memanggil fungsi sebelum didefinisikan menghasilkan NameError.",
+      "kode": [
+        "def a():",
+        "    print(\"a\")",
+        "",
+        "a()"
+      ],
+      "jebakan": "Menulis def salam tanpa () atau tanpa titik dua menghasilkan SyntaxError."
+    }
+  ],
+  "area_coba": [
+    "def sambut():",
+    "    print(\"Selamat datang\")",
+    "    print(\"Silakan masuk\")",
+    "",
+    "sambut()"
+  ]
+}

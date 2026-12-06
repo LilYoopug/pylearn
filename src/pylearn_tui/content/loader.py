@@ -1,7 +1,7 @@
 """Membaca dan memvalidasi file konten JSON.
 
 Struktur: config.json, pelajaran/<unit>/<id>.json, materi/<unit>/<id>.json.
-Nama file = id pelajaran, jadi file dicari lewat nama (glob, di-cache).
+Nama file = id pelajaran, jadi file dicari lewat nama (rglob, di-cache).
 """
 from functools import cache
 from pathlib import Path
@@ -21,7 +21,7 @@ def _muat(adapter: TypeAdapter, path: Path):
 @cache
 def daftar_berkas(folder: str) -> dict[str, Path]:
     """Memetakan id (nama file tanpa .json) ke path, untuk semua file di folder (rekursif)."""
-    return {p.stem: p for p in sorted((AKAR / folder).glob("*.json"))}
+    return {p.stem: p for p in sorted((AKAR / folder).rglob("*.json"))}
 
 
 def _berkas(folder: str, id_pelajaran: str) -> Path:

@@ -1,0 +1,78 @@
+{
+  "id": "0701_pengantar-list",
+  "ringkasan": "List menyimpan banyak nilai berurutan dalam satu variabel, seperti daftar belanja atau daftar nilai kelas.",
+  "tag": [
+    "list",
+    "koleksi",
+    "urutan"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Satu variabel, banyak data",
+      "isi": "Bayangkan menyimpan nilai ujian 30 siswa dengan 30 variabel terpisah. Merepotkan. List memungkinkan semuanya tinggal di satu tempat, berurutan, dan mudah diproses bersama."
+    },
+    {
+      "judul": "2. Bentuk list",
+      "isi": "List ditulis dengan kurung siku, isinya dipisah koma. Isinya boleh angka, teks, atau campuran.",
+      "kode": [
+        "belanja = [\"telur\", \"beras\", \"minyak\"]",
+        "nilai = [80, 75, 90]",
+        "campur = [\"Rina\", 17, True]",
+        "print(belanja)",
+        "print(nilai)",
+        "print(campur)"
+      ]
+    },
+    {
+      "judul": "3. Sifat penting list",
+      "isi": "Memahami empat sifat ini membuatmu paham kapan list cocok dipakai.",
+      "butir": [
+        {
+          "label": "Berurutan",
+          "contoh": "posisi tetap",
+          "deskripsi": "Setiap item punya indeks."
+        },
+        {
+          "label": "Boleh berubah",
+          "contoh": "mutable",
+          "deskripsi": "Item bisa ditambah, dihapus, diganti."
+        },
+        {
+          "label": "Boleh duplikat",
+          "contoh": "[1, 1, 2]",
+          "deskripsi": "Nilai sama boleh muncul berulang."
+        },
+        {
+          "label": "Boleh campur tipe",
+          "contoh": "[\"a\", 1]",
+          "deskripsi": "Tidak harus seragam."
+        }
+      ]
+    },
+    {
+      "judul": "4. Berapa isinya?",
+      "isi": "len() menghitung jumlah item. Kamu juga bisa mengecek keanggotaan dengan in, sama seperti pada string.",
+      "kode": [
+        "playlist = [\"lagu A\", \"lagu B\", \"lagu C\"]",
+        "print(len(playlist))",
+        "print(\"lagu B\" in playlist)",
+        "print(\"lagu Z\" in playlist)"
+      ]
+    },
+    {
+      "judul": "5. List kosong",
+      "isi": "List tanpa isi ditulis []. Biasanya dipakai sebagai wadah awal yang diisi pelan-pelan, misalnya keranjang belanja.",
+      "kode": [
+        "keranjang = []",
+        "print(keranjang)",
+        "print(len(keranjang))"
+      ],
+      "jebakan": "[] bukan None dan bukan 0; ia list yang sah dengan panjang 0."
+    }
+  ],
+  "area_coba": [
+    "nilai = [80, 75, 90]",
+    "print(nilai)",
+    "print(len(nilai))"
+  ]
+}

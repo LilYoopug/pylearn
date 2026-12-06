@@ -1,0 +1,84 @@
+{
+  "id": "0708_fungsi-list",
+  "ringkasan": "sort, sorted, reverse, count, index, sum, min, dan max adalah method dan fungsi yang paling sering dipakai pada list.",
+  "tag": [
+    "sort",
+    "min",
+    "max",
+    "sum"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Perkakas serbaguna",
+      "isi": "Menghitung rata-rata, mencari nilai tertinggi, mengurutkan daftar: semua ini terjadi hampir di setiap aplikasi. List punya alat siap pakai untuk itu."
+    },
+    {
+      "judul": "2. Fungsi ringkasan",
+      "isi": "sum, min, max, dan len bekerja pada list angka. min dan max juga bisa dipakai pada string.",
+      "kode": [
+        "nilai = [80, 65, 90, 75]",
+        "print(sum(nilai))",
+        "print(min(nilai), max(nilai))",
+        "print(sum(nilai) / len(nilai))"
+      ]
+    },
+    {
+      "judul": "3. Mengurutkan",
+      "isi": "sort mengubah list itu sendiri, sedangkan sorted membuat list urut baru tanpa mengganggu aslinya.",
+      "butir": [
+        {
+          "label": "sort()",
+          "contoh": "urut naik di tempat",
+          "deskripsi": "Mengubah list; hasilnya None."
+        },
+        {
+          "label": "sort(reverse=True)",
+          "contoh": "urut turun",
+          "deskripsi": "Terbesar di depan."
+        },
+        {
+          "label": "sorted(x)",
+          "contoh": "list baru yang urut",
+          "deskripsi": "x tidak berubah."
+        },
+        {
+          "label": "reverse()",
+          "contoh": "balik urutan",
+          "deskripsi": "Bukan mengurutkan."
+        }
+      ],
+      "kode": [
+        "harga = [30, 10, 20]",
+        "print(sorted(harga))",
+        "print(harga)",
+        "harga.sort(reverse=True)",
+        "print(harga)"
+      ]
+    },
+    {
+      "judul": "4. count dan index",
+      "isi": "count menghitung kemunculan nilai; index memberi posisi kemunculan pertama.",
+      "kode": [
+        "hasil = [\"A\", \"B\", \"A\", \"C\", \"A\"]",
+        "print(hasil.count(\"A\"))",
+        "print(hasil.index(\"C\"))"
+      ]
+    },
+    {
+      "judul": "5. Contoh: tiga nilai tertinggi",
+      "isi": "Urutkan menurun lalu ambil tiga pertama dengan slicing.",
+      "kode": [
+        "nilai = [72, 95, 88, 60, 91]",
+        "terbaik = sorted(nilai, reverse=True)[:3]",
+        "print(terbaik)"
+      ],
+      "jebakan": "urut = daftar.sort() membuat urut bernilai None. Pakai sorted(daftar) bila ingin hasilnya ditampung."
+    }
+  ],
+  "area_coba": [
+    "angka = [5, 3, 9, 1]",
+    "angka.sort()",
+    "print(angka)",
+    "print(sum(angka), min(angka), max(angka))"
+  ]
+}

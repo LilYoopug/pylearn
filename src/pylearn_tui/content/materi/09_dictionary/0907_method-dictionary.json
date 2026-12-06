@@ -1,0 +1,83 @@
+{
+  "id": "0907_method-dictionary",
+  "ringkasan": "keys, values, dan items memberi tampilan atas kunci, nilai, dan pasangan; copy, update, dan sorted melengkapinya.",
+  "tag": [
+    "keys",
+    "values",
+    "items"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Tiga tampilan",
+      "isi": "Method keys, values, dan items mengembalikan tampilan atas isi dictionary. Bungkus dengan list kalau ingin dicetak sebagai list.",
+      "butir": [
+        {
+          "label": "keys()",
+          "contoh": "semua kunci",
+          "deskripsi": "Untuk daftar label."
+        },
+        {
+          "label": "values()",
+          "contoh": "semua nilai",
+          "deskripsi": "Untuk menghitung atau mencari."
+        },
+        {
+          "label": "items()",
+          "contoh": "pasangan (kunci, nilai)",
+          "deskripsi": "Untuk loop dua variabel."
+        }
+      ],
+      "kode": [
+        "nilai = {\"Rina\": 90, \"Budi\": 80}",
+        "print(list(nilai.keys()))",
+        "print(list(nilai.values()))",
+        "print(list(nilai.items()))"
+      ]
+    },
+    {
+      "judul": "2. Menghitung dari values",
+      "isi": "sum, max, dan min bekerja langsung pada values.",
+      "kode": [
+        "nilai = {\"Rina\": 90, \"Budi\": 80, \"Dina\": 70}",
+        "print(sum(nilai.values()) / len(nilai))",
+        "print(max(nilai.values()))"
+      ]
+    },
+    {
+      "judul": "3. Mencari kunci dari nilai",
+      "isi": "Tidak ada cara langsung, jadi telusuri items.",
+      "kode": [
+        "nilai = {\"Rina\": 90, \"Budi\": 80}",
+        "for nama, n in nilai.items():",
+        "    if n == 80:",
+        "        print(nama)"
+      ]
+    },
+    {
+      "judul": "4. copy dan mengurutkan",
+      "isi": "copy membuat salinan dangkal. sorted pada dictionary mengurutkan kuncinya.",
+      "kode": [
+        "a = {\"b\": 2, \"a\": 1}",
+        "b = a.copy()",
+        "b[\"c\"] = 3",
+        "print(a)",
+        "print(sorted(a))"
+      ]
+    },
+    {
+      "judul": "5. Kunci dengan nilai tertinggi",
+      "isi": "max dengan argumen key mencari kunci berdasarkan nilainya.",
+      "kode": [
+        "skor = {\"Rina\": 90, \"Budi\": 80}",
+        "print(max(skor, key=skor.get))"
+      ],
+      "jebakan": "list(d.keys())[0] mengambil kunci pertama, bukan kunci dengan nilai terkecil. Urutan dictionary adalah urutan penyisipan."
+    }
+  ],
+  "area_coba": [
+    "d = {\"a\": 1, \"b\": 2}",
+    "print(list(d.keys()))",
+    "print(sum(d.values()))",
+    "print(list(d.items()))"
+  ]
+}

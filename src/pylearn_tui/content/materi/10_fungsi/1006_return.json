@@ -1,0 +1,76 @@
+{
+  "id": "1006_return",
+  "ringkasan": "return mengirim hasil keluar dari fungsi dan menghentikan fungsi; fungsi tanpa return mengembalikan None.",
+  "tag": [
+    "return",
+    "nilai balik",
+    "None"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. print bukan return",
+      "isi": "print hanya menampilkan ke layar. return mengirim nilai kembali ke pemanggil agar bisa disimpan atau dihitung lagi."
+    },
+    {
+      "judul": "2. Fungsi yang mengembalikan nilai",
+      "isi": "Hasil return bisa langsung dipakai seperti nilai biasa.",
+      "kode": [
+        "def kuadrat(x):",
+        "    return x * x",
+        "",
+        "hasil = kuadrat(6)",
+        "print(hasil)",
+        "print(kuadrat(3) + 1)"
+      ]
+    },
+    {
+      "judul": "3. Tanpa return = None",
+      "isi": "Fungsi yang hanya print mengembalikan None, sehingga hasilnya tidak berguna untuk dihitung.",
+      "kode": [
+        "def a(x):",
+        "    print(x * 2)",
+        "",
+        "def b(x):",
+        "    return x * 2",
+        "",
+        "hasil_a = a(4)",
+        "hasil_b = b(4)",
+        "print(hasil_a)",
+        "print(hasil_b)"
+      ]
+    },
+    {
+      "judul": "4. return mengakhiri fungsi",
+      "isi": "Baris setelah return tidak dijalankan. Ini dipakai untuk keluar lebih awal.",
+      "kode": [
+        "def tanda(n):",
+        "    if n < 0:",
+        "        return \"negatif\"",
+        "    if n == 0:",
+        "        return \"nol\"",
+        "    return \"positif\"",
+        "",
+        "print(tanda(-5), tanda(0), tanda(3))"
+      ]
+    },
+    {
+      "judul": "5. Mengembalikan banyak nilai",
+      "isi": "Pisahkan dengan koma. Python mengembalikan tuple yang bisa langsung dibuka.",
+      "kode": [
+        "def ringkas(data):",
+        "    return min(data), max(data)",
+        "",
+        "kecil, besar = ringkas([4, 9, 1])",
+        "print(kecil, besar)"
+      ],
+      "jebakan": "Menulis return di dalam loop pada iterasi pertama mengakhiri seluruh fungsi, bukan hanya putaran itu."
+    }
+  ],
+  "area_coba": [
+    "def tambah(a, b):",
+    "    return a + b",
+    "",
+    "print(tambah(2, 3))",
+    "print(tambah(tambah(1, 2), 4))"
+  ]
+}

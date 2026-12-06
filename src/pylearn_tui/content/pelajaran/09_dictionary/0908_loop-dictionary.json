@@ -1,0 +1,66 @@
+{
+  "jenis": "studio",
+  "judul": "Rapor",
+  "paragraf_belajar": [
+    "items() memberi kunci dan nilai sekaligus saat dilooping: for k, v in d.items():"
+  ],
+  "poin": [
+    "Bentuk: for mapel, n in rapor.items():",
+    "Tampilkan dengan f\"{mapel}: {n}\""
+  ],
+  "teks_misi": "Dictionary rapor berisi nilai tiap mata pelajaran. Gunakan for dengan items() untuk menampilkan setiap mata pelajaran beserta nilainya dengan format \"mapel: nilai\", satu per baris (dengan print()).",
+  "kode_contoh": [
+    "for k, v in {\"a\": 1}.items():",
+    "    print(k, v)"
+  ],
+  "catatan_misi": "Contoh: jika rapor = {\"IPA\": 80, \"IPS\": 75}, output yang diharapkan adalah IPA: 80 lalu IPS: 75.",
+  "data": [
+    "rapor = {\"IPA\": 80, \"IPS\": 75}"
+  ],
+  "awal": [
+    "# for k, v"
+  ],
+  "teks_petunjuk": "for mapel, n in rapor.items(): lalu print(f\"{mapel}: {n}\").",
+  "kode_solusi": [
+    "for mapel, n in rapor.items():",
+    "    print(f\"{mapel}: {n}\")"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "IPA: 80",
+        "IPS: 75"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "rapor": {
+          "MTK": 9
+        }
+      },
+      "keluaran": [
+        "MTK: 9"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:.items"
+      ]
+    }
+  ],
+  "pesan_sukses": "Rapornya tertampil rapi!",
+  "id": "0908_loop-dictionary",
+  "contoh": {
+    "data": [
+      "rapor = {\"MTK\": 90, \"BIO\": 85, \"SEJ\": 70}"
+    ],
+    "keluaran": [
+      "MTK: 90",
+      "BIO: 85",
+      "SEJ: 70"
+    ]
+  }
+}

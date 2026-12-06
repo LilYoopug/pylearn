@@ -1,0 +1,120 @@
+{
+  "jenis": "classic",
+  "daftar_slide": [
+    {
+      "jenis": "study",
+      "judul": "Panggil",
+      "isi": "Panggil fungsi dengan menulis namanya diikuti kurung: halo().",
+      "kode": [
+        "def f():",
+        "    print(\"ya\")",
+        "f()"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "study",
+      "judul": "Berkali-kali",
+      "isi": "Satu fungsi bisa dipanggil berkali-kali, termasuk di dalam loop.",
+      "kode": [
+        "def f():",
+        "    print(\"x\")",
+        "for i in range(3):",
+        "    f()"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "choice",
+      "soal": "Bagaimana cara memanggil (menjalankan) fungsi yang bernama halo?",
+      "opsi": [
+        "halo()",
+        "halo",
+        "def halo"
+      ],
+      "jawaban": "halo()",
+      "penjelasan": "Butuh kurung."
+    },
+    {
+      "jenis": "cloze",
+      "soal": "Lengkapi kode berikut dengan tanda yang diperlukan untuk memanggil fungsi f.",
+      "kode": [
+        "def f():",
+        "    print(1)",
+        "f___"
+      ],
+      "opsi": [
+        "()",
+        "[]",
+        "{}",
+        ":"
+      ],
+      "jawaban": "()",
+      "penjelasan": "Kurung memanggil."
+    },
+    {
+      "jenis": "study",
+      "judul": "Urutan",
+      "isi": "Fungsi harus didefinisikan (def) sebelum dipanggil.",
+      "kode": [
+        "def g():",
+        "    print(\"g\")",
+        "print(\"a\")",
+        "g()"
+      ],
+      "bisa_dijalankan": true
+    },
+    {
+      "jenis": "arrange",
+      "soal": "Susun potongan berikut menjadi pemanggilan fungsi sapa tanpa argumen.",
+      "potongan": [
+        "sapa",
+        "(",
+        ")",
+        "def"
+      ],
+      "jawaban": [
+        "sapa",
+        "(",
+        ")"
+      ],
+      "penjelasan": "def untuk membuat."
+    },
+    {
+      "jenis": "code",
+      "soal": "Buat fungsi tiga_kali(t) yang mengembalikan teks t diulang tiga kali (pakai return dan operator *).",
+      "tujuan": "Contoh: tiga_kali(\"ha\") menghasilkan 'hahaha'.",
+      "awal": [
+        "def tiga_kali(t):",
+        "    pass"
+      ],
+      "kode_solusi": [
+        "def tiga_kali(t):",
+        "    return t * 3"
+      ],
+      "daftar_cek": [
+        {
+          "jenis": "testcase",
+          "ekspresi": "tiga_kali(\"ha\")",
+          "harapan": "hahaha"
+        },
+        {
+          "jenis": "testcase",
+          "ekspresi": "tiga_kali(\"-\")",
+          "harapan": "---"
+        }
+      ],
+      "penjelasan": "t * 3 mengulang teks tiga kali, lalu return mengirimnya keluar.",
+      "contoh": {
+        "data": [
+          "print(tiga_kali(\"ab\"))"
+        ],
+        "keluaran": [
+          "ababab"
+        ],
+        "panggil": true
+      }
+    }
+  ],
+  "id": "1003_memanggil"
+}

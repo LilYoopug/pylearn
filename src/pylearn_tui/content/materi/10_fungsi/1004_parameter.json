@@ -1,0 +1,77 @@
+{
+  "id": "1004_parameter",
+  "ringkasan": "Parameter adalah wadah di definisi fungsi, argumen adalah nilai yang dikirim saat memanggil.",
+  "tag": [
+    "parameter",
+    "argumen",
+    "masukan"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Fungsi yang bisa diatur",
+      "isi": "Fungsi tanpa masukan selalu melakukan hal yang sama. Dengan parameter, satu fungsi bisa melayani banyak data berbeda."
+    },
+    {
+      "judul": "2. Parameter dan argumen",
+      "isi": "Parameter ditulis di kurung definisi. Argumen adalah nilai konkret saat pemanggilan.",
+      "butir": [
+        {
+          "label": "parameter",
+          "contoh": "variabel di def",
+          "deskripsi": "def sapa(nama)"
+        },
+        {
+          "label": "argumen",
+          "contoh": "nilai saat dipanggil",
+          "deskripsi": "sapa(\"Rina\")"
+        }
+      ],
+      "kode": [
+        "def sapa(nama):",
+        "    print(f\"Halo, {nama}!\")",
+        "",
+        "sapa(\"Rina\")",
+        "sapa(\"Budi\")"
+      ]
+    },
+    {
+      "judul": "3. Lebih dari satu parameter",
+      "isi": "Pisahkan dengan koma. Jumlah argumen harus sama dengan jumlah parameter.",
+      "kode": [
+        "def luas(panjang, lebar):",
+        "    print(panjang * lebar)",
+        "",
+        "luas(5, 3)",
+        "luas(10, 2)"
+      ]
+    },
+    {
+      "judul": "4. Parameter hanya hidup di dalam fungsi",
+      "isi": "Parameter adalah variabel lokal. Di luar fungsi, namanya tidak dikenal.",
+      "kode": [
+        "def kali_dua(x):",
+        "    print(x * 2)",
+        "",
+        "kali_dua(8)"
+      ]
+    },
+    {
+      "judul": "5. Jumlah argumen salah",
+      "isi": "Kurang atau lebih argumen menghasilkan TypeError.",
+      "kode": [
+        "def jumlah(a, b):",
+        "    print(a + b)",
+        "",
+        "jumlah(1, 2)"
+      ],
+      "jebakan": "jumlah(1) pada fungsi dengan dua parameter menghasilkan TypeError karena argumen kurang."
+    }
+  ],
+  "area_coba": [
+    "def cetak(nama, umur):",
+    "    print(f\"{nama} berumur {umur}\")",
+    "",
+    "cetak(\"Rina\", 17)",
+    "cetak(\"Budi\", 18)"
+  ]
+}

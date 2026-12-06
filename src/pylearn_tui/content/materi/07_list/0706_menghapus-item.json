@@ -1,0 +1,92 @@
+{
+  "id": "0706_menghapus-item",
+  "ringkasan": "remove, pop, del, dan clear menghapus item dari list dengan cara yang berbeda: berdasarkan nilai, indeks, atau seluruhnya.",
+  "tag": [
+    "remove",
+    "pop",
+    "del"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Menghapus berarti memilih cara",
+      "isi": "Kamu bisa menghapus berdasarkan nilai (\"hapus apel\"), berdasarkan posisi (\"hapus item ketiga\"), atau mengosongkan semuanya. Python punya alat berbeda untuk tiap kebutuhan."
+    },
+    {
+      "judul": "2. remove: hapus berdasarkan nilai",
+      "isi": "remove menghapus kemunculan pertama nilai yang cocok. Kalau tidak ada, terjadi ValueError.",
+      "kode": [
+        "buah = [\"apel\", \"jeruk\", \"apel\", \"mangga\"]",
+        "buah.remove(\"apel\")",
+        "print(buah)"
+      ]
+    },
+    {
+      "judul": "3. pop dan del: hapus berdasarkan posisi",
+      "isi": "pop(indeks) menghapus sekaligus mengembalikan item itu; tanpa argumen, ia mengambil item terakhir. del hanya menghapus.",
+      "butir": [
+        {
+          "label": "remove(x)",
+          "contoh": "hapus nilai x",
+          "deskripsi": "ValueError bila tidak ada."
+        },
+        {
+          "label": "pop()",
+          "contoh": "ambil item terakhir",
+          "deskripsi": "Mengembalikan item itu."
+        },
+        {
+          "label": "pop(i)",
+          "contoh": "ambil item indeks i",
+          "deskripsi": "Item sesudahnya bergeser."
+        },
+        {
+          "label": "del list[i]",
+          "contoh": "hapus indeks i",
+          "deskripsi": "Tidak mengembalikan apa-apa."
+        },
+        {
+          "label": "clear()",
+          "contoh": "kosongkan list",
+          "deskripsi": "Hasilnya []."
+        }
+      ],
+      "kode": [
+        "antrean = [\"A\", \"B\", \"C\", \"D\"]",
+        "dilayani = antrean.pop(0)",
+        "print(dilayani)",
+        "print(antrean)",
+        "del antrean[-1]",
+        "print(antrean)"
+      ]
+    },
+    {
+      "judul": "4. Aman sebelum menghapus",
+      "isi": "Periksa dulu apakah nilainya ada supaya program tidak berhenti mendadak.",
+      "kode": [
+        "tugas = [\"mandi\", \"makan\"]",
+        "if \"tidur\" in tugas:",
+        "    tugas.remove(\"tidur\")",
+        "else:",
+        "    print(\"tidur tidak ada di daftar\")"
+      ]
+    },
+    {
+      "judul": "5. Jangan menghapus saat looping",
+      "isi": "Menghapus item dari list yang sedang dilooping membuat beberapa item terlewat, karena indeksnya bergeser.",
+      "kode": [
+        "angka = [1, 2, 2, 3]",
+        "for n in angka[:]:",
+        "    if n == 2:",
+        "        angka.remove(n)",
+        "print(angka)"
+      ],
+      "jebakan": "pop dari list kosong menghasilkan IndexError. Cek len(list) > 0 lebih dulu."
+    }
+  ],
+  "area_coba": [
+    "daftar = [\"a\", \"b\", \"c\", \"d\"]",
+    "daftar.remove(\"b\")",
+    "print(daftar.pop())",
+    "print(daftar)"
+  ]
+}

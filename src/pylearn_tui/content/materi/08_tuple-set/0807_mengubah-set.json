@@ -1,0 +1,86 @@
+{
+  "id": "0807_mengubah-set",
+  "ringkasan": "add, update, remove, discard, pop, dan clear mengubah isi set; discard aman bila nilainya tidak ada.",
+  "tag": [
+    "add",
+    "remove",
+    "discard"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Set boleh berubah",
+      "isi": "Meski elemennya harus tetap, set itu sendiri bisa ditambah dan dikurangi."
+    },
+    {
+      "judul": "2. Menambah",
+      "isi": "add menambah satu nilai. update menambah banyak sekaligus dari koleksi lain. Nilai yang sudah ada tidak menghasilkan apa-apa.",
+      "kode": [
+        "tag = {\"python\"}",
+        "tag.add(\"belajar\")",
+        "tag.add(\"python\")",
+        "tag.update([\"kode\", \"tui\"])",
+        "print(sorted(tag))"
+      ]
+    },
+    {
+      "judul": "3. Menghapus",
+      "isi": "remove error bila nilainya tidak ada, sedangkan discard diam saja. pop mengambil satu nilai acak, dan clear mengosongkan.",
+      "butir": [
+        {
+          "label": "remove(x)",
+          "contoh": "hapus x",
+          "deskripsi": "KeyError bila tidak ada."
+        },
+        {
+          "label": "discard(x)",
+          "contoh": "hapus x bila ada",
+          "deskripsi": "Aman."
+        },
+        {
+          "label": "pop()",
+          "contoh": "ambil satu elemen acak",
+          "deskripsi": "Urutan tidak dijamin."
+        },
+        {
+          "label": "clear()",
+          "contoh": "kosongkan set",
+          "deskripsi": "Hasilnya set()."
+        }
+      ],
+      "kode": [
+        "s = {1, 2, 3}",
+        "s.remove(2)",
+        "s.discard(99)",
+        "print(sorted(s))"
+      ]
+    },
+    {
+      "judul": "4. Contoh: daftar hadir",
+      "isi": "Set cocok untuk absen: menandai hadir dua kali tidak membuat nama ganda.",
+      "kode": [
+        "hadir = set()",
+        "for nama in [\"Rina\", \"Budi\", \"Rina\"]:",
+        "    hadir.add(nama)",
+        "print(len(hadir))"
+      ]
+    },
+    {
+      "judul": "5. Mengosongkan",
+      "isi": "clear membuang semua isi tanpa membuat set baru.",
+      "kode": [
+        "s = {1, 2}",
+        "s.clear()",
+        "print(s)",
+        "print(len(s))"
+      ],
+      "jebakan": "s.remove(5) pada set yang tidak berisi 5 menghasilkan KeyError. Pakai discard kalau tidak yakin."
+    }
+  ],
+  "area_coba": [
+    "s = {1, 2}",
+    "s.add(3)",
+    "s.discard(1)",
+    "s.update([7, 8])",
+    "print(sorted(s))"
+  ]
+}

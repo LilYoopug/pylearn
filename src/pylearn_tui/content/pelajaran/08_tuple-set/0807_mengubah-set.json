@@ -1,0 +1,69 @@
+{
+  "jenis": "studio",
+  "judul": "Koleksi Stiker",
+  "paragraf_belajar": [
+    "add(x) menambah x ke set. discard(x) menghapus x dan tidak error jika x tidak ada."
+  ],
+  "poin": [
+    "Tambah: stiker.add(baru)",
+    "Hapus: stiker.discard(lama)"
+  ],
+  "teks_misi": "Variabel stiker berisi set stiker, baru berisi stiker yang akan ditambah, dan lama berisi stiker yang akan dibuang. Tambahkan baru dengan add(), buang lama dengan discard(), lalu tampilkan isi set dalam bentuk list terurut dengan sorted() dan print().",
+  "kode_contoh": [
+    "s = {1}",
+    "s.add(2)",
+    "print(sorted(s))"
+  ],
+  "catatan_misi": "Contoh: jika stiker = {\"a\", \"b\"}, baru = \"c\", dan lama = \"a\", output yang diharapkan adalah ['b', 'c'].",
+  "data": [
+    "stiker = {\"a\", \"b\"}",
+    "baru = \"c\"",
+    "lama = \"a\""
+  ],
+  "awal": [
+    "# add dan discard",
+    "print(sorted(stiker))"
+  ],
+  "teks_petunjuk": "Tiga langkah: stiker.add(baru), stiker.discard(lama), print(sorted(stiker)).",
+  "kode_solusi": [
+    "stiker.add(baru)",
+    "stiker.discard(lama)",
+    "print(sorted(stiker))"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "['b', 'c']"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "baru": "z",
+        "lama": "q"
+      },
+      "keluaran": [
+        "['a', 'b', 'z']"
+      ]
+    },
+    {
+      "jenis": "sintaks",
+      "salah_satu": [
+        "call:.add"
+      ]
+    }
+  ],
+  "pesan_sukses": "Koleksi stikernya diperbarui!",
+  "id": "0807_mengubah-set",
+  "contoh": {
+    "data": [
+      "stiker = {\"x\", \"y\", \"z\"}",
+      "baru = \"w\"",
+      "lama = \"y\""
+    ],
+    "keluaran": [
+      "['w', 'x', 'z']"
+    ]
+  }
+}

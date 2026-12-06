@@ -1,0 +1,58 @@
+{
+  "jenis": "studio",
+  "judul": "Saring Angka",
+  "paragraf_belajar": [
+    "List comprehension membuat list baru dalam satu baris: [x for x in data if syarat] mengambil item data yang memenuhi syarat."
+  ],
+  "poin": [
+    "Bentuk: [x for x in data if syarat]",
+    "Genap: x % 2 == 0"
+  ],
+  "teks_misi": "Variabel data berisi list angka. Buat list baru bernama genap yang hanya berisi angka genap dari data (pakai list comprehension), lalu tampilkan genap dengan print().",
+  "kode_contoh": [
+    "print([x * 2 for x in [1, 2]])"
+  ],
+  "catatan_misi": "Contoh: jika data = [1, 2, 3, 4], output yang diharapkan adalah [2, 4].",
+  "data": [
+    "data = [1, 2, 3, 4]"
+  ],
+  "awal": [
+    "# Saring"
+  ],
+  "teks_petunjuk": "genap = [x for x in data if x % 2 == 0]",
+  "kode_solusi": [
+    "genap = [x for x in data if x % 2 == 0]",
+    "print(genap)"
+  ],
+  "daftar_cek": [
+    {
+      "jenis": "testcase",
+      "keluaran": [
+        "[2, 4]"
+      ]
+    },
+    {
+      "jenis": "testcase",
+      "variabel": {
+        "data": [
+          6,
+          7,
+          8
+        ]
+      },
+      "keluaran": [
+        "[6, 8]"
+      ]
+    }
+  ],
+  "pesan_sukses": "Angka genapnya tersaring!",
+  "id": "0709_list-comprehension",
+  "contoh": {
+    "data": [
+      "data = [5, 6, 7, 8, 9, 10]"
+    ],
+    "keluaran": [
+      "[6, 8, 10]"
+    ]
+  }
+}

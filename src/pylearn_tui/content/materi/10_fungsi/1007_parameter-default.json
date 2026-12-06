@@ -1,0 +1,76 @@
+{
+  "id": "1007_parameter-default",
+  "ringkasan": "Parameter default memberi nilai cadangan bila argumen tidak dikirim; parameter default harus berada setelah parameter biasa.",
+  "tag": [
+    "default",
+    "parameter opsional",
+    "nilai cadangan"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Nilai cadangan",
+      "isi": "Banyak fungsi punya pengaturan yang jarang diubah. Parameter default membuatnya opsional."
+    },
+    {
+      "judul": "2. Menulis default",
+      "isi": "Tulis nama=nilai di definisi. Bila argumen tidak dikirim, nilai default dipakai.",
+      "kode": [
+        "def sapa(nama, sapaan=\"Halo\"):",
+        "    print(f\"{sapaan}, {nama}!\")",
+        "",
+        "sapa(\"Rina\")",
+        "sapa(\"Budi\", \"Selamat pagi\")"
+      ]
+    },
+    {
+      "judul": "3. Urutan parameter",
+      "isi": "Parameter default harus berada setelah parameter tanpa default.",
+      "butir": [
+        {
+          "label": "def f(a, b=1)",
+          "contoh": "valid",
+          "deskripsi": "Default di belakang."
+        },
+        {
+          "label": "def f(a=1, b)",
+          "contoh": "SyntaxError",
+          "deskripsi": "Default tidak boleh mendahului."
+        }
+      ]
+    },
+    {
+      "judul": "4. Default bersama kata kunci",
+      "isi": "Ubah satu default saja tanpa menyentuh yang lain dengan argumen kata kunci.",
+      "kode": [
+        "def kirim(pesan, ulang=1, tebal=False):",
+        "    teks = pesan.upper() if tebal else pesan",
+        "    for _ in range(ulang):",
+        "        print(teks)",
+        "",
+        "kirim(\"halo\")",
+        "kirim(\"halo\", tebal=True)",
+        "kirim(\"hai\", ulang=2)"
+      ]
+    },
+    {
+      "judul": "5. Jangan default berupa list",
+      "isi": "Default yang bisa diubah, seperti list, dibuat sekali dan dipakai bersama pada semua pemanggilan.",
+      "kode": [
+        "def tambah(x, daftar=[]):",
+        "    daftar.append(x)",
+        "    return daftar",
+        "",
+        "print(tambah(1))",
+        "print(tambah(2))"
+      ],
+      "jebakan": "Default berupa list kosong dipakai bersama antar pemanggilan. Gunakan None lalu buat list di dalam fungsi."
+    }
+  ],
+  "area_coba": [
+    "def diskon(harga, persen=10):",
+    "    return harga - harga * persen // 100",
+    "",
+    "print(diskon(50000))",
+    "print(diskon(50000, 20))"
+  ]
+}

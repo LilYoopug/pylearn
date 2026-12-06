@@ -1,0 +1,91 @@
+{
+  "id": "0906_menghapus-pasangan",
+  "ringkasan": "pop, del, popitem, dan clear menghapus pasangan; pop bisa memberi nilai cadangan bila kunci tidak ada.",
+  "tag": [
+    "pop",
+    "del",
+    "clear"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Menghapus pasangan",
+      "isi": "Menghapus berdasarkan kunci, bukan berdasarkan posisi."
+    },
+    {
+      "judul": "2. del dan pop",
+      "isi": "del menghapus saja. pop menghapus lalu mengembalikan nilainya, dan menerima nilai cadangan agar tidak error.",
+      "butir": [
+        {
+          "label": "del d[k]",
+          "contoh": "hapus pasangan k",
+          "deskripsi": "KeyError bila tidak ada."
+        },
+        {
+          "label": "d.pop(k)",
+          "contoh": "hapus dan beri nilainya",
+          "deskripsi": "KeyError bila tidak ada."
+        },
+        {
+          "label": "d.pop(k, x)",
+          "contoh": "hapus bila ada, else x",
+          "deskripsi": "Aman."
+        },
+        {
+          "label": "d.popitem()",
+          "contoh": "hapus pasangan terakhir",
+          "deskripsi": "Mengembalikan (kunci, nilai)."
+        },
+        {
+          "label": "d.clear()",
+          "contoh": "kosongkan",
+          "deskripsi": "Hasilnya {}."
+        }
+      ],
+      "kode": [
+        "d = {\"a\": 1, \"b\": 2, \"c\": 3}",
+        "del d[\"a\"]",
+        "print(d)",
+        "print(d.pop(\"b\"))",
+        "print(d)",
+        "print(d.pop(\"z\", \"tidak ada\"))"
+      ]
+    },
+    {
+      "judul": "3. popitem",
+      "isi": "Mengambil pasangan terakhir yang ditambahkan, berguna untuk tumpukan sederhana.",
+      "kode": [
+        "riwayat = {\"s1\": \"buka\", \"s2\": \"ketik\"}",
+        "print(riwayat.popitem())",
+        "print(riwayat)"
+      ]
+    },
+    {
+      "judul": "4. Contoh: keluar dari keranjang",
+      "isi": "Hapus produk dari keranjang bila ada.",
+      "kode": [
+        "keranjang = {\"buku\": 2, \"pena\": 1}",
+        "if \"pena\" in keranjang:",
+        "    del keranjang[\"pena\"]",
+        "print(keranjang)"
+      ]
+    },
+    {
+      "judul": "5. Menghapus saat looping",
+      "isi": "Mengubah ukuran dictionary saat melooping menghasilkan RuntimeError. Loop atas salinan kuncinya.",
+      "kode": [
+        "d = {\"a\": 0, \"b\": 5, \"c\": 0}",
+        "for k in list(d):",
+        "    if d[k] == 0:",
+        "        del d[k]",
+        "print(d)"
+      ],
+      "jebakan": "Menghapus kunci langsung di dalam for k in d menghasilkan RuntimeError."
+    }
+  ],
+  "area_coba": [
+    "d = {\"x\": 1, \"y\": 2}",
+    "print(d.pop(\"x\"))",
+    "del d[\"y\"]",
+    "print(d)"
+  ]
+}

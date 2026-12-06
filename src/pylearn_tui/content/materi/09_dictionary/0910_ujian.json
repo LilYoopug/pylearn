@@ -1,0 +1,103 @@
+{
+  "id": "0910_ujian",
+  "ringkasan": "Rangkuman Unit 9: membuat, membaca, mengubah, menghapus, menelusuri, dan menyarangkan dictionary.",
+  "tag": [
+    "rangkuman",
+    "ujian",
+    "unit 9"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Dasar",
+      "isi": "Pasangan kunci dan nilai. Kunci unik dan tidak bisa diubah. {} adalah dictionary kosong.",
+      "kode": [
+        "d = {\"a\": 1, \"b\": 2}",
+        "print(d[\"a\"], len(d))"
+      ]
+    },
+    {
+      "judul": "2. Akses aman",
+      "isi": "d[k] bisa KeyError; d.get(k, x) aman. in memeriksa kunci.",
+      "kode": [
+        "d = {\"a\": 1}",
+        "print(d.get(\"z\", 0), \"a\" in d)"
+      ]
+    },
+    {
+      "judul": "3. Menambah dan mengubah",
+      "isi": "d[k] = v menambah atau menimpa. update menggabung. setdefault mengisi bila belum ada.",
+      "kode": [
+        "d = {}",
+        "d[\"x\"] = 1",
+        "d.update({\"y\": 2})",
+        "print(d)"
+      ]
+    },
+    {
+      "judul": "4. Menghapus",
+      "isi": "del, pop (dengan cadangan), popitem, clear.",
+      "kode": [
+        "d = {\"a\": 1, \"b\": 2}",
+        "print(d.pop(\"a\"), d)"
+      ]
+    },
+    {
+      "judul": "5. Menelusuri",
+      "isi": "items memberi (kunci, nilai). values untuk menghitung. keys untuk label.",
+      "kode": [
+        "d = {\"a\": 1, \"b\": 2}",
+        "print(sum(d.values()))",
+        "for k, v in d.items():",
+        "    print(k, v)"
+      ]
+    },
+    {
+      "judul": "6. Bersarang dan comprehension",
+      "isi": "d[a][b] mengakses berlapis. {k: v for ...} membangun dictionary cepat.",
+      "kode": [
+        "d = {\"a\": {\"x\": 1}}",
+        "print(d[\"a\"][\"x\"], {n: n * 2 for n in range(3)})"
+      ]
+    },
+    {
+      "judul": "7. Kesalahan umum satu unit",
+      "isi": "Cek daftar ini saat dictionary tidak berperilaku sesuai dugaan.",
+      "butir": [
+        {
+          "label": "d[\"z\"]",
+          "contoh": "KeyError",
+          "deskripsi": "Pakai get."
+        },
+        {
+          "label": "{[1]: 2}",
+          "contoh": "TypeError",
+          "deskripsi": "List tidak boleh jadi kunci."
+        },
+        {
+          "label": "{}",
+          "contoh": "bukan set",
+          "deskripsi": "Set kosong: set()."
+        },
+        {
+          "label": "d[k] += 1",
+          "contoh": "KeyError bila baru",
+          "deskripsi": "Pakai get atau setdefault."
+        },
+        {
+          "label": "del saat loop",
+          "contoh": "RuntimeError",
+          "deskripsi": "Loop atas list(d)."
+        }
+      ],
+      "jebakan": "Kunci sensitif huruf besar-kecil: \"Nama\" dan \"nama\" adalah dua kunci berbeda."
+    }
+  ],
+  "area_coba": [
+    "# Latihan rangkuman Unit 9",
+    "stok = {\"apel\": 5, \"jeruk\": 2}",
+    "stok[\"apel\"] += 3",
+    "stok[\"mangga\"] = 4",
+    "for k, v in stok.items():",
+    "    print(k, v)"
+  ]
+}

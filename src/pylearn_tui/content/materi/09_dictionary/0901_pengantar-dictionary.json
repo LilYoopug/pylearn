@@ -1,0 +1,74 @@
+{
+  "id": "0901_pengantar-dictionary",
+  "ringkasan": "Dictionary menyimpan data berpasangan kunci dan nilai, seperti kamus atau kontak telepon: cari nama, dapat nomor.",
+  "tag": [
+    "dictionary",
+    "kunci",
+    "nilai"
+  ],
+  "daftar_bagian": [
+    {
+      "judul": "1. Mencari lewat nama, bukan nomor urut",
+      "isi": "Di list kamu mencari dengan indeks angka. Tetapi di kontak telepon kamu mencari lewat nama. Dictionary bekerja seperti itu: kamu memberi kunci, ia mengembalikan nilainya."
+    },
+    {
+      "judul": "2. Bentuk dictionary",
+      "isi": "Ditulis dengan kurung kurawal. Setiap pasangan berbentuk kunci: nilai, dipisah koma.",
+      "kode": [
+        "siswa = {\"nama\": \"Rina\", \"umur\": 17, \"kelas\": \"XI\"}",
+        "print(siswa)",
+        "print(siswa[\"nama\"])",
+        "print(len(siswa))"
+      ]
+    },
+    {
+      "judul": "3. Sifat penting",
+      "isi": "Beberapa hal yang perlu kamu ingat sejak awal.",
+      "butir": [
+        {
+          "label": "Kunci unik",
+          "contoh": "tidak boleh kembar",
+          "deskripsi": "Kunci yang sama menimpa nilai lama."
+        },
+        {
+          "label": "Nilai bebas",
+          "contoh": "tipe apa saja",
+          "deskripsi": "Angka, teks, list, dictionary lain."
+        },
+        {
+          "label": "Kunci tetap",
+          "contoh": "string, angka, tuple",
+          "deskripsi": "List tidak boleh jadi kunci."
+        },
+        {
+          "label": "Berurutan",
+          "contoh": "urutan penyisipan",
+          "deskripsi": "Sejak Python 3.7."
+        }
+      ]
+    },
+    {
+      "judul": "4. Kapan memakainya",
+      "isi": "Setiap kali data punya label: profil pengguna, harga menu, pengaturan aplikasi, atau stok barang.",
+      "kode": [
+        "menu = {\"nasi goreng\": 18000, \"mie ayam\": 15000}",
+        "print(menu[\"mie ayam\"])"
+      ]
+    },
+    {
+      "judul": "5. Dictionary kosong",
+      "isi": "Ditulis {} atau dict(). Biasanya diisi bertahap.",
+      "kode": [
+        "stok = {}",
+        "print(stok)",
+        "print(len(stok))"
+      ],
+      "jebakan": "Mengakses kunci yang tidak ada dengan d[kunci] menghasilkan KeyError."
+    }
+  ],
+  "area_coba": [
+    "kontak = {\"Rina\": \"0812\", \"Budi\": \"0856\"}",
+    "print(kontak[\"Rina\"])",
+    "print(len(kontak))"
+  ]
+}
