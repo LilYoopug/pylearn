@@ -66,3 +66,6 @@ def test_store(tmp_path) -> None:
     assert store.muat(path) == store.DataPengguna()
 
 
+def test_builtin_umum_tersedia() -> None:
+    """Fungsi bawaan yang lazim dipakai pemula tidak boleh memunculkan NameError."""
+    assert runner.jalankan("print(list(map(int, ['1', '2'])), chr(65), divmod(5, 2))").keluaran == "[1, 2] A (2, 1)"
