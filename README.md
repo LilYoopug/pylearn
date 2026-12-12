@@ -183,3 +183,7 @@ bawaan yang dibatasi, tetapi ini **bukan** sandbox keamanan penuh. Jangan memaka
 untuk menjalankan kode dari sumber yang tidak dipercaya.
 
 ## Teknologi
+
+[Textual](https://textual.textualize.io/) dan [Rich](https://rich.readthedocs.io/) untuk antarmuka
+terminal, [Pydantic](https://docs.pydantic.dev/) untuk validasi data, dan
+[platformdirs](https://pypi.org/project/platformdirs/) untuk lokasi penyimpanan data.
