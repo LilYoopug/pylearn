@@ -8,3 +8,11 @@ def test_statuses() -> None:
     assert got["0101_program-pertama"] == "done"
     assert got["0102_membuat-variabel"] == "current"
     assert got["0103_aturan-penamaan"] == "locked"
+
+
+def test_id_berikutnya() -> None:
+    """Id berikutnya mengikuti urutan kurikulum; pelajaran terakhir tidak punya berikutnya."""
+    daftar = muat_kurikulum()
+    urutan = [p.id for unit in daftar for p in unit.daftar_pelajaran]
+    assert id_berikutnya(daftar, urutan[0]) == urutan[1]
+    assert id_berikutnya(daftar, urutan[-1]) is None
