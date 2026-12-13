@@ -398,6 +398,9 @@ class LayarHasil(Screen):
                 "masukan": item.masukan,
             })
 
+    def on_mount(self):
+        self.app.tandai_selesai([self.pelajaran.id])
+
     def compose(self) -> ComposeResult:
         daftar_hasil = self.daftar_hasil
         total = len(daftar_hasil)

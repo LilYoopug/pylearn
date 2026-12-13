@@ -60,6 +60,7 @@ class SesiKlasik:
         else:
             jawaban_benar = slide.jawaban
 
+        # Satu slide hanya punya satu item review, meskipun dijawab berkali-kali
         if self.indeks not in self.riwayat:
             self.riwayat[self.indeks] = ItemUlasan(slide.jenis, slide.soal, jawaban_benar, slide.penjelasan)
             if isinstance(slide, SlideKode):

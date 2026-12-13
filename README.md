@@ -178,3 +178,12 @@ adalah blok terkunci yang dijalankan sebelum kode pelajar.
 
 ## Catatan keamanan
 
+`runner.py` menjalankan kode pelajar di proses terpisah dengan batas waktu dan daftar fungsi
+bawaan yang dibatasi, tetapi ini **bukan** sandbox keamanan penuh. Jangan memakai aplikasi ini
+untuk menjalankan kode dari sumber yang tidak dipercaya.
+
+## Teknologi
+
+[Textual](https://textual.textualize.io/) dan [Rich](https://rich.readthedocs.io/) untuk antarmuka
+terminal, [Pydantic](https://docs.pydantic.dev/) untuk validasi data, dan
+[platformdirs](https://pypi.org/project/platformdirs/) untuk lokasi penyimpanan data.

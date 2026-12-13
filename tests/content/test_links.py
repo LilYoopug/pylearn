@@ -14,3 +14,4 @@ def test_setiap_lesson_punya_materi() -> None:
         nama_file = set()
         for path in (loader.AKAR / folder).rglob("*.json"):
             nama_file.add(path.stem)
+        assert nama_file == ids

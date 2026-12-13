@@ -3,7 +3,7 @@ from textual.theme import Theme
 
 # ---- Warna umum ----
 GRAY = "#33506b"
-GRAY_LIGHT = "#7f96ab"
+GRAY_LIGHT = "#8fa8bf"
 WHITE = "#ffffff"
 NAVY = "#122333"
 KELUARAN = "#bcd9f2"  # warna teks keluaran program
