@@ -102,3 +102,10 @@ class LayarTingkat(Screen):
         self.app.simpan()
         self.app.switch_screen(LayarUtama())
 
+        # Menengah dan Mahir langsung diarahkan ke ujian untuk melompati unit.
+        # Id diambil dari kurikulum supaya penggantian nama berkas tidak merusaknya.
+        jumlah_dilewati = LOMPAT_TINGKAT.get(self.pilihan_tingkat)
+        if jumlah_dilewati:
+            kurikulum = muat_kurikulum()
+            ujian = kurikulum[jumlah_dilewati - 1].daftar_pelajaran[-1]
+            self.app.mulai_pelajaran(ujian.id, kurikulum[jumlah_dilewati].id)

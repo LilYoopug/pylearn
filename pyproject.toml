@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pylearn-tui"
-version = "0.0.1"
+version = "0.1.0"
 description = "Aplikasi belajar Python di terminal (TUI) bergaya Duolingo, berbahasa Indonesia."
 readme = "README.md"
 authors = [
