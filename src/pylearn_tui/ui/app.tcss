@@ -74,6 +74,7 @@ PyLearn.-desk .path { grid-columns: 7 8 7 8 7; width: 37; }
 PyLearn.-desk .path-col { width: 37; }
 PyLearn.-desk .divider { width: 54; }
 .divider { width: 40; }
+#nav-wrap { padding: 0; }
 #nav { width: 100%; }
 #nav Button { width: 1fr; margin: 0; }   /* tiga tombol sama lebar memenuhi seluruh bilah */
 #banner-top SpandukLebar { width: 44; max-width: 100%; }
